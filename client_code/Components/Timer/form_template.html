@@ -1,0 +1,23 @@
+---
+custom_component: true
+properties:
+  - name: minutes
+    type: number
+    default_value: 20
+  - name: label
+    type: string
+    default_value: ""
+---
+<div class="yb-timer-host">
+  <div class="yb-timer">
+    <div class="yb-ring-box" anvil:dom-node="ring"></div>
+    <div class="yb-timer-side">
+      <anvil-component type="Label" name="caption" prop:role='["timer-cap"]'></anvil-component>
+      <div class="ui-row">
+        <anvil-component type="Button" name="start_button" prop:text="Start" prop:role='["btn", "btn-primary", "ic-play"]'></anvil-component>
+        <anvil-component type="Button" name="reset_button" prop:text="Reset" prop:role='["btn", "btn-ghost", "ic-refresh"]'></anvil-component>
+      </div>
+      <anvil-component type="Label" name="done_label" prop:role='["msg-note"]' prop:visible="false"></anvil-component>
+    </div>
+  </div>
+</div>

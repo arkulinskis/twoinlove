@@ -1,0 +1,54 @@
+<anvil-form layout="Yaboob.Layouts.Shell">
+  <anvil-block slot="content">
+    <div class="ui-wrap ">
+      <div class="bx-head">
+        <div>
+          <h1>The Box Room</h1>
+          <p class="bx-motto">There's no undo for the past. But there are boxes to put it away.</p>
+          <p class="muted">Old hurts that keep coming back in every fight wear a relationship down. Here you name one, say it fully once, keep what it taught you, and agree how it's allowed back out. Then you seal it.</p>
+          <div class="ui-row">
+            <anvil-component type="Button" name="pack_button" prop:text="Pack a box" prop:role='["btn", "btn-primary", "btn-lg", "ic-box"]'></anvil-component>
+            <a class="ui-btn lg" anvil:name="signup_link" href="#auth/signup">Sign up to pack a box <i class="ic ic-arrow"></i></a>
+            <a class="ui-btn ghost" href="#tool/the-box">How the box ritual works</a>
+          </div>
+        </div>
+        <ol class="bx-steps">
+          <li><b>Name it.</b> A short label, so you can refer to it without reliving it.</li>
+          <li><b>Say it once, fully.</b> What happened and how it felt.</li>
+          <li><b>Keep the lesson.</b> What you both do differently now.</li>
+          <li><b>Choose a lid rule.</b> Together by appointment, at the weekly check-in, with a counsellor, or sealed for good.</li>
+          <li><b>Seal it.</b> It doesn't get pulled out mid-fight any more.</li>
+        </ol>
+      </div>
+
+      <section anvil:name="member_part">
+        <div class="ui-row between bx-shelf-head">
+          <h2>Your shelf</h2>
+          <anvil-component type="Label" name="count" prop:role='["fine-print"]'></anvil-component>
+        </div>
+        <anvil-component type="RepeatingPanel" name="boxes_panel" prop:item_template="Yaboob.Items.BoxCard" prop:role='["box-shelf"]'></anvil-component>
+        <div class="ui-empty" anvil:name="empty">
+          <i class="ic ic-box"></i>
+          <h2>An empty shelf</h2>
+          <p>Is there one old thing that keeps coming back? Pack it. Or see an example first.</p>
+          <anvil-component type="Button" name="example_button" prop:text="Show me an example box" prop:role='["btn"]'></anvil-component>
+        </div>
+      </section>
+
+      <section anvil:name="guest_part" class="bx-guest">
+        <div class="bx-sample" aria-hidden="true">
+          <div class="yb-box-art c-rose sealed"><span class="lid"></span><span class="body"></span><span class="latch"></span><span class="ribbon"></span></div>
+          <div class="yb-box-art c-lilac"><span class="lid"></span><span class="body"></span><span class="latch"></span><span class="ribbon"></span></div>
+          <div class="yb-box-art c-plum sealed"><span class="lid"></span><span class="body"></span><span class="latch"></span><span class="ribbon"></span></div>
+        </div>
+        <p class="muted">Boxes are private: only you see them, so the Box Room needs an account.</p>
+      </section>
+
+      <section class="bx-rules">
+        <h2>Fair rules for boxes</h2>
+        <div role="list"><anvil-component type="RepeatingPanel" name="rules_panel" prop:item_template="Yaboob.Items.Li" prop:role='["li-list"]'></anvil-component></div>
+        <anvil-component type="Yaboob.Components.Baloney" name="baloney" prop:kind="box" prop:ref="ritual" prop:title="The Box Room ritual"></anvil-component>
+      </section>
+    </div>
+  </anvil-block>
+</anvil-form>

@@ -1,0 +1,22 @@
+<div class="ui yb-dlg">
+  <h2 class="dlg-h">Call baloney</h2>
+  <anvil-component type="Label" name="about" prop:role='["dlg-sub"]'></anvil-component>
+  <p class="small muted">What's off about it?</p>
+  <div class="yb-reasons" role="group" aria-label="Why it's baloney">
+    <anvil-component type="Button" name="r0" prop:text="Doesn't fit us" prop:role='["reason"]'></anvil-component>
+    <anvil-component type="Button" name="r1" prop:text="Too simple for real life" prop:role='["reason"]'></anvil-component>
+    <anvil-component type="Button" name="r2" prop:text="I think it's wrong" prop:role='["reason"]'></anvil-component>
+    <anvil-component type="Button" name="r3" prop:text="Assumes too much about us" prop:role='["reason"]'></anvil-component>
+    <anvil-component type="Button" name="r4" prop:text="Could make things worse" prop:role='["reason"]'></anvil-component>
+    <anvil-component type="Button" name="r5" prop:text="Something else" prop:role='["reason"]'></anvil-component>
+  </div>
+  <label class="ui-field yb-bal-field"><span>Your comment <em>(optional)</em></span>
+    <anvil-component type="TextArea" name="comment_box" prop:placeholder="What happened when you tried it, or what would be better?" prop:height="110"></anvil-component>
+  </label>
+  <p class="small muted">Comments go to the people who write Yaboob, not to a public wall. Please leave out names and anything that identifies you.</p>
+  <anvil-component type="Label" name="error" prop:role='["msg-error"]' prop:visible="false"></anvil-component>
+  <div class="ui-row end">
+    <anvil-component type="Button" name="cancel_button" prop:text="Cancel" prop:role='["btn", "btn-ghost"]'></anvil-component>
+    <anvil-component type="Button" name="send_button" prop:text="Send my baloney" prop:role='["btn", "btn-primary"]'></anvil-component>
+  </div>
+</div>

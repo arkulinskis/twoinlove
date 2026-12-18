@@ -1,0 +1,35 @@
+<div class="ui yb-dlg">
+  <anvil-component type="Label" name="heading" prop:role='["dlg-title"]' prop:text="Pack a box"></anvil-component>
+  <p class="muted small">There's no undo for the past. You can name it, keep what it taught you, and agree how it's allowed back out.</p>
+  <label class="ui-field"><span>1. Name it <em>(a short label for the box)</em></span>
+    <anvil-component type="TextBox" name="title_box" prop:placeholder="The missed birthday dinner"></anvil-component>
+  </label>
+  <label class="ui-field"><span>2. What goes in the box</span>
+    <anvil-component type="TextArea" name="what_box" prop:placeholder="What happened, and how it felt. Say it once, fully." prop:height="120"></anvil-component>
+  </label>
+  <label class="ui-field"><span>3. What we keep from it <em>(optional)</em></span>
+    <anvil-component type="TextArea" name="keep_box" prop:placeholder="What it taught us, what we do differently now." prop:height="80"></anvil-component>
+  </label>
+  <div class="ui-field"><span id="yb-lid-cap">4. The lid rule</span>
+    <div class="yb-lids" role="group" aria-labelledby="yb-lid-cap">
+      <anvil-component type="Button" name="l0" prop:text="Only together, by appointment" prop:role='["reason"]'></anvil-component>
+      <anvil-component type="Button" name="l1" prop:text="At our weekly check-in, nowhere else" prop:role='["reason"]'></anvil-component>
+      <anvil-component type="Button" name="l2" prop:text="Only with a counsellor in the room" prop:role='["reason"]'></anvil-component>
+      <anvil-component type="Button" name="l3" prop:text="Sealed for good" prop:role='["reason"]'></anvil-component>
+    </div>
+  </div>
+  <div class="ui-field"><span id="yb-col-cap">Box colour</span>
+    <div class="yb-colors" role="group" aria-labelledby="yb-col-cap">
+      <anvil-component type="Button" name="c0" prop:text="Rose" prop:role='["swatch", "c-rose"]'></anvil-component>
+      <anvil-component type="Button" name="c1" prop:text="Plum" prop:role='["swatch", "c-plum"]'></anvil-component>
+      <anvil-component type="Button" name="c2" prop:text="Lilac" prop:role='["swatch", "c-lilac"]'></anvil-component>
+      <anvil-component type="Button" name="c3" prop:text="Blush" prop:role='["swatch", "c-blush"]'></anvil-component>
+    </div>
+  </div>
+  <p class="small muted">Only you can see your boxes. Never put in a box something that is still happening, or anything that makes you afraid: see Safety.</p>
+  <anvil-component type="Label" name="error" prop:role='["msg-error"]' prop:visible="false"></anvil-component>
+  <div class="ui-row end">
+    <anvil-component type="Button" name="cancel_button" prop:text="Cancel" prop:role='["btn", "btn-ghost"]'></anvil-component>
+    <anvil-component type="Button" name="save_button" prop:text="Pack the box" prop:role='["btn", "btn-primary", "ic-box"]'></anvil-component>
+  </div>
+</div>

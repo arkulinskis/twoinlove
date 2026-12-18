@@ -1,0 +1,1199 @@
+[
+ {
+  "id": "soft-startup",
+  "cat": "talk",
+  "name": "Soft start-up",
+  "line": "Raise a complaint gently, about one situation and your feeling, so your partner can hear it instead of bracing for attack.",
+  "time": "5 minutes",
+  "who": "either",
+  "why": "In John Gottman's lab, the way a conflict talk started tended to predict how it ended: harsh openings (blame, sarcasm, 'you always') usually led to defensive, unhappy conversations, and a study of newlyweds by Carrere and Gottman found the first three minutes predicted later outcomes. A soft start-up describes the situation, says how you feel and asks for something positive. It lowers the odds of defensiveness; it doesn't guarantee a calm reply, especially if your partner is already flooded or the issue is old and raw. The research is correlational, so treat it as a strong habit, not a magic spell.",
+  "steps": [
+   "Pick a calm moment, not the doorway, not bedtime, not when either of you is hungry or rushed.",
+   "Start with 'I' and name your feeling in one or two words: worried, lonely, overwhelmed, hurt.",
+   "Describe the situation like a camera would see it, one event, no 'always' or 'never'.",
+   "Say what you need as a positive request: what you want more of, not what they should stop being.",
+   "Add one appreciation if it is true, such as 'I know you have been swamped this week'.",
+   "Stop talking after the request and let your partner answer before you add anything."
+  ],
+  "script": [
+   "{partner}, I feel ... about ... and I need ...",
+   "{partner}, can I bring something up? I'm feeling stretched about ..., and it would really help if ...",
+   "I'm not blaming you. I just miss ... and I'd love it if we could ..."
+  ],
+  "watch": "Don't hide criticism inside an I-statement, like 'I feel that you are lazy'; that is still an attack.",
+  "source": "Gottman and Silver, The Seven Principles for Making Marriage Work (1999); Carrere and Gottman, 'Predicting divorce among newlyweds from the first three minutes of a marital conflict discussion', Family Process (1999); Gottman Institute, 'Softened Start-Up'.",
+  "widget": "",
+  "tags": [
+   "harsh",
+   "nagging",
+   "complaint",
+   "criticism",
+   "start a conversation",
+   "bring it up",
+   "blame"
+  ]
+ },
+ {
+  "id": "speaker-listener",
+  "cat": "talk",
+  "name": "Speaker-listener (PREP)",
+  "line": "A structured way to talk about a hot topic: one person holds the floor and speaks, the other only paraphrases.",
+  "time": "15 to 30 minutes",
+  "who": "together",
+  "why": "The Speaker-Listener Technique comes from PREP, the Prevention and Relationship Education Program built by Howard Markman, Scott Stanley and colleagues at the University of Denver. It slows a conversation down so each person feels heard before anyone problem-solves. PREP has been tested in many studies over decades, with mixed results: some trials found lower conflict and better communication, and others found small or no long-term effects, especially in lower-risk couples. The technique is a tool inside that program, not a cure. It feels stiff at first; that stiffness is the point, because it blocks interruptions and rebuttals.",
+  "steps": [
+   "Pick a small object to be 'the floor', such as a remote or a mug. Whoever holds it is the speaker.",
+   "Speaker: talk about your own thoughts and feelings in short chunks, a few sentences at a time.",
+   "Listener: paraphrase what you heard in your own words, without arguing, fixing or adding your view.",
+   "Speaker: say 'yes, that's it' or gently correct the paraphrase until it is right.",
+   "Swap the floor after a few rounds so the listener becomes the speaker.",
+   "Problem-solve only after both of you feel understood, and only if you both want to.",
+   "Call a time-out if either of you gets flooded, and agree when to pick it up again."
+  ],
+  "script": [
+   "What I hear you saying is ... Did I get that right?",
+   "{partner}, can I have the floor for a few minutes about ...?",
+   "Is there more you want me to understand before I take the floor?"
+  ],
+  "watch": "Don't sneak a rebuttal into the paraphrase, like 'So you think I'm the problem, which is unfair'.",
+  "source": "Markman, Stanley and Blumberg, Fighting for Your Marriage (3rd ed., 2010); PREP Inc., Speaker-Listener Technique; Markman and Rhoades, 'Relationship education research: current status and future directions', Journal of Marital and Family Therapy (2012).",
+  "widget": "",
+  "tags": [
+   "listen",
+   "interrupt",
+   "not heard",
+   "floor",
+   "PREP",
+   "paraphrase",
+   "structured talk"
+  ]
+ },
+ {
+  "id": "i-statements",
+  "cat": "talk",
+  "name": "I-statements",
+  "line": "Say what you feel and need from your side of the table, instead of describing what is wrong with your partner.",
+  "time": "2 minutes",
+  "who": "either",
+  "why": "Psychologist Thomas Gordon popularised 'I-messages' in the 1970s. A 2018 study by Rogers, Howieson and Neame asked people to rate possible opening lines for a conflict: lines using I-language were seen as less hostile, and the best-rated lines combined I-language with an understanding of the other person's view. That study used written, hypothetical scenarios, so real fights may differ, and tone matters as much as grammar. An I-statement is a way to own your experience; it is not a formula that makes any complaint acceptable.",
+  "steps": [
+   "Notice the 'you' sentence forming in your head, such as 'You never help'.",
+   "Turn it around: name your own feeling first, in a word or two.",
+   "Add the specific situation that set it off, one event, no labels.",
+   "Add what you need or would like, as a clear and doable request.",
+   "If you can, add one line that shows you see their side too."
+  ],
+  "script": [
+   "I feel ... when ... and I'd like ...",
+   "I get it that you're tired too, {partner}. I'm feeling ... and I need ...",
+   "When ... happened, I felt ... Could we ...?"
+  ],
+  "watch": "Saying 'I feel you are selfish' is a you-statement wearing a disguise; name a feeling, not a verdict.",
+  "source": "Gordon, Parent Effectiveness Training (1970); Rogers, Howieson and Neame, 'I understand you feel that way, but I feel this way', PeerJ (2018).",
+  "widget": "",
+  "tags": [
+   "I statement",
+   "blame",
+   "you always",
+   "feelings",
+   "how to say it",
+   "defensive"
+  ]
+ },
+ {
+  "id": "stress-talk",
+  "cat": "talk",
+  "name": "Stress-reducing conversation",
+  "line": "A daily talk about stress from outside the relationship where you simply take your partner's side and listen.",
+  "time": "20 minutes",
+  "who": "together",
+  "why": "The Gottman Institute recommends a daily stress-reducing conversation of about 20 minutes, often at the end of the workday. Its rules: take turns, don't give advice unless asked, show genuine interest, say you understand, take your partner's side, be a team against the outside stress, show affection and validate feelings. The goal is connection, not solving. The idea rests on Gottman's observational work and on wider research showing that stress from outside can spill into a relationship. There is no big trial of this exact ritual, so judge it by how you both feel after a few weeks.",
+  "steps": [
+   "Pick a regular time, like after dinner, and set the timer for about 20 minutes.",
+   "Agree on the topic: stress from outside the two of you, like work, family, health or friends.",
+   "Take turns, roughly ten minutes each, with one person talking and the other listening.",
+   "Listener: ask questions, nod, say 'that makes sense', and leave advice out unless asked.",
+   "Take their side, even if you can see the boss's point of view. Today, you are on their team.",
+   "End with a small sign of affection: a hug, a hand on the shoulder, 'I'm glad you told me'."
+  ],
+  "script": [
+   "How was your day, really, {partner}? What was the hardest part?",
+   "That sounds exhausting. No wonder you're wiped out.",
+   "Do you want ideas, or do you just want me to listen right now?"
+  ],
+  "watch": "Don't use this time to raise complaints about each other; save those for a check-in or State of the Union.",
+  "source": "Gottman Institute, 'How to Have a Stress-Reducing Conversation'; Gottman and Silver, The Seven Principles for Making Marriage Work (1999); Neff and Karney on stress spillover, Personality and Social Psychology Bulletin (2004).",
+  "widget": "timer:20",
+  "tags": [
+   "stress",
+   "bad day",
+   "venting",
+   "listen",
+   "support",
+   "after work",
+   "daily ritual"
+  ]
+ },
+ {
+  "id": "state-of-union",
+  "cat": "talk",
+  "name": "State of the Union",
+  "line": "A weekly hour to share appreciations, talk through one issue calmly and ask what would help each of you feel loved.",
+  "time": "1 hour weekly",
+  "who": "together",
+  "why": "The State of the Union meeting is a ritual from John and Julie Gottman, described in What Makes Love Last? and on the Gottman Institute site. It opens with appreciations (they suggest five each), then works through one issue in a structured way, and ends with each person saying one thing the other can do to help them feel loved or connected in the coming week. A weekly slot means small problems get aired before they pile up. It is based on clinical practice and their research on positivity and repair; there are no direct trials of the meeting itself. On busy weeks a 15 to 20 minute version is fine.",
+  "steps": [
+   "Book the same hour each week, phones away, somewhere comfortable.",
+   "Start with appreciations: each of you names a few specific things the other did this week.",
+   "Ask 'how are we doing?' and let each person rate the week briefly.",
+   "Pick one issue only. Speaker uses a soft start-up; listener paraphrases before replying.",
+   "Look for one small agreement or experiment, not a total solution.",
+   "End by each asking: what can I do to make you feel loved this week?",
+   "Write the agreement down so next week you can check in on it."
+  ],
+  "script": [
+   "Five things I appreciated this week, {partner}: ...",
+   "One thing I'd like us to talk about this week is ...",
+   "What can I do to make you feel loved this week?"
+  ],
+  "watch": "Don't let the meeting become a weekly grievance list; one issue per meeting, and keep the appreciations real.",
+  "source": "Gottman and Gottman, What Makes Love Last? (2012); Gottman Institute, 'How to Have a State of the Union Meeting'; Gottman, The Science of Trust (2011).",
+  "widget": "timer:60",
+  "tags": [
+   "weekly meeting",
+   "check in",
+   "appreciations",
+   "planning",
+   "ritual",
+   "relationship meeting"
+  ]
+ },
+ {
+  "id": "dreams-in-conflict",
+  "cat": "talk",
+  "name": "Dreams within conflict",
+  "line": "Find the life dream or value hidden inside a stuck argument, so you can understand it instead of fighting over the surface.",
+  "time": "45 minutes",
+  "who": "together",
+  "why": "Gottman's research found that most couple conflicts, roughly two thirds in his studies, are perpetual: they come from lasting differences in personality or values and never fully go away. Happy couples don't solve them; they learn to talk about them with humour and respect. When a perpetual problem becomes gridlocked, Gottman suggests there is usually a dream underneath, such as security, freedom, adventure or honouring family. The exercise helps each person explain the story behind their position. It won't always produce agreement, and it isn't meant to; it aims for understanding and a temporary compromise you can live with.",
+  "steps": [
+   "Choose one recurring, stuck issue, like saving versus travelling, or where to live.",
+   "Speaker: tell the story behind your position. Where does it come from, and what does it mean to you?",
+   "Listener: ask questions from the deck and keep your own view out of it for now.",
+   "Listener: summarise the dream you heard, such as 'For you, a savings cushion means never feeling like you did as a kid'.",
+   "Swap roles and repeat, giving the same patience.",
+   "Each draw two circles: the inner part you can't give up, the outer part where you can flex.",
+   "Find a small, temporary compromise that honours both dreams and agree to review it in a few months."
+  ],
+  "script": [
+   "{partner}, what does this mean to you, deep down?",
+   "Is there a story from your past behind this?",
+   "What would your ideal look like, if anything were possible?"
+  ],
+  "watch": "Don't try to persuade during the listening turn; the moment you argue, the dream goes back into hiding.",
+  "source": "Gottman and Silver, The Seven Principles for Making Marriage Work (1999), chapters on perpetual problems and gridlock; Gottman Institute, 'Dreams Within Conflict'.",
+  "widget": "deck:dreams",
+  "tags": [
+   "gridlock",
+   "same fight",
+   "values",
+   "perpetual problem",
+   "compromise",
+   "dreams",
+   "stuck"
+  ]
+ },
+ {
+  "id": "mirror-validate",
+  "cat": "talk",
+  "name": "Mirror and validate",
+  "line": "Imago-style dialogue: repeat back what you heard, say how it makes sense, then guess how your partner feels.",
+  "time": "20 minutes",
+  "who": "together",
+  "why": "Harville Hendrix and Helen LaKelly Hunt built the Imago Dialogue, with three steps: mirroring (say back what you heard), validation (say what makes sense about it) and empathy (name the feelings you imagine). The steps overlap with skills that many approaches teach, and validation in particular has research support as a way to lower emotional arousal. Research on Imago Relationship Therapy itself is small: a 2017 randomised trial found gains in satisfaction that the authors judged not clinically significant, so we offer this as a useful structure, not a proven treatment. Validating does not mean agreeing; it means saying 'given how you see it, I understand why you feel that way'.",
+  "steps": [
+   "Sender: ask for a dialogue and say what you want to talk about in a sentence or two.",
+   "Receiver: mirror: 'If I got it, you said ... Did I get it? Is there more?'",
+   "Keep asking 'is there more?' until the sender says that's all for now.",
+   "Receiver: validate: 'That makes sense to me, because ...'",
+   "Receiver: empathise: 'I imagine you might be feeling ... Is that right?'",
+   "Swap roles if there is time, or schedule the swap for another evening."
+  ],
+  "script": [
+   "Let me see if I got it, {partner}. You said ... Did I get that?",
+   "That makes sense to me, because ...",
+   "I imagine you might feel ... Is that it?"
+  ],
+  "watch": "Don't skip validation because you disagree; you can validate someone's logic without signing up for their conclusion.",
+  "source": "Hendrix, Getting the Love You Want (1988, updated 2019 with Hunt); Imago Relationships International, 'Imago Dialogue'; Gehlert, Schmidt, Giegerich and Luquet, 'Randomized controlled trial of Imago Relationship Therapy', Journal of Couple and Relationship Therapy (2017).",
+  "widget": "",
+  "tags": [
+   "Imago",
+   "mirroring",
+   "validation",
+   "empathy",
+   "not understood",
+   "dialogue",
+   "listening"
+  ]
+ },
+ {
+  "id": "time-out",
+  "cat": "repair",
+  "name": "The 20-minute time-out",
+  "line": "When either of you is flooded, pause the fight for at least 20 minutes, calm your body, then come back.",
+  "time": "20 minutes or more",
+  "who": "together",
+  "why": "Gottman calls it 'flooding': in a heated fight the body goes into fight-or-flight, heart rate climbs and it becomes very hard to listen or think clearly. In his lab, couples did better after a break in which they did something calming and stopped rehearsing the argument. He recommends at least 20 minutes, because the body takes time to settle. A time-out works only if you both agree on it in advance and the person who calls it promises to come back. A time-out that becomes walking away for good is stonewalling, not repair.",
+  "steps": [
+   "Agree in a calm moment on a signal word or hand sign that means 'I'm flooded, I need a break'.",
+   "When you notice a racing heart, tight chest or that you've stopped hearing, use the signal.",
+   "Say when you'll be back, such as 'in 20 minutes' or 'after dinner'. Then go to separate rooms.",
+   "Do something soothing: slow breathing, a walk, music, a shower. Stop replaying the fight.",
+   "Watch for 'innocent victim' or 'righteous anger' thoughts and gently let them pass.",
+   "Come back at the agreed time, even if only to say you need a bit longer.",
+   "Restart gently, with a soft start-up or by naming your part."
+  ],
+  "script": [
+   "{partner}, I'm flooded. I need 20 minutes and then I'll come back.",
+   "I'm not leaving the conversation. I'm leaving the fight, and I'll be back at ...",
+   "I'm calmer now. Can we try again?"
+  ],
+  "watch": "Don't use the break to text friends about how unfair your partner is; that keeps your body in fight mode.",
+  "source": "Gottman and Silver, The Seven Principles for Making Marriage Work (1999); Gottman Institute, 'Flooding' and 'The Four Horsemen: Stonewalling'; Gottman, What Predicts Divorce? (1994).",
+  "widget": "timer:20",
+  "tags": [
+   "flooding",
+   "time out",
+   "break",
+   "too heated",
+   "calm down",
+   "shouting",
+   "pause"
+  ]
+ },
+ {
+  "id": "repair-attempts",
+  "cat": "repair",
+  "name": "Repair attempts",
+  "line": "Small words or gestures mid-argument that put the brakes on, like a joke, a touch or 'I'm sorry, let me try again'.",
+  "time": "Seconds",
+  "who": "either",
+  "why": "Gottman describes repair attempts as any statement or action, silly or otherwise, that stops negativity from escalating. In his research, what set stable couples apart was not an absence of conflict but whether their repair attempts landed. Repairs succeed more often when there is a store of friendship and goodwill, so they work best alongside the everyday habits in this app. Gottman's lists of repair phrases are practical aids, not tested scripts. A repair also needs a receiver: part of the skill is noticing your partner's clumsy attempt and accepting it.",
+  "steps": [
+   "Learn your own repairs: what phrases or gestures calm you down when your partner uses them?",
+   "Swap lists with your partner in a calm moment so you both know what works.",
+   "In a fight, try one: 'Let me try that again', 'I see your point', 'Can we take a breath?'",
+   "Accept a repair when one is offered, even if it is clumsy. Say 'okay' and soften.",
+   "If a repair misses, try another kind: humour, touch, an apology, or a short break."
+  ],
+  "script": [
+   "{partner}, let me try that again.",
+   "I'm getting defensive. Can you say that one more time?",
+   "We're on the same team here. Can we slow down?"
+  ],
+  "watch": "Don't reject a repair because it was imperfect; a clumsy olive branch is still an olive branch.",
+  "source": "Gottman and Silver, The Seven Principles for Making Marriage Work (1999); Gottman Institute, 'The Art of Repair' and repair checklist; Gottman, The Marriage Clinic (1999).",
+  "widget": "",
+  "tags": [
+   "repair",
+   "make up",
+   "de-escalate",
+   "sorry",
+   "calm a fight",
+   "olive branch"
+  ]
+ },
+ {
+  "id": "five-part-apology",
+  "cat": "repair",
+  "name": "The five-part apology",
+  "line": "An apology with the parts that matter most: responsibility, regret, a short why, a repair offer and a change.",
+  "time": "10 minutes",
+  "who": "either",
+  "why": "A 2016 study by Roy Lewicki and colleagues tested six parts of an apology: expressing regret, explaining what went wrong, acknowledging responsibility, declaring repentance, offering repair and asking for forgiveness. Acknowledging responsibility mattered most, offering repair came second, and asking for forgiveness mattered least. More parts generally helped. The study used written apologies in mostly work-like scenarios, so tone and timing in a relationship will matter too. Our five parts follow those findings and leave 'please forgive me' optional, since forgiveness is your partner's to give, on their own clock.",
+  "steps": [
+   "Own it: say what you did, plainly, with no 'if' and no 'but'.",
+   "Say you regret it, and name the impact on your partner, not just your intention.",
+   "Explain briefly what was going on for you, without turning it into an excuse.",
+   "Offer to repair: ask what would help, or suggest something concrete.",
+   "Say what you'll do differently next time, and then actually do it.",
+   "Let your partner respond in their own time; don't demand instant forgiveness."
+  ],
+  "script": [
+   "{partner}, I was wrong to ... I'm sorry.",
+   "I can see it left you feeling ...",
+   "What happened on my side was ..., but that's not an excuse.",
+   "Is there something I can do to make it right?",
+   "Next time I'll ..."
+  ],
+  "watch": "Avoid 'I'm sorry you feel that way'; it apologises for their feelings instead of your actions.",
+  "source": "Lewicki, Polin and Lount, 'An Exploration of the Structure of Effective Apologies', Negotiation and Conflict Management Research (2016); Chapman and Thomas, The Five Languages of Apology (2006).",
+  "widget": "",
+  "tags": [
+   "apology",
+   "sorry",
+   "how to apologize",
+   "make it right",
+   "accountability",
+   "no apology"
+  ]
+ },
+ {
+  "id": "after-the-fight",
+  "cat": "repair",
+  "name": "Aftermath of a fight",
+  "line": "Once you are both calm, look back at a fight together like a film, to understand it rather than replay it.",
+  "time": "30 to 45 minutes",
+  "who": "together",
+  "why": "The Gottmans' 'Aftermath of a Fight or Regrettable Incident' exercise has five steps: share feelings, describe your realities and validate each other, name triggers, accept responsibility for your part, and make a constructive plan. The idea is to sit as an audience watching the fight on a stage, not as the actors. It comes from Gottman Method Couples Therapy, which has research support as a whole, though this exercise has not been tested on its own. It works best a day or more after the fight, when both bodies are calm, and it needs both people willing to look at their own part.",
+  "steps": [
+   "Wait until you are both calm, at least a few hours later, and agree to talk.",
+   "Feelings: each say how you felt during the fight, just the words, like hurt, unheard, scared.",
+   "Realities: each describe what you saw and needed. The other summarises and validates.",
+   "Triggers: share any old wound or memory that made the moment hit harder.",
+   "Responsibility: each name your own part, such as 'I'd been stressed and was snappy'.",
+   "Plan: each say one thing you'll do next time, and one thing your partner could do."
+  ],
+  "script": [
+   "{partner}, can we look back at last night? I want to understand it, not redo it.",
+   "During that fight I felt ...",
+   "What I needed in that moment was ...",
+   "My part in it was ..."
+  ],
+  "watch": "Don't restart the fight; if voices rise, call a time-out and try again another day.",
+  "source": "Gottman Institute, 'The Aftermath of a Fight or Regrettable Incident'; Gottman and Gottman, Ten Lessons to Transform Your Marriage (2006); Gottman Institute, 'Manage Conflict: The Aftermath of a Fight'.",
+  "widget": "deck:repair",
+  "tags": [
+   "after a fight",
+   "regrettable incident",
+   "repair",
+   "understand the fight",
+   "debrief",
+   "make up"
+  ]
+ },
+ {
+  "id": "hold-me-tight",
+  "cat": "repair",
+  "name": "Hold Me Tight talk",
+  "line": "Sue Johnson's conversation for reaching each other under the fight: naming the fear and asking for closeness directly.",
+  "time": "45 minutes",
+  "who": "together",
+  "why": "Emotionally Focused Therapy (EFT), developed by Sue Johnson and Leslie Greenberg, sees many fights as protest about disconnection: one partner pursues, the other withdraws, and both feel alone. EFT has a strong research base of randomised trials as a therapy. Johnson's book Hold Me Tight turns it into seven conversations for couples to try at home, starting with spotting your 'demon dialogue' and finding the raw spots. The book and workshop version have been studied less than the therapy. This tool covers the core talk; for deep hurts or long patterns, an EFT therapist is the next step.",
+  "steps": [
+   "Name your cycle together: 'When I pursue, you withdraw, and then I pursue harder.' Make the cycle the enemy.",
+   "Each share the softer feeling under your move, like fear of not mattering or fear of failing.",
+   "Recall one recent rocky moment and replay it slowly, saying what you each felt underneath.",
+   "Speaker: ask directly for what you need, such as 'I need to know I matter to you'.",
+   "Listener: respond with warmth first, even a simple 'you do matter to me', before anything else.",
+   "Swap, and close with a hug or touch if you both want it."
+  ],
+  "script": [
+   "{partner}, when we fight I get loud because I'm scared I don't matter to you.",
+   "When I go quiet, it's because I feel like I can't get it right.",
+   "What I really need from you is ...",
+   "Can you hold me for a minute?"
+  ],
+  "watch": "Don't use this talk to analyse your partner's attachment style; speak only for your own fear and need.",
+  "source": "Johnson, Hold Me Tight: Seven Conversations for a Lifetime of Love (2008); Johnson et al., 'The effectiveness of emotionally focused marital therapy: status and challenges', Clinical Psychology: Science and Practice (1999); Wiebe and Johnson (2016) review.",
+  "widget": "",
+  "tags": [
+   "EFT",
+   "Sue Johnson",
+   "pursue withdraw",
+   "disconnection",
+   "attachment",
+   "closeness",
+   "fear"
+  ]
+ },
+ {
+  "id": "reach-forgiveness",
+  "cat": "repair",
+  "name": "REACH forgiveness",
+  "line": "Everett Worthington's five steps to forgive a hurt at your own pace, without pretending it didn't happen.",
+  "time": "A few sessions",
+  "who": "solo",
+  "why": "REACH stands for Recall the hurt, Empathise, give the Altruistic gift of forgiveness, Commit, and Hold on. Psychologist Everett Worthington built it after his own mother was murdered. A 2014 meta-analysis by Wade, Hoyt, Kidwell and Worthington found that forgiveness interventions in general helped people forgive more, and that more time spent on them meant more forgiveness. Forgiving is an inner change; it is not excusing, forgetting or reconciling. You can forgive and still keep a boundary. If the hurt is ongoing abuse, safety comes first, not forgiveness work.",
+  "steps": [
+   "Recall: write down what happened, plainly, without making yourself the villain or the other person a monster.",
+   "Empathise: try to imagine the other person's state of mind at the time. Understanding is not excusing.",
+   "Altruistic gift: remember a time you were forgiven, and consider offering that as a gift.",
+   "Commit: write or say 'I forgive ... for ...', and keep the note somewhere safe.",
+   "Hold on: when the hurt comes back, reread your note; a returning feeling doesn't undo the forgiveness.",
+   "Give it time. Do the steps over several days if you need to."
+  ],
+  "script": [
+   "What happened was ..., and it hurt because ...",
+   "I forgive {partner} for ...",
+   "I can forgive this and still ask for ..."
+  ],
+  "watch": "Don't push yourself to forgive on a deadline or to please someone; forced forgiveness tends not to hold.",
+  "source": "Worthington, Forgiving and Reconciling (2003); evworthington-forgiveness.com, 'REACH Forgiveness'; Wade, Hoyt, Kidwell and Worthington, meta-analysis of forgiveness interventions, Journal of Consulting and Clinical Psychology (2014).",
+  "widget": "",
+  "tags": [
+   "forgive",
+   "forgiveness",
+   "resentment",
+   "hurt",
+   "let go",
+   "grudge",
+   "REACH"
+  ]
+ },
+ {
+  "id": "turn-toward",
+  "cat": "closeness",
+  "name": "Turning toward bids",
+  "line": "Notice your partner's small bids for attention and respond, even briefly, instead of missing or brushing them off.",
+  "time": "All day, seconds each",
+  "who": "either",
+  "why": "Gottman defines a bid as any attempt to get attention, affection or connection: 'look at that bird', a sigh, a hand on your arm. In his six-year follow-up of newlyweds, couples who stayed married had turned toward each other's bids about 86 percent of the time in the lab, while couples who later divorced had done so about 33 percent of the time. That is one longitudinal study and it shows a link, not proof that turning toward alone saves relationships. Still, the habit is cheap, and it builds the goodwill that makes conflict easier.",
+  "steps": [
+   "Spend one evening just noticing bids: comments, questions, sighs, touches, shared links.",
+   "Respond to each one you can, even with a look up, a 'hm?' or 'oh wow'.",
+   "If you can't engage now, turn toward with a time: 'I want to hear this, give me five minutes.'",
+   "Make your own bids clearer, such as 'Can you come look at this with me?'",
+   "At the end of the week, tell each other one bid that felt good to have answered."
+  ],
+  "script": [
+   "Tell me more, {partner}.",
+   "I want to hear this. Can I finish this email first, two minutes?",
+   "Oh, show me."
+  ],
+  "watch": "Don't keep score of missed bids; missing some is normal, and the aim is more turning toward, not perfection.",
+  "source": "Gottman and DeClaire, The Relationship Cure (2001); Gottman Institute, 'Turn Toward Instead of Away'; Gottman and Silver, The Seven Principles for Making Marriage Work (1999).",
+  "widget": "",
+  "tags": [
+   "bids",
+   "attention",
+   "ignored",
+   "connection",
+   "small moments",
+   "turning away"
+  ]
+ },
+ {
+  "id": "six-second-kiss",
+  "cat": "closeness",
+  "name": "The six-second kiss",
+  "line": "A daily kiss that lasts about six seconds, long enough to stop rushing and actually notice each other.",
+  "time": "6 seconds",
+  "who": "together",
+  "why": "John Gottman suggests a six-second kiss as a daily ritual of connection: too long to be a peck on the way out the door, long enough to feel like a small moment of romance. It is a practical suggestion from his clinical work, not something tested in its own study, and there is nothing magical about the number six. What the research does support more broadly is that everyday affection and rituals of connection go along with happier relationships. If kissing isn't comfortable for one of you right now, a long hug works the same way.",
+  "steps": [
+   "Pick one daily moment: leaving for work, coming home, or before sleep.",
+   "Stop what you are doing and turn your whole body toward your partner.",
+   "Kiss for about six seconds, slowly; count in your head the first few times if it helps.",
+   "Say one warm word when you part, like 'love you' or 'see you tonight'.",
+   "If one of you isn't up for kissing, swap for a long hug; consent always comes first."
+  ],
+  "script": [],
+  "watch": "Don't make it a duty to tick off; if it starts feeling forced, talk about it rather than going through the motions.",
+  "source": "Gottman and Gottman, Eight Dates (2019); Gottman Institute, 'The Six-Second Kiss'; Gottman Institute, 'The Magic Six Hours'.",
+  "widget": "",
+  "tags": [
+   "kiss",
+   "affection",
+   "ritual",
+   "romance",
+   "goodbye",
+   "daily habit"
+  ]
+ },
+ {
+  "id": "two-two-two",
+  "cat": "closeness",
+  "name": "The 2-2-2 rule",
+  "line": "A date every 2 weeks, a weekend away every 2 months, a week away every 2 years.",
+  "time": "Ongoing",
+  "who": "together",
+  "why": "The 2-2-2 rule is a popular rule of thumb, not a research finding; no study has tested these exact numbers. What research does suggest is that doing new and exciting things together helps: Arthur Aron and colleagues found in 2000 that couples who did a short novel, mildly challenging task together reported higher relationship quality afterwards than couples doing a routine one, and later trials found similar effects. Treat 2-2-2 as a planning prompt. If money, kids or health rule out a week away, scale it down: a new walk, a cheap local adventure, a night at a friend's empty flat.",
+  "steps": [
+   "Open your calendars together and book the next date night within two weeks.",
+   "Plan something new for at least some dates: a different place, class or activity.",
+   "Pick a weekend in the next two months, even a night nearby or a staycation with the phones off.",
+   "Talk about a bigger trip in the next two years and start a small savings pot for it.",
+   "Trade who plans each date so the mental load is shared."
+  ],
+  "script": [
+   "{partner}, can we book a date this week? I'll plan this one.",
+   "What's something neither of us has done before that we could try?"
+  ],
+  "watch": "Don't let the big trip become a source of guilt; regular small, new outings matter more than one perfect holiday.",
+  "source": "Aron, Norman, Aron, McKenna and Heyman, 'Couples' shared participation in novel and arousing activities and experienced relationship quality', Journal of Personality and Social Psychology (2000); Coulter and Malouff (2013), Couple and Family Psychology.",
+  "widget": "",
+  "tags": [
+   "date night",
+   "holiday",
+   "weekend away",
+   "novelty",
+   "boring",
+   "rut",
+   "time together"
+  ]
+ },
+ {
+  "id": "thirty-six",
+  "cat": "closeness",
+  "name": "The 36 questions",
+  "line": "Arthur Aron's three sets of questions that move from light to deep, a structured way to keep learning each other.",
+  "time": "45 to 60 minutes",
+  "who": "together",
+  "why": "In 1997 Arthur Aron and colleagues published a lab method for creating closeness: pairs took turns answering three sets of questions that got gradually more personal. Pairs who did the deep questions felt closer than pairs making small talk. Important limit: the study was with strangers, and it measured closeness, not love. The 'fall in love' fame came later from press coverage. For long-term couples, the useful idea is gradual, mutual self-disclosure plus responsiveness, which other research links to intimacy. Our love maps deck applies the same idea to couples who already know each other.",
+  "steps": [
+   "Find a quiet hour with no screens. Sit facing each other.",
+   "Draw a card, read it aloud, and both answer, taking turns to go first.",
+   "Go slowly. Ask a follow-up before moving on: 'what was that like for you?'",
+   "Move from lighter questions toward deeper ones only as fast as feels comfortable for both of you.",
+   "Skip any question either of you doesn't want to answer, no explanation needed.",
+   "End by telling each other one thing you learned tonight."
+  ],
+  "script": [
+   "{partner}, I want to know you better, even after all this time. Can we try some questions?",
+   "What surprised me tonight was ..."
+  ],
+  "watch": "Don't turn answers into ammunition later; what's shared here is a gift, not evidence.",
+  "source": "Aron, Melinat, Aron, Vallone and Bator, 'The experimental generation of interpersonal closeness', Personality and Social Psychology Bulletin (1997); Reis and Shaver (1988) intimacy process model; Gottman, love maps.",
+  "widget": "deck:love-maps",
+  "tags": [
+   "36 questions",
+   "deep questions",
+   "get to know",
+   "date night",
+   "intimacy",
+   "talk"
+  ]
+ },
+ {
+  "id": "appreciation",
+  "cat": "closeness",
+  "name": "Fondness and appreciation",
+  "line": "Say specific thanks and admiration out loud, daily, so the good things your partner does don't go unseen.",
+  "time": "2 minutes a day",
+  "who": "either",
+  "why": "Gottman calls this the 'fondness and admiration system' and sees it as an antidote to contempt. Separate research supports the idea: Sara Algoe's 'find, remind, and bind' theory holds that gratitude helps people notice and bond with responsive partners, and Gordon, Impett and colleagues found in 2012 that people who felt more appreciated by their partner were more appreciative back and more likely to stay in the relationship nine months later. These are mostly correlational studies, so gratitude helps but doesn't fix deep problems alone. Specific thanks work better than vague praise.",
+  "steps": [
+   "Each day, notice one thing your partner did, however small.",
+   "Say it specifically: what they did, and what it meant to you.",
+   "Once a week, name a quality you admire in them, with an example.",
+   "Thank them for routine things too, like making coffee or handling a bill.",
+   "Use the deck questions on a quiet evening to go deeper."
+  ],
+  "script": [
+   "{partner}, thank you for ... It made my day easier because ...",
+   "I really admire how you ...",
+   "One thing I love about you is ..."
+  ],
+  "watch": "Don't save appreciation to soften a complaint that follows; let thanks stand on its own.",
+  "source": "Gottman and Silver, The Seven Principles for Making Marriage Work (1999); Algoe, 'Find, remind, and bind', Social and Personality Psychology Compass (2012); Gordon, Impett, Kogan, Oveis and Keltner, Journal of Personality and Social Psychology (2012).",
+  "widget": "deck:appreciation",
+  "tags": [
+   "gratitude",
+   "appreciation",
+   "thank you",
+   "taken for granted",
+   "admiration",
+   "compliments"
+  ]
+ },
+ {
+  "id": "intimacy-menu",
+  "cat": "closeness",
+  "name": "Yes, no, maybe menu",
+  "line": "Each of you privately sorts kinds of closeness into yes, no and maybe, then you compare the overlaps kindly.",
+  "time": "30 minutes",
+  "who": "together",
+  "why": "Yes, no, maybe lists are a common tool among sex therapists and educators: a menu of kinds of affection and intimacy that each partner marks on their own, then shares. The point is to make talking about desire less awkward and to find the overlap, not to argue over the differences. There is little formal research on the lists themselves. Broader research, including work summarised by Emily Nagoski, suggests that couples who can talk openly about sex tend to be more satisfied with it. Every 'no' is respected, without sulking or bargaining.",
+  "steps": [
+   "Each write your own list privately, from cuddling and kissing to things you have been curious about.",
+   "Mark each item yes (I'd like this), maybe (curious, under conditions) or no.",
+   "Agree first: every no is respected, no pressure, no mocking.",
+   "Share only the yes-yes overlaps first, and pick one to enjoy soon.",
+   "Talk about maybes with care: what would make it feel safe or appealing?",
+   "Revisit the list in a few months; desires change over time."
+  ],
+  "script": [
+   "{partner}, I'd love for us to talk about what we each enjoy. No pressure, just curious.",
+   "One yes for me is ...",
+   "A maybe for me is ..., if ..."
+  ],
+  "watch": "Don't treat a 'maybe' as a promise or a 'no' as a challenge to win; consent can change any time.",
+  "source": "Nagoski, Come As You Are (2015, revised 2021); Mallory, Stanton and Handy, 'Couples' sexual communication and dimensions of sexual function: a meta-analysis', Journal of Sex Research (2019).",
+  "widget": "",
+  "tags": [
+   "sex talk",
+   "desire",
+   "yes no maybe",
+   "intimacy",
+   "preferences",
+   "consent",
+   "awkward"
+  ]
+ },
+ {
+  "id": "sensate-focus",
+  "cat": "closeness",
+  "name": "Sensate focus",
+  "line": "Masters and Johnson's step-by-step touch practice that removes the goal of sex, so you can notice sensation without pressure.",
+  "time": "20 to 30 minutes",
+  "who": "together",
+  "why": "William Masters and Virginia Johnson developed sensate focus in the 1960s and described it in Human Sexual Inadequacy (1970). Partners take turns touching each other with the explicit agreement that sex is off the table during the exercises, which removes performance pressure. Later therapists such as Linda Weiner and Constance Avery-Clark stress that the aim is to notice sensation, not to relax or get aroused on cue. It is still widely used by sex therapists, though modern trials are fewer than its reputation suggests. If pain, medical issues or trauma are part of the picture, work with a doctor or sex therapist.",
+  "steps": [
+   "Agree beforehand: during this practice there will be no sex, and either of you can stop anytime.",
+   "Set up a warm, private room. One person is the toucher, the other receives.",
+   "Toucher: touch the back, arms, hands and face slowly, for your own curiosity: notice temperature, texture, pressure.",
+   "Receiver: just notice. Place your hand on the toucher's if you want something changed or stopped.",
+   "Swap roles after 10 to 15 minutes.",
+   "Afterwards share one sensation you noticed, without rating it as good or bad.",
+   "Repeat a few times over weeks before slowly widening what is included, at the pace of the slower person."
+  ],
+  "script": [
+   "{partner}, can we try something slow, with no expectations at all?",
+   "Something I noticed was ..."
+  ],
+  "watch": "Don't break the no-sex agreement even if things feel good; the agreement is what makes the practice work.",
+  "source": "Masters and Johnson, Human Sexual Inadequacy (1970); Weiner and Avery-Clark, Sensate Focus in Sex Therapy (2017); Avery-Clark, Weiner and Adams-Clark, 'Sensate focus for sexual concerns: an updated, critical literature review', Current Sexual Health Reports (2019).",
+  "widget": "",
+  "tags": [
+   "sensate focus",
+   "touch",
+   "pressure",
+   "low desire",
+   "intimacy",
+   "sex therapy",
+   "relax"
+  ]
+ },
+ {
+  "id": "scheduled-intimacy",
+  "cat": "closeness",
+  "name": "Scheduled intimacy",
+  "line": "Put time for closeness on the calendar, so desire has room to show up instead of waiting to strike.",
+  "time": "1 to 2 hours weekly",
+  "who": "together",
+  "why": "Many people expect desire to appear out of nowhere. Rosemary Basson's research and Emily Nagoski's book Come As You Are describe 'responsive desire', which shows up after closeness begins, in a good context, and is common and normal. Scheduling gives responsive desire a chance. Muise, Schimmack and Impett found in 2016 that people in relationships felt happier with more frequent sex only up to about once a week, beyond which there was no further link; that is correlational and not a target. Scheduled time is for closeness of any kind; it is never an obligation to have sex.",
+  "steps": [
+   "Pick a weekly time together, when neither of you is usually exhausted.",
+   "Protect it like any other appointment: kids settled, phones away, door closed.",
+   "Agree that the time is for closeness, and sex is welcome but never owed.",
+   "Set the context that helps each of you: a shower, music, a slow start, talking first.",
+   "If one of you isn't in the mood, stay close in another way: a massage, cuddling, talking.",
+   "Check in after a few weeks about what is working and adjust."
+  ],
+  "script": [
+   "{partner}, could we keep Thursday evening just for us?",
+   "I'd love some closeness tonight. Is a massage and see where it goes okay with you?"
+  ],
+  "watch": "Don't treat the slot as a debt; pressure is one of the strongest brakes on desire.",
+  "source": "Nagoski, Come As You Are (2015, revised 2021); Basson, 'The female sexual response: a different model', Journal of Sex and Marital Therapy (2000); Muise, Schimmack and Impett, Social Psychological and Personality Science (2016).",
+  "widget": "",
+  "tags": [
+   "schedule sex",
+   "low desire",
+   "no time",
+   "responsive desire",
+   "intimacy",
+   "busy",
+   "spark"
+  ]
+ },
+ {
+  "id": "money-date",
+  "cat": "everyday",
+  "name": "Money date",
+  "line": "A relaxed monthly meeting to look at money together, share goals and make one decision, with snacks.",
+  "time": "45 minutes monthly",
+  "who": "together",
+  "why": "Money is one of the most common topics couples argue about. Papp, Cummings and Goeke-Morey found in 2009 that money conflicts were more recurrent and intense than other topics, and Dew, Britt and Huston linked financial disagreements to a higher risk of divorce in 2012. Both studies show links, not causes. A regular money date is a practical habit from financial counsellors, not a tested intervention, but it puts money talk in a calm, planned slot instead of in the middle of a stressful moment. It works with joint, separate or mixed accounts.",
+  "steps": [
+   "Pick a monthly time and make it pleasant: a café, snacks, a nice drink.",
+   "Start with a win: something that went well with money this month.",
+   "Look at the numbers together: what came in, what went out, any surprises.",
+   "Talk about one goal or worry, using the money deck if you want.",
+   "Make one small decision, such as a savings amount or a spending limit.",
+   "End with something fun to look forward to, budgeted for."
+  ],
+  "script": [
+   "{partner}, want to do a money date this weekend? I'll bring the snacks.",
+   "What's one money thing that's been on your mind lately?",
+   "What would feel like enough for you?"
+  ],
+  "watch": "Don't use the money date to audit and shame each other's spending; go for curiosity, not cross-examination.",
+  "source": "Papp, Cummings and Goeke-Morey, 'For richer, for poorer: money as a topic of marital conflict in the home', Family Relations (2009); Dew, Britt and Huston, 'Examining the relationship between financial issues and divorce', Family Relations (2012).",
+  "widget": "deck:money",
+  "tags": [
+   "money",
+   "budget",
+   "finances",
+   "spending",
+   "saving",
+   "money talk",
+   "debt"
+  ]
+ },
+ {
+  "id": "fair-play",
+  "cat": "everyday",
+  "name": "Fair Play",
+  "line": "Eve Rodsky's system for sharing home tasks: whoever owns a task owns all of it, from noticing to doing.",
+  "time": "2 hours to set up",
+  "who": "together",
+  "why": "Eve Rodsky's 2019 book Fair Play uses 100 task cards and one key rule: the person who holds a card owns the whole thing, Conception, Planning and Execution, plus a minimum standard you agree on. This targets the mental load, the invisible work of noticing and planning, which sociologist Allison Daminger has described as cognitive labour: anticipating, identifying, deciding and monitoring. Fair Play is built on Rodsky's interviews and experience, not on controlled trials. It helps many couples make invisible work visible, but it needs regular reviews and doesn't fix a basic disagreement about fairness on its own.",
+  "steps": [
+   "List every recurring home task together, including invisible ones like birthday gifts and school forms.",
+   "For each, agree on a minimum standard: what does 'done' look like?",
+   "Deal the tasks: each person owns some tasks fully, from noticing to finishing.",
+   "Aim for fair, not identical; count time, stress and how often each task comes up.",
+   "Once you hand a task over, stop managing it, reminding or redoing it.",
+   "Review the deal monthly, and redeal when life changes."
+  ],
+  "script": [
+   "{partner}, can we write down everything it takes to run our home? I want us both to see it.",
+   "Would you take over ... from start to finish?",
+   "What standard feels okay to you for ...?"
+  ],
+  "watch": "Don't hand over the doing while keeping the remembering; that leaves the mental load exactly where it was.",
+  "source": "Rodsky, Fair Play (2019); Daminger, 'The cognitive dimension of household labor', American Sociological Review (2019).",
+  "widget": "",
+  "tags": [
+   "chores",
+   "mental load",
+   "housework",
+   "fairness",
+   "invisible work",
+   "Fair Play",
+   "division of labour"
+  ]
+ },
+ {
+  "id": "weekly-check-in",
+  "cat": "everyday",
+  "name": "Weekly check-in",
+  "line": "A short weekly talk about logistics, feelings and one small wish, to keep things from piling up.",
+  "time": "15 to 20 minutes",
+  "who": "together",
+  "why": "A weekly check-in is a lighter cousin of Gottman's State of the Union and of the 'marriage meeting' format described by Marcia Naomi Berger. Its value comes from regularity: small issues get mentioned while they are still small, and calendars get coordinated before they collide. There is no trial of this exact format; it rests on clinical practice and on broader findings that couples who keep up positive, regular connection handle conflict better. Keep it short and predictable so it becomes a habit rather than a dreaded meeting.",
+  "steps": [
+   "Pick a fixed time, like Sunday after breakfast, and keep it short.",
+   "Start with one thing you appreciated about each other this week.",
+   "Do logistics: calendars, meals, money, kids or pets, who does what.",
+   "Each share how you're feeling about the two of you, on a scale of 1 to 10.",
+   "Each name one small wish for the coming week.",
+   "Park bigger issues for a separate talk or the State of the Union."
+  ],
+  "script": [
+   "{partner}, one thing I loved this week was ...",
+   "This week I'm feeling about a ... out of 10 about us, because ...",
+   "One small thing I'd love this week is ..."
+  ],
+  "watch": "Don't let logistics swallow the whole time; feelings and wishes are the parts that keep you close.",
+  "source": "Gottman and Gottman, What Makes Love Last? (2012); Berger, Marriage Meetings for Lasting Love (2014); Gottman Institute, 'How to Have a State of the Union Meeting'.",
+  "widget": "",
+  "tags": [
+   "check in",
+   "weekly",
+   "planning",
+   "calendar",
+   "communication",
+   "routine"
+  ]
+ },
+ {
+  "id": "reunion-ritual",
+  "cat": "everyday",
+  "name": "Reunion ritual",
+  "line": "A few minutes of real greeting when you reunite at the end of the day, before phones, chores or problems.",
+  "time": "5 minutes",
+  "who": "together",
+  "why": "Gottman lists reunions among the rituals of connection that happy couples use, in his 'magic six hours' a week, and Stan Tatkin's work on couple attachment puts special weight on how partners greet each other. The first minutes back together set the tone for the evening. This is a clinical suggestion, not a tested intervention. If one of you needs a short decompression time first, build that into the ritual: a five-minute quiet break before the greeting is still a ritual, as long as you both know it's coming.",
+  "steps": [
+   "Agree on what reunion looks like: a hug, a kiss, eye contact, a few kind words.",
+   "Put phones and bags down first, and turn fully toward each other.",
+   "Hold a hug until you both feel your shoulders drop, often 20 seconds or so.",
+   "Ask one question about their day and listen to the answer.",
+   "Hold problems and logistics for later, unless something is urgent.",
+   "If one of you needs quiet first, agree on a short break, then greet."
+  ],
+  "script": [
+   "Hi {partner}. I missed you today.",
+   "Come here first. Tell me one good thing about your day."
+  ],
+  "watch": "Don't greet with a problem or a task; 'did you pay the bill?' is not hello.",
+  "source": "Gottman and Silver, The Seven Principles for Making Marriage Work (1999), 'the magic six hours'; Tatkin, Wired for Love (2011).",
+  "widget": "",
+  "tags": [
+   "coming home",
+   "greeting",
+   "hug",
+   "ritual",
+   "connection",
+   "after work"
+  ]
+ },
+ {
+  "id": "phone-free",
+  "cat": "everyday",
+  "name": "Phone-free zones",
+  "line": "Agree on times and places where phones are put away, so you are actually with each other.",
+  "time": "Ongoing",
+  "who": "together",
+  "why": "Researchers call it phubbing: snubbing a partner by looking at your phone. Roberts and David (2016) found that people who felt phubbed by their partner reported more conflict about phones and lower relationship satisfaction, and later studies, including daily diary work, found similar links. These studies are mostly correlational, so phones are one factor, not the whole story. A clear, shared rule beats nagging each other in the moment, and it works best when you agree on exceptions, like being on call or waiting for a message from family.",
+  "steps": [
+   "Pick one or two zones together: meals, the bedroom, the first 30 minutes after work.",
+   "Agree on exceptions in advance, like being on call or a sick relative.",
+   "Make it easy: a basket or charging spot outside the bedroom.",
+   "If one of you needs to check, say so: 'I just need to answer this one, two minutes.'",
+   "Try it for two weeks, then talk about what felt different."
+  ],
+  "script": [
+   "{partner}, could we try no phones at dinner for two weeks?",
+   "I need to check one thing, then I'm all yours."
+  ],
+  "watch": "Don't police each other's phones; agree on the rule together and let each person keep their own side of it.",
+  "source": "Roberts and David, 'My life has become a major distraction from my cell phone: partner phubbing and relationship satisfaction among romantic partners', Computers in Human Behavior (2016); McDaniel and Coyne, 'technoference', Psychology of Popular Media Culture (2016).",
+  "widget": "",
+  "tags": [
+   "phone",
+   "screens",
+   "phubbing",
+   "distracted",
+   "scrolling",
+   "attention",
+   "bedroom"
+  ]
+ },
+ {
+  "id": "family-boundaries",
+  "cat": "everyday",
+  "name": "Family boundaries",
+  "line": "Agree as a couple on how much your families shape your life, then each handle your own family.",
+  "time": "30 minutes",
+  "who": "together",
+  "why": "Family therapists going back to Salvador Minuchin describe a couple as a unit that needs a clear boundary around it, close to families but not run by them. Gottman notes that in-law conflict often eases when each partner clearly shows they are on their partner's side. There is no single proven script for in-laws, and cultures differ a lot in how close families are meant to be; what matters is that the two of you agree. Boundaries are about what you will do, not about controlling what relatives do. If a family member is abusive, protecting yourselves comes first.",
+  "steps": [
+   "Talk privately first: what feels too much, too little, or just right with each family?",
+   "Agree on a few specifics: visit length, drop-ins, advice on kids, holidays, money.",
+   "Each person handles conversations with their own family, kindly and firmly.",
+   "Present decisions as joint: 'We've decided', not 'They want'.",
+   "Back each other up in the moment, and debrief privately afterwards.",
+   "Review the boundaries after big events like a new baby or a holiday season."
+  ],
+  "script": [
+   "{partner}, when your family ..., I feel ... Could we agree on ...?",
+   "We love seeing you. We've decided that ...",
+   "I'm on your side here. What would help you most at the visit?"
+  ],
+  "watch": "Don't ask your partner to confront your own family for you; your family, your conversation.",
+  "source": "Minuchin, Families and Family Therapy (1974); Gottman and Silver, The Seven Principles for Making Marriage Work (1999), on in-laws; Apter, What Do You Want from Me? (2009).",
+  "widget": "",
+  "tags": [
+   "in-laws",
+   "family",
+   "boundaries",
+   "parents",
+   "holidays",
+   "mother in law",
+   "interfering"
+  ]
+ },
+ {
+  "id": "the-box",
+  "cat": "past",
+  "name": "The box",
+  "line": "Yaboob's ritual for an old hurt: name it, write it, pack it, and close it with a lid rule you both agree on.",
+  "time": "30 to 45 minutes",
+  "who": "either",
+  "why": "There is no undo for the past, but there are ways to stop it running the present. The box ritual is Yaboob's own idea, so it has not been tested as a whole. It borrows from things that have some evidence: expressive writing about painful events (James Pennebaker) has small but real benefits on average, and Li, Wei and Soman found in 2010 that sealing notes about a regret in an envelope reduced people's negative feelings about it. Boxing is not burying. It only works for hurts that have been talked about, repaired as far as possible, and are no longer happening.",
+  "steps": [
+   "Name it: give the hurt a short, fair title, like 'The missed birthday, 2022'.",
+   "Write it: on one page, what happened, how it felt, and what was said or done to repair it.",
+   "Check: is this over and repaired enough? If not, use the aftermath or forgiveness tools first.",
+   "Pack it: put the page in a real box or envelope, or seal it in the app's box.",
+   "Close it with a lid rule: agree when, how and with whom it can be reopened.",
+   "Say a closing line together or alone, then do something kind for yourselves.",
+   "When the memory pops up, remind yourself: it's in the box, and there is a time to open it."
+  ],
+  "script": [
+   "{partner}, I'd like to put ... in the box. I think we've talked it through.",
+   "This box holds ... It hurt because ... What helped was ...",
+   "We'll open it only if ..."
+  ],
+  "watch": "Don't box something still happening, or something never talked about; that's hiding it, not putting it away.",
+  "source": "Pennebaker and Beall, Journal of Abnormal Psychology (1986); Frattaroli, meta-analysis of experimental disclosure, Psychological Bulletin (2006); Li, Wei and Soman, 'Sealing the emotions genie', Psychological Science (2010).",
+  "widget": "box",
+  "tags": [
+   "past",
+   "old hurt",
+   "let go",
+   "bringing up the past",
+   "box",
+   "closure",
+   "move on"
+  ]
+ },
+ {
+  "id": "lid-rule",
+  "cat": "past",
+  "name": "The lid rule",
+  "line": "Agree when and how a boxed hurt may be opened: together, by appointment, and never in the middle of a fight.",
+  "time": "15 minutes",
+  "who": "together",
+  "why": "Dragging old hurts into a new argument is what many therapists call 'kitchen-sinking', and Gottman's research ties that kind of harsh, piled-on conflict to worse outcomes. The lid rule is Yaboob's own idea: a simple agreement that keeps a boxed hurt from being used as a weapon while leaving a respectful way to revisit it. Untested as a whole, it draws on the same logic as scheduled 'worry time' in anxiety research: giving a thought a set time makes it easier to set aside the rest of the time. If a hurt keeps forcing the lid, it may need more repair, not a tighter lid.",
+  "steps": [
+   "Agree that boxed things are never brought up in the middle of a fight.",
+   "Agree that either of you can ask to open a box, by asking for a time, not on the spot.",
+   "Open it together, calm, with a set time limit, such as 30 minutes.",
+   "Say why you need to open it: a new trigger, an unfinished part, a question.",
+   "Close it again at the end, adding anything new you learned or repaired.",
+   "If one of you breaks the lid rule mid-fight, the other can say 'that's in the box' and call a time-out."
+  ],
+  "script": [
+   "{partner}, I'd like to open the box about ... Could we find a time this week?",
+   "That's in the box. Can we stick to today's thing?",
+   "Something new came up about ..., so I'd like to revisit it together."
+  ],
+  "watch": "Don't use the lid rule to shut down a hurt that's still raw; if it keeps coming back, it needs more care.",
+  "source": "Gottman and Silver, The Seven Principles for Making Marriage Work (1999); Gottman Institute, 'Harsh Start-Up'; Borkovec et al., worry postponement, Behaviour Research and Therapy (1983).",
+  "widget": "",
+  "tags": [
+   "bringing up the past",
+   "kitchen sink",
+   "old fights",
+   "rules",
+   "lid",
+   "past mistakes"
+  ]
+ },
+ {
+  "id": "unsent-letter",
+  "cat": "past",
+  "name": "The unsent letter",
+  "line": "Write everything you feel about a hurt to your partner, or someone else, in a letter you never send.",
+  "time": "20 minutes",
+  "who": "solo",
+  "why": "Writing about painful experiences has been studied since James Pennebaker's research in the 1980s. Meta-analyses, such as Frattaroli's in 2006, found small average benefits for wellbeing, with wide differences between people and studies. The unsent letter is a common therapy exercise built on that idea: you can say what you can't say aloud, without hurting anyone. It works best when you also try to make sense of what happened, rather than just venting the same feelings over and over. If writing makes you feel much worse for days, stop and talk to someone.",
+  "steps": [
+   "Find a private 20 minutes. Write by hand or in a private note.",
+   "Start with 'Dear ...' and write everything you feel, without editing.",
+   "Include what hurt, what you wish had happened, and what you need now.",
+   "In the last part, write what you understand now that you didn't before.",
+   "Do not send it. Keep it, tear it up, or put it in the box.",
+   "Notice what you want to say for real, and say that later, gently."
+  ],
+  "script": [
+   "Dear {partner}, there's something I've never said ...",
+   "What I wish had happened was ...",
+   "What I understand now is ..."
+  ],
+  "watch": "Don't send the letter in a heated moment; it was written for you, not as a message.",
+  "source": "Pennebaker and Beall, Journal of Abnormal Psychology (1986); Pennebaker and Smyth, Opening Up by Writing It Down (3rd ed., 2016); Frattaroli, Psychological Bulletin (2006).",
+  "widget": "",
+  "tags": [
+   "writing",
+   "letter",
+   "feelings",
+   "anger",
+   "hurt",
+   "let it out",
+   "journaling"
+  ]
+ },
+ {
+  "id": "trigger-map",
+  "cat": "past",
+  "name": "Trigger map",
+  "line": "Map the old wounds that make some moments hit harder, so you both know where the tender spots are.",
+  "time": "30 minutes",
+  "who": "either",
+  "why": "Sue Johnson calls them 'raw spots': old hurts, often from earlier relationships or childhood, that make a small event feel huge. The Gottmans call them 'enduring vulnerabilities' and include triggers as a step in the aftermath of a fight. Knowing each other's map helps you see why a late text or a raised voice lands so hard, and treat it with care. This is a reflection exercise from clinical practice, not a diagnostic test. A trigger explains a reaction; it doesn't make your partner responsible for it, and deep trauma deserves a trained therapist.",
+  "steps": [
+   "List three or four recent moments where your reaction felt bigger than the event.",
+   "For each, write what you felt in your body and what you feared it meant.",
+   "Ask: when have I felt this before? Write any older memory that comes up.",
+   "Name the raw spot in a few words, like 'being left out' or 'being criticised'.",
+   "Share your map with your partner when calm, if you want to, and ask about theirs.",
+   "Agree on one thing each can do when a raw spot is touched."
+  ],
+  "script": [
+   "{partner}, one of my raw spots is ... When ... happens, it can feel like ...",
+   "It helps me when you ...",
+   "What are the moments that hit hardest for you?"
+  ],
+  "watch": "Don't use a partner's trigger map against them in a fight; it was shared in trust.",
+  "source": "Johnson, Hold Me Tight (2008), 'Finding the Raw Spots'; Gottman Institute, 'The Aftermath of a Fight or Regrettable Incident'; Gottman and Gottman, Ten Lessons to Transform Your Marriage (2006).",
+  "widget": "",
+  "tags": [
+   "triggers",
+   "overreact",
+   "old wounds",
+   "childhood",
+   "raw spots",
+   "sensitive"
+  ]
+ },
+ {
+  "id": "rebuild-trust",
+  "cat": "past",
+  "name": "Rebuild trust: atone, attune, attach",
+  "line": "Gottman's three phases for recovering from betrayal: atonement, attunement, and building a new attachment.",
+  "time": "Months",
+  "who": "together",
+  "why": "John and Julie Gottman describe affair recovery in three phases. Atone: the partner who betrayed takes full responsibility, answers questions honestly and shows remorse over time. Attune: the couple learns to talk about feelings and needs, and to handle conflict without attacking. Attach: they rebuild closeness and, eventually, physical intimacy. Shirley Glass's work on 'walls and windows' adds that the affair's walls must come down and the couple's windows be opened. Recovery is possible, but this is clinical guidance, and recovery after a betrayal is hard. A couples therapist trained in affair recovery is strongly recommended.",
+  "steps": [
+   "Atone: end the affair or secret fully, and say so clearly.",
+   "Atone: answer questions honestly, and accept that the hurt partner will need to ask more than once.",
+   "Atone: offer transparency, like open calendars, without being asked each time, for an agreed period.",
+   "Attune: use a structured talk weekly to share feelings and needs, not just facts.",
+   "Attune: the hurt partner can ask questions; agree on times so it doesn't fill every day.",
+   "Attach: rebuild rituals of connection and closeness slowly, at the hurt partner's pace.",
+   "Get help: book a couples therapist who works with affairs, ideally early."
+  ],
+  "script": [
+   "{partner}, I did this, and it's on me. Ask me anything.",
+   "I want to understand what this was like for you.",
+   "What would help you feel a bit safer this week?"
+  ],
+  "watch": "Don't rush the hurt partner to 'move on'; pushing for forgiveness usually slows trust down.",
+  "source": "Gottman, The Science of Trust (2011); Gottman and Gottman, 'Atone, attune, attach', Gottman Institute; Glass, Not 'Just Friends' (2003).",
+  "widget": "",
+  "tags": [
+   "affair",
+   "betrayal",
+   "trust",
+   "cheating",
+   "infidelity",
+   "rebuild",
+   "after an affair"
+  ]
+ },
+ {
+  "id": "self-soothe",
+  "cat": "solo",
+  "name": "Self-soothe breathing",
+  "line": "Slow your breathing to calm your body when you feel flooded, anxious or about to say something you'll regret.",
+  "time": "5 minutes",
+  "who": "solo",
+  "why": "When you are flooded, your body is in fight-or-flight, and Gottman's research shows people listen and problem-solve badly in that state. Slowing your breathing is one of the quickest ways to settle the body. A 2018 systematic review by Zaccaro and colleagues found slow breathing, around six breaths a minute, was linked to calmer heart rhythms and to people feeling more relaxed, though many studies were small. Breathing won't solve the problem; it gets you back to a state where you can deal with it. If panic is frequent, talk to a doctor.",
+  "steps": [
+   "Sit or stand somewhere quieter, and put one hand on your belly.",
+   "Breathe in through your nose for about four counts, feeling your belly rise.",
+   "Breathe out slowly through your mouth for about six counts, longer than the in-breath.",
+   "Follow the circle on screen for five minutes, or about 30 breaths.",
+   "Relax your jaw and shoulders on each out-breath.",
+   "When calmer, decide your next step: return to the talk, or ask for more time."
+  ],
+  "script": [],
+  "watch": "Don't use breathing to hold your breath through a fight; leave the room first if you're flooded.",
+  "source": "Zaccaro et al., 'How breath-control can change your life: a systematic review on psycho-physiological correlates of slow breathing', Frontiers in Human Neuroscience (2018); Gottman Institute, 'Flooding'.",
+  "widget": "breath",
+  "tags": [
+   "breathing",
+   "calm down",
+   "anxiety",
+   "flooded",
+   "panic",
+   "stress",
+   "relax"
+  ]
+ },
+ {
+  "id": "own-your-part",
+  "cat": "solo",
+  "name": "Own your part",
+  "line": "Look at a conflict and find your share of it, even when it's small, so you can change what you control.",
+  "time": "15 minutes",
+  "who": "solo",
+  "why": "Gottman names defensiveness as one of the four horsemen that predict trouble, and its antidote is taking responsibility, even for a small part. Terry Real makes a similar point about moving from 'who's right' to 'what do we need'. You can't change your partner directly, but when one person changes their moves, the pattern often shifts. Owning your part is not taking all the blame, and it doesn't apply to abuse: if you're being threatened, controlled or hurt, that is never your part to own.",
+  "steps": [
+   "Write down a recent conflict in two or three sentences, as neutrally as you can.",
+   "List what your partner did that bothered you, then set it aside for now.",
+   "Ask: what did I do, say or not say that fed the problem, even 5 percent?",
+   "Notice any horsemen of your own: criticism, contempt, defensiveness or stonewalling.",
+   "Pick one thing you'll do differently next time.",
+   "If it fits, tell your partner the part you own, without asking them to own theirs in return."
+  ],
+  "script": [
+   "{partner}, I've been thinking about yesterday. My part was ...",
+   "I got defensive when you said ..., and I'm sorry for that.",
+   "Next time I'm going to try ..."
+  ],
+  "watch": "Don't own your part as a trade; 'I admitted mine, now admit yours' turns repair into another fight.",
+  "source": "Gottman Institute, 'The Four Horsemen: Defensiveness'; Gottman and Silver, The Seven Principles for Making Marriage Work (1999); Real, Us: Getting Past You and Me to Build a More Loving Relationship (2022).",
+  "widget": "",
+  "tags": [
+   "my fault",
+   "responsibility",
+   "defensive",
+   "blame",
+   "accountability",
+   "self reflection"
+  ]
+ },
+ {
+  "id": "needs-inventory",
+  "cat": "solo",
+  "name": "Needs inventory",
+  "line": "Find the need under a complaint, such as rest, respect or closeness, so you can ask for it clearly.",
+  "time": "15 minutes",
+  "who": "solo",
+  "why": "Many complaints are needs in disguise: 'You're always on your phone' might mean 'I need to feel I matter'. Marshall Rosenberg's Nonviolent Communication offers a long list of universal needs to help people name what they want. NVC is widely taught, but its research base is thin and mostly small studies. The idea also echoes EFT and Gottman's advice to express a positive need instead of a complaint. Knowing your need doesn't oblige your partner to meet it every time; it helps you both find more ways to meet it, including some you can meet yourself.",
+  "steps": [
+   "Write down a recent complaint about your partner, word for word as it sounded in your head.",
+   "Ask: what was I feeling? Name one or two feelings.",
+   "Ask: what did I need? Pick from rest, respect, closeness, help, fun, order, freedom, being heard.",
+   "Write a request that would meet the need, specific and doable this week.",
+   "List one way you could meet part of that need yourself or with friends.",
+   "When ready, share the request with a soft start-up."
+  ],
+  "script": [
+   "{partner}, I've realised I need more ... Could we ...?",
+   "What I was really missing was ..."
+  ],
+  "watch": "Don't present a need as a demand; a request leaves room for no, and for other ways to meet it.",
+  "source": "Rosenberg, Nonviolent Communication (3rd ed., 2015); Gottman Institute, 'Softened Start-Up'; Johnson, Hold Me Tight (2008).",
+  "widget": "",
+  "tags": [
+   "needs",
+   "what do I want",
+   "complaints",
+   "unmet needs",
+   "ask for help",
+   "NVC"
+  ]
+ },
+ {
+  "id": "values-compass",
+  "cat": "solo",
+  "name": "Values compass",
+  "line": "Choose the kind of partner you want to be, and use it to steer your next move when emotions run high.",
+  "time": "20 minutes",
+  "who": "solo",
+  "why": "This tool comes from Acceptance and Commitment Therapy (ACT), developed by Steven Hayes and colleagues and applied to couples by Russ Harris in ACT with Love. Values are chosen directions, like being kind, honest or playful, not goals you can tick off. ACT has a growing evidence base for many problems, but research on ACT for couples specifically is limited. The idea is simple: when you are hurt or angry, asking 'what would the partner I want to be do now?' can open a choice beyond attacking or shutting down.",
+  "steps": [
+   "Write three to five words for the partner you want to be, such as kind, honest, playful, fair.",
+   "For each, write one small action that shows it, like 'kind: ask about their day'.",
+   "Think of a recent hard moment. What did you do, and did it match your values?",
+   "Plan one values-based move for the next time a similar moment comes up.",
+   "Keep your words somewhere you'll see them, such as a note on your phone.",
+   "Check in weekly: where did you live your values, and where did you drift?"
+  ],
+  "script": [
+   "The partner I want to be is ...",
+   "{partner}, I want to be more ... with you. One thing I'll try is ..."
+  ],
+  "watch": "Don't use your values to judge your partner's behaviour; the compass is for steering yourself.",
+  "source": "Harris, ACT with Love (2009); Hayes, Strosahl and Wilson, Acceptance and Commitment Therapy (2nd ed., 2012).",
+  "widget": "",
+  "tags": [
+   "values",
+   "who I want to be",
+   "self",
+   "ACT",
+   "direction",
+   "choices",
+   "reactive"
+  ]
+ }
+]

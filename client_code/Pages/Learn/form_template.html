@@ -1,0 +1,22 @@
+<anvil-form layout="Yaboob.Layouts.Shell">
+  <anvil-block slot="content">
+    <div class="ui-wrap ">
+      <div class="ui-page-head">
+        <div>
+          <h1>Learn how love works</h1>
+          <p class="muted">Six short courses, four lessons each. Every lesson is a few minutes of reading and three quick questions.</p>
+        </div>
+        <div class="ln-prog">
+          <anvil-component type="Label" name="progress" prop:role='["ln-count"]'></anvil-component>
+          <div class="yb-progress" anvil:name="track" role="img"><span anvil:name="fill"></span></div>
+        </div>
+      </div>
+      <anvil-component type="Label" name="guest_note" prop:role='["msg-note"]' prop:text="Your progress is kept in this browser. Sign up to keep it on every device."></anvil-component>
+      <anvil-component type="RepeatingPanel" name="courses_panel" prop:item_template="Yaboob.Items.CourseBlock" prop:role='["courses"]'></anvil-component>
+      <section class="ln-also">
+        <a class="hm-link" href="#cards"><i class="ic ic-cards"></i><span><b>Talk cards</b><small>Eight decks of questions to ask each other</small></span></a>
+        <a class="hm-link" href="#checks"><i class="ic ic-pulse"></i><span><b>Check-ups</b><small>See where you stand, in a few minutes</small></span></a>
+      </section>
+    </div>
+  </anvil-block>
+</anvil-form>

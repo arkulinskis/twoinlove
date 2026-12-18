@@ -1,0 +1,32 @@
+<anvil-form layout="Yaboob.Layouts.Shell">
+  <anvil-block slot="content">
+    <div class="ui-wrap ">
+      <div class="ui-page-head kn-head">
+        <div>
+          <h1>Untangle a knot</h1>
+          <p class="muted">Find what's going on between you, in plain words. Each knot says what it looks like, what's under it, and what helps.</p>
+        </div>
+      </div>
+      <div class="yb-search" role="search">
+        <i class="ic ic-search" aria-hidden="true"></i>
+        <anvil-component type="TextBox" name="search_box" prop:placeholder="Say it your way: we fight about chores, no sex, my partner shuts down..."></anvil-component>
+        <anvil-component type="Button" name="search_button" prop:text="Find it" prop:role='["btn", "btn-primary"]'></anvil-component>
+      </div>
+      <nav class="yb-chips" aria-label="Areas">
+        <anvil-component type="RepeatingPanel" name="chips_panel" prop:item_template="Yaboob.Items.Chip" prop:role='["contents"]'></anvil-component>
+      </nav>
+      <anvil-component type="Label" name="result_line" prop:role='["fine-print", "kn-result"]'></anvil-component>
+      <anvil-component type="RepeatingPanel" name="cards_panel" prop:item_template="Yaboob.Items.Card" prop:role='["card-grid"]'></anvil-component>
+      <div class="ui-empty" anvil:name="empty">
+        <i class="ic ic-knot"></i>
+        <h2>Nothing matched that</h2>
+        <p>Try other words (fight, money, sex, in-laws, phone, trust), or browse the areas above. The <a href="#checks">check-up</a> can also point you to the right knot.</p>
+      </div>
+      <div class="kn-foot ui-card flat">
+        <h2 class="hm-h">Not sure which knot it is?</h2>
+        <p class="muted">The relationship check-up takes six minutes and ranks where to look first.</p>
+        <a class="ui-btn" href="#check/checkup">Take the check-up <i class="ic ic-arrow"></i></a>
+      </div>
+    </div>
+  </anvil-block>
+</anvil-form>

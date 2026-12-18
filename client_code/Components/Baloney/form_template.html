@@ -1,0 +1,19 @@
+---
+custom_component: true
+properties:
+  - name: kind
+    type: string
+    default_value: ""
+  - name: ref
+    type: string
+    default_value: ""
+  - name: title
+    type: string
+    default_value: ""
+---
+<div class="yb-bal-host">
+  <div class="yb-bal">
+    <anvil-component type="Button" name="bal_button" prop:text="Baloney?" prop:role='["btn", "btn-sm", "bal-btn"]' prop:tooltip="Think this advice is baloney? Tell us why"></anvil-component>
+    <anvil-component type="Label" name="count_label" prop:role='["bal-count"]'></anvil-component>
+  </div>
+</div>

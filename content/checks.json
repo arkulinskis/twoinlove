@@ -1,0 +1,1097 @@
+[
+  {
+    "id": "checkup",
+    "name": "The relationship check-up",
+    "line": "Thirty quick statements across nine parts of your relationship, to see where things feel good and where a knot may be.",
+    "time": "6 minutes",
+    "intro": "Rate how true each statement feels for you right now, across nine areas of couple life. It's our own check, not a validated test, so treat the result as a starting point for a conversation, not a verdict. Answer for yourself; your partner may see things differently, and that's useful too.",
+    "kind": "dims",
+    "scale": [
+      "Not at all",
+      "A little",
+      "Somewhat",
+      "Mostly",
+      "Very much"
+    ],
+    "items": [
+      {
+        "q": "When I talk about something that matters to me, my partner really listens.",
+        "dim": "talk",
+        "rev": false
+      },
+      {
+        "q": "I can tell my partner how I feel without it turning into an argument.",
+        "dim": "talk",
+        "rev": false
+      },
+      {
+        "q": "I often feel my partner misunderstands what I'm trying to say.",
+        "dim": "talk",
+        "rev": true
+      },
+      {
+        "q": "We can talk about hard topics without one of us shutting down.",
+        "dim": "talk",
+        "rev": false
+      },
+      {
+        "q": "Our arguments tend to stay about the issue, not about who we are.",
+        "dim": "fights",
+        "rev": false
+      },
+      {
+        "q": "After a fight, one of us usually reaches out to make up.",
+        "dim": "fights",
+        "rev": false
+      },
+      {
+        "q": "We keep having the same fight and it never gets anywhere.",
+        "dim": "fights",
+        "rev": true
+      },
+      {
+        "q": "In arguments, one of us mocks, sneers or rolls their eyes at the other.",
+        "dim": "fights",
+        "rev": true
+      },
+      {
+        "q": "I trust that my partner is honest with me about important things.",
+        "dim": "trust",
+        "rev": false
+      },
+      {
+        "q": "I feel uneasy about what my partner might be hiding.",
+        "dim": "trust",
+        "rev": true
+      },
+      {
+        "q": "When I need my partner, I can count on them to show up.",
+        "dim": "trust",
+        "rev": false
+      },
+      {
+        "q": "I feel wanted and desired by my partner.",
+        "dim": "close",
+        "rev": false
+      },
+      {
+        "q": "We're affectionate in small ways, not only when it leads to sex.",
+        "dim": "close",
+        "rev": false
+      },
+      {
+        "q": "Lately we feel more like roommates than a couple.",
+        "dim": "close",
+        "rev": true
+      },
+      {
+        "q": "We can talk about our sex life, even when it's awkward.",
+        "dim": "close",
+        "rev": false
+      },
+      {
+        "q": "We can talk about money calmly and openly.",
+        "dim": "money",
+        "rev": false
+      },
+      {
+        "q": "Money decisions in our relationship feel fair to me.",
+        "dim": "money",
+        "rev": false
+      },
+      {
+        "q": "One of us keeps spending, debts or accounts secret from the other.",
+        "dim": "money",
+        "rev": true
+      },
+      {
+        "q": "The planning and remembering at home feels shared fairly between us.",
+        "dim": "home",
+        "rev": false
+      },
+      {
+        "q": "I often feel like the only one who notices what needs doing at home.",
+        "dim": "home",
+        "rev": true
+      },
+      {
+        "q": "We can sort out chores without resentment building up.",
+        "dim": "home",
+        "rev": false
+      },
+      {
+        "q": "We agree well enough on how much time to give family and friends.",
+        "dim": "family",
+        "rev": false
+      },
+      {
+        "q": "I feel my partner backs me up when family members are difficult.",
+        "dim": "family",
+        "rev": false
+      },
+      {
+        "q": "Someone outside our relationship, like an ex or in-law, often comes between us.",
+        "dim": "family",
+        "rev": true
+      },
+      {
+        "q": "We have handled big changes in our life together as a team.",
+        "dim": "change",
+        "rev": false
+      },
+      {
+        "q": "Since a recent life change, we've drifted apart.",
+        "dim": "change",
+        "rev": true
+      },
+      {
+        "q": "We talk about where we want our life to go together.",
+        "dim": "change",
+        "rev": false
+      },
+      {
+        "q": "I can calm myself down when I'm upset with my partner.",
+        "dim": "self",
+        "rev": false
+      },
+      {
+        "q": "I can admit my part when things go wrong between us.",
+        "dim": "self",
+        "rev": false
+      },
+      {
+        "q": "Old hurts from before this relationship often shape how I react to my partner.",
+        "dim": "self",
+        "rev": true
+      }
+    ],
+    "dims": {
+      "talk": {
+        "name": "Talking and listening",
+        "low": "Conversations may often leave you feeling unheard or misunderstood, or hard topics get dropped.",
+        "high": "You mostly feel heard and can say how you feel without a fight starting.",
+        "knots": [
+          "never-listen",
+          "mind-reading",
+          "pursue-withdraw",
+          "feelings-locked"
+        ],
+        "tools": [
+          "speaker-listener",
+          "mirror-validate",
+          "i-statements"
+        ]
+      },
+      "fights": {
+        "name": "Fights and repair",
+        "low": "Fights may repeat, get personal, or end without anyone making up.",
+        "high": "Your fights mostly stay on the issue and you find your way back to each other.",
+        "knots": [
+          "same-fight",
+          "contempt",
+          "escalation",
+          "no-apology"
+        ],
+        "tools": [
+          "soft-startup",
+          "time-out",
+          "repair-attempts",
+          "after-the-fight"
+        ]
+      },
+      "trust": {
+        "name": "Trust and honesty",
+        "low": "Something may be making it hard to feel sure of your partner, whether a past hurt or present secrecy.",
+        "high": "You mostly feel your partner is honest and there for you when it counts.",
+        "knots": [
+          "small-lies",
+          "phone-secrecy",
+          "jealousy",
+          "affair"
+        ],
+        "tools": [
+          "rebuild-trust",
+          "turn-toward",
+          "trigger-map"
+        ]
+      },
+      "close": {
+        "name": "Closeness and sex",
+        "low": "You may feel distant, unwanted or touch starved, or sex has become hard to talk about.",
+        "high": "You feel wanted, affectionate and able to talk about your sex life.",
+        "knots": [
+          "roommates",
+          "desire-mismatch",
+          "touch-starved",
+          "low-sex"
+        ],
+        "tools": [
+          "six-second-kiss",
+          "sensate-focus",
+          "intimacy-menu",
+          "two-two-two"
+        ]
+      },
+      "money": {
+        "name": "Money",
+        "low": "Money talks may be tense, feel unfair, or involve secrets.",
+        "high": "You can talk about money calmly and the decisions feel fair to you.",
+        "knots": [
+          "money-fights",
+          "spender-saver",
+          "money-secrets",
+          "earning-gap"
+        ],
+        "tools": [
+          "money-date",
+          "dreams-in-conflict"
+        ]
+      },
+      "home": {
+        "name": "Home and the mental load",
+        "low": "The planning and remembering at home may fall mostly on one of you, and resentment may be building.",
+        "high": "Home tasks and the thinking behind them feel shared fairly.",
+        "knots": [
+          "mental-load",
+          "chore-war",
+          "tidy-messy"
+        ],
+        "tools": [
+          "fair-play",
+          "weekly-check-in"
+        ]
+      },
+      "family": {
+        "name": "Family, friends and exes",
+        "low": "People outside the couple may be pulling you apart, or you don't feel backed up.",
+        "high": "You mostly agree on family and friends and feel like a team with them.",
+        "knots": [
+          "in-laws",
+          "friends-vs-partner",
+          "ex-shadow",
+          "blended-family"
+        ],
+        "tools": [
+          "family-boundaries",
+          "speaker-listener"
+        ]
+      },
+      "change": {
+        "name": "Life changes",
+        "low": "A big change may have pushed you apart, or you're unsure you want the same future.",
+        "high": "You've faced changes as a team and talk about where you're heading.",
+        "knots": [
+          "new-baby",
+          "kids-took-over",
+          "job-stress",
+          "different-futures"
+        ],
+        "tools": [
+          "state-of-union",
+          "dreams-in-conflict",
+          "stress-talk"
+        ]
+      },
+      "self": {
+        "name": "The part you bring",
+        "low": "Your own stress, old wounds or ways of reacting may be adding weight to the relationship.",
+        "high": "You can mostly calm yourself, own your part and keep old hurts in their place.",
+        "knots": [
+          "old-wounds",
+          "stress-spillover",
+          "anxious-attachment",
+          "losing-yourself"
+        ],
+        "tools": [
+          "self-soothe",
+          "own-your-part",
+          "needs-inventory",
+          "values-compass"
+        ]
+      }
+    }
+  },
+  {
+    "id": "horsemen",
+    "name": "The four horsemen check",
+    "line": "How often criticism, contempt, defensiveness and stonewalling show up in your own fights.",
+    "time": "4 minutes",
+    "intro": "John Gottman named four habits in conflict that predicted trouble in his research. Rate how often you do each thing, not your partner. It's our own check, not a validated test, so treat the result as a starting point for a conversation, not a verdict. A higher score means less of that horseman.",
+    "kind": "dims",
+    "scale": [
+      "Never",
+      "Rarely",
+      "Sometimes",
+      "Often",
+      "Almost always"
+    ],
+    "items": [
+      {
+        "q": "When I raise a problem, I describe it as what's wrong with my partner.",
+        "dim": "criticism",
+        "rev": true
+      },
+      {
+        "q": "I use words like \"you always\" or \"you never\" when I'm upset.",
+        "dim": "criticism",
+        "rev": true
+      },
+      {
+        "q": "I complain about my partner's character, not about a specific thing they did.",
+        "dim": "criticism",
+        "rev": true
+      },
+      {
+        "q": "I start hard conversations with blame instead of with how I feel.",
+        "dim": "criticism",
+        "rev": true
+      },
+      {
+        "q": "I roll my eyes, sneer or use sarcasm with my partner in arguments.",
+        "dim": "contempt",
+        "rev": true
+      },
+      {
+        "q": "I feel I'm a better person than my partner in some way that matters.",
+        "dim": "contempt",
+        "rev": true
+      },
+      {
+        "q": "I mock or imitate my partner when I'm annoyed.",
+        "dim": "contempt",
+        "rev": true
+      },
+      {
+        "q": "I call my partner names or put them down when we argue.",
+        "dim": "contempt",
+        "rev": true
+      },
+      {
+        "q": "When my partner complains, I answer with a complaint about them.",
+        "dim": "defensiveness",
+        "rev": true
+      },
+      {
+        "q": "I explain why it wasn't my fault before I hear the whole complaint.",
+        "dim": "defensiveness",
+        "rev": true
+      },
+      {
+        "q": "I feel like the innocent one when my partner raises a problem.",
+        "dim": "defensiveness",
+        "rev": true
+      },
+      {
+        "q": "I find it hard to say \"you're right, I did that\".",
+        "dim": "defensiveness",
+        "rev": true
+      },
+      {
+        "q": "When an argument heats up, I go silent and stop responding.",
+        "dim": "stonewalling",
+        "rev": true
+      },
+      {
+        "q": "I leave the room in the middle of an argument without saying when I'll be back.",
+        "dim": "stonewalling",
+        "rev": true
+      },
+      {
+        "q": "During fights I look away and act busy so I don't have to engage.",
+        "dim": "stonewalling",
+        "rev": true
+      },
+      {
+        "q": "I feel so overwhelmed in arguments that I shut down inside.",
+        "dim": "stonewalling",
+        "rev": true
+      }
+    ],
+    "dims": {
+      "criticism": {
+        "name": "Criticism",
+        "low": "You often raise problems as attacks on who your partner is, which tends to start a fight.",
+        "high": "You mostly raise complaints about specific things, which your partner can hear.",
+        "knots": [
+          "same-fight",
+          "escalation",
+          "never-listen"
+        ],
+        "tools": [
+          "soft-startup",
+          "i-statements"
+        ]
+      },
+      "contempt": {
+        "name": "Contempt",
+        "low": "Scorn, sarcasm or put-downs show up often. Gottman found contempt the strongest predictor of breakups, so this is worth working on first.",
+        "high": "You rarely speak to your partner from above, even when angry.",
+        "knots": [
+          "contempt",
+          "keeping-score"
+        ],
+        "tools": [
+          "appreciation",
+          "own-your-part"
+        ]
+      },
+      "defensiveness": {
+        "name": "Defensiveness",
+        "low": "You often protect yourself when a complaint comes, which leaves your partner feeling unheard.",
+        "high": "You can usually take in a complaint and own your part.",
+        "knots": [
+          "no-apology",
+          "same-fight"
+        ],
+        "tools": [
+          "own-your-part",
+          "five-part-apology"
+        ]
+      },
+      "stonewalling": {
+        "name": "Stonewalling",
+        "low": "You often shut down during fights, usually because your body is flooded, which can feel to your partner like being left.",
+        "high": "You mostly stay present in fights, or take a planned break and come back.",
+        "knots": [
+          "stonewalling",
+          "pursue-withdraw"
+        ],
+        "tools": [
+          "time-out",
+          "self-soothe"
+        ]
+      }
+    }
+  },
+  {
+    "id": "attachment",
+    "name": "Your attachment style",
+    "line": "A short look at two things that shape how you love: worry about closeness and comfort with it.",
+    "time": "3 minutes",
+    "intro": "This is our own short version inspired by the Experiences in Close Relationships Revised research by Fraley, Waller and Brennan (2000), not the ECR-R itself and not a validated test. It looks at two dimensions, anxiety and avoidance. Styles are tendencies that can shift over time and with different partners, not fixed labels.",
+    "kind": "quadrant",
+    "scale": [
+      "Not at all",
+      "A little",
+      "Somewhat",
+      "Mostly",
+      "Very much"
+    ],
+    "items": [
+      {
+        "q": "I worry that my partner doesn't care about me as much as I care about them.",
+        "dim": "anxiety",
+        "rev": false
+      },
+      {
+        "q": "When my partner is distant, I fear they're losing interest in me.",
+        "dim": "anxiety",
+        "rev": false
+      },
+      {
+        "q": "I need a lot of reassurance that I'm loved.",
+        "dim": "anxiety",
+        "rev": false
+      },
+      {
+        "q": "If my partner doesn't reply for a while, my mind goes to bad places.",
+        "dim": "anxiety",
+        "rev": false
+      },
+      {
+        "q": "I worry that my partner will leave me.",
+        "dim": "anxiety",
+        "rev": false
+      },
+      {
+        "q": "I get upset when I don't get as much closeness as I want.",
+        "dim": "anxiety",
+        "rev": false
+      },
+      {
+        "q": "I feel uncomfortable when my partner wants to be very close.",
+        "dim": "avoidance",
+        "rev": false
+      },
+      {
+        "q": "I prefer not to show my partner how I feel deep down.",
+        "dim": "avoidance",
+        "rev": false
+      },
+      {
+        "q": "I find it hard to depend on my partner.",
+        "dim": "avoidance",
+        "rev": false
+      },
+      {
+        "q": "When things get emotional, I want to pull back and have space.",
+        "dim": "avoidance",
+        "rev": false
+      },
+      {
+        "q": "I'd rather handle problems on my own than lean on my partner.",
+        "dim": "avoidance",
+        "rev": false
+      },
+      {
+        "q": "Talking about my feelings with my partner makes me uneasy.",
+        "dim": "avoidance",
+        "rev": false
+      }
+    ],
+    "dims": {
+      "anxiety": {
+        "name": "Anxiety",
+        "low": "You rarely worry about being loved or left, and distance doesn't set off alarms easily.",
+        "high": "You often worry about the bond and need reassurance; distance can feel like danger.",
+        "knots": [
+          "anxious-attachment",
+          "jealousy",
+          "pursue-withdraw"
+        ],
+        "tools": [
+          "self-soothe",
+          "hold-me-tight",
+          "trigger-map"
+        ]
+      },
+      "avoidance": {
+        "name": "Avoidance",
+        "low": "You're comfortable with closeness and leaning on your partner.",
+        "high": "Closeness and depending on others can feel uncomfortable, so you tend to pull back when feelings run high.",
+        "knots": [
+          "avoidant-partner",
+          "feelings-locked",
+          "stonewalling"
+        ],
+        "tools": [
+          "needs-inventory",
+          "hold-me-tight",
+          "speaker-listener"
+        ]
+      }
+    },
+    "quadrants": {
+      "secure": {
+        "name": "Mostly secure",
+        "text": "You're fairly comfortable with closeness and don't worry much about being left. That doesn't mean no problems; it means you can usually reach for your partner and let them reach for you. Keep doing the small things that keep the bond warm.",
+        "knots": [
+          "same-fight",
+          "different-futures"
+        ],
+        "tools": [
+          "turn-toward",
+          "weekly-check-in"
+        ]
+      },
+      "anxious": {
+        "name": "Leaning anxious",
+        "text": "You care deeply about closeness and distance can set off alarm bells. You may protest by chasing, criticising or seeking reassurance. Learning to calm yourself and to ask for comfort directly, without blame, often helps a lot.",
+        "knots": [
+          "anxious-attachment",
+          "pursue-withdraw",
+          "jealousy"
+        ],
+        "tools": [
+          "self-soothe",
+          "hold-me-tight",
+          "trigger-map"
+        ]
+      },
+      "avoidant": {
+        "name": "Leaning avoidant",
+        "text": "You value independence and may pull back when things get emotional. That can protect you, but your partner may read it as not caring. Small steps toward sharing feelings, and telling your partner when you need space and when you'll be back, can help.",
+        "knots": [
+          "avoidant-partner",
+          "feelings-locked",
+          "stonewalling"
+        ],
+        "tools": [
+          "needs-inventory",
+          "time-out",
+          "speaker-listener"
+        ]
+      },
+      "fearful": {
+        "name": "Both worried and wary",
+        "text": "You may want closeness and fear it at the same time, which can feel confusing for you and your partner. This often has roots in old hurts. Be gentle with yourself; a therapist can be a real help with this pattern.",
+        "knots": [
+          "old-wounds",
+          "anxious-attachment",
+          "avoidant-partner"
+        ],
+        "tools": [
+          "self-soothe",
+          "trigger-map",
+          "values-compass"
+        ]
+      }
+    }
+  },
+  {
+    "id": "conflict",
+    "name": "Pursue or withdraw?",
+    "line": "When things get tense, do you move toward your partner or away? Most of us lean one way.",
+    "time": "3 minutes",
+    "intro": "Rate how often you make each move when there's tension between you and your partner. It's our own check, not a validated test, so treat the result as a starting point for a conversation, not a verdict. Neither move is wrong; each is a way of coping with the same fear.",
+    "kind": "dims",
+    "scale": [
+      "Never",
+      "Rarely",
+      "Sometimes",
+      "Often",
+      "Almost always"
+    ],
+    "items": [
+      {
+        "q": "When something feels off between us, I want to talk about it right away.",
+        "dim": "pursue",
+        "rev": false
+      },
+      {
+        "q": "If my partner pulls away, I follow them to keep the talk going.",
+        "dim": "pursue",
+        "rev": false
+      },
+      {
+        "q": "I raise the same issue again and again until I feel heard.",
+        "dim": "pursue",
+        "rev": false
+      },
+      {
+        "q": "I get louder or more critical when my partner goes quiet.",
+        "dim": "pursue",
+        "rev": false
+      },
+      {
+        "q": "I text or call repeatedly when I feel disconnected.",
+        "dim": "pursue",
+        "rev": false
+      },
+      {
+        "q": "I push for an answer even when my partner says they need time.",
+        "dim": "pursue",
+        "rev": false
+      },
+      {
+        "q": "When an argument starts, I want to get out of it as fast as I can.",
+        "dim": "withdraw",
+        "rev": false
+      },
+      {
+        "q": "I go quiet when my partner is upset with me.",
+        "dim": "withdraw",
+        "rev": false
+      },
+      {
+        "q": "I agree just to make the conflict stop, even when I don't agree.",
+        "dim": "withdraw",
+        "rev": false
+      },
+      {
+        "q": "I need space before I can talk about something upsetting.",
+        "dim": "withdraw",
+        "rev": false
+      },
+      {
+        "q": "I keep busy or distract myself to avoid a hard conversation.",
+        "dim": "withdraw",
+        "rev": false
+      },
+      {
+        "q": "When my partner presses me, I shut down more.",
+        "dim": "withdraw",
+        "rev": false
+      }
+    ],
+    "dims": {
+      "pursue": {
+        "name": "Pursue",
+        "low": "You rarely chase connection during tension; you may wait for your partner to come to you.",
+        "high": "You tend to move toward your partner under stress: more talking, more pushing, more protest.",
+        "knots": [
+          "pursue-withdraw",
+          "anxious-attachment",
+          "never-listen"
+        ],
+        "tools": [
+          "soft-startup",
+          "hold-me-tight",
+          "self-soothe"
+        ]
+      },
+      "withdraw": {
+        "name": "Withdraw",
+        "low": "You rarely pull away; you tend to stay in the conversation when things get tense.",
+        "high": "You tend to move away under stress: going quiet, leaving, or agreeing just to end it.",
+        "knots": [
+          "pursue-withdraw",
+          "stonewalling",
+          "feelings-locked"
+        ],
+        "tools": [
+          "time-out",
+          "speaker-listener",
+          "hold-me-tight"
+        ]
+      }
+    },
+    "note": "Sue Johnson, who developed Emotionally Focused Therapy, describes a common dance: one partner pursues, pushing for connection, and the other withdraws, trying to calm things down. Each move triggers more of the other's. The pattern is the problem, not either person. Naming the dance together, and the fear under each move, is often the first step out of it."
+  },
+  {
+    "id": "feel-loved",
+    "name": "How you feel loved",
+    "line": "Which everyday kinds of care matter most to you right now: words, time, help, gifts or touch.",
+    "time": "3 minutes",
+    "intro": "Rate how much each kind of care means to you. It's our own check, not a validated test, so treat the result as a starting point for a conversation, not a verdict. Most people value all five; the point is to start a talk about what fills you up these days.",
+    "kind": "dims",
+    "scale": [
+      "Not at all",
+      "A little",
+      "Somewhat",
+      "Mostly",
+      "Very much"
+    ],
+    "items": [
+      {
+        "q": "Hearing my partner say they appreciate me makes me feel loved.",
+        "dim": "words",
+        "rev": false
+      },
+      {
+        "q": "A kind message from my partner during the day lifts me up.",
+        "dim": "words",
+        "rev": false
+      },
+      {
+        "q": "I feel hurt for a long time by harsh words from my partner.",
+        "dim": "words",
+        "rev": false
+      },
+      {
+        "q": "Undistracted time with my partner, phones away, means a lot to me.",
+        "dim": "time",
+        "rev": false
+      },
+      {
+        "q": "I feel loved when my partner plans time just for the two of us.",
+        "dim": "time",
+        "rev": false
+      },
+      {
+        "q": "I feel lonely when we're together but my partner is elsewhere in their head.",
+        "dim": "time",
+        "rev": false
+      },
+      {
+        "q": "When my partner takes a task off my plate, I feel cared for.",
+        "dim": "help",
+        "rev": false
+      },
+      {
+        "q": "I feel loved when my partner notices what needs doing without being asked.",
+        "dim": "help",
+        "rev": false
+      },
+      {
+        "q": "It stings when my partner leaves me to handle everything.",
+        "dim": "help",
+        "rev": false
+      },
+      {
+        "q": "A small, thoughtful present from my partner means a lot to me.",
+        "dim": "gifts",
+        "rev": false
+      },
+      {
+        "q": "I treasure things my partner gives me because they thought of me.",
+        "dim": "gifts",
+        "rev": false
+      },
+      {
+        "q": "A forgotten birthday or occasion would really hurt me.",
+        "dim": "gifts",
+        "rev": false
+      },
+      {
+        "q": "A hug or a hand on my back makes me feel close to my partner.",
+        "dim": "touch",
+        "rev": false
+      },
+      {
+        "q": "I feel loved when my partner reaches for me without a reason.",
+        "dim": "touch",
+        "rev": false
+      },
+      {
+        "q": "I feel distant when we go a while without much physical affection.",
+        "dim": "touch",
+        "rev": false
+      }
+    ],
+    "dims": {
+      "words": {
+        "name": "Words",
+        "low": "Kind words are nice for you, but not what you notice most.",
+        "high": "Spoken and written appreciation matters a lot to you; harsh words also land hard.",
+        "knots": [
+          "feeling-unseen",
+          "contempt"
+        ],
+        "tools": [
+          "appreciation",
+          "i-statements"
+        ]
+      },
+      "time": {
+        "name": "Time together",
+        "low": "Shared time matters, but not as the main way you feel cared for.",
+        "high": "Undistracted time together is central for you; distracted time can feel lonely.",
+        "knots": [
+          "roommates",
+          "feeling-unseen",
+          "kids-took-over"
+        ],
+        "tools": [
+          "phone-free",
+          "two-two-two",
+          "reunion-ritual"
+        ]
+      },
+      "help": {
+        "name": "Help",
+        "low": "Practical help is welcome but not the main sign of love for you.",
+        "high": "Shared work and being noticed in what you carry make you feel loved.",
+        "knots": [
+          "mental-load",
+          "chore-war"
+        ],
+        "tools": [
+          "fair-play",
+          "weekly-check-in"
+        ]
+      },
+      "gifts": {
+        "name": "Gifts",
+        "low": "Gifts are pleasant for you but don't carry much meaning.",
+        "high": "Thoughtful gestures and remembered occasions mean a lot to you, as signs you're on your partner's mind.",
+        "knots": [
+          "feeling-unseen"
+        ],
+        "tools": [
+          "appreciation",
+          "thirty-six"
+        ]
+      },
+      "touch": {
+        "name": "Touch",
+        "low": "Physical affection is fine for you but not the main way you feel close.",
+        "high": "Affectionate touch is a big part of feeling close; its absence can feel like distance.",
+        "knots": [
+          "touch-starved",
+          "low-sex",
+          "roommates"
+        ],
+        "tools": [
+          "six-second-kiss",
+          "sensate-focus"
+        ]
+      }
+    },
+    "note": "The five love languages are a popular idea from Gary Chapman's 1992 book. A 2024 review by Impett, Park and Muise found little research support for the idea that each person has one fixed primary language, or that matching languages makes couples happier. Most people value all five, like a balanced diet. Use this as a conversation starter, not a type."
+  },
+  {
+    "id": "ready-box",
+    "name": "Ready to put it in a box?",
+    "line": "Think of one hurt from the past and see how ready it is to be packed away.",
+    "time": "3 minutes",
+    "intro": "There's no undo for the past. But there are boxes to put it away. Think of one specific hurt and rate each statement. It's our own check, not a validated test, so treat the result as a starting point for a conversation, not a verdict. It shows which step of the box ritual may need more time.",
+    "kind": "dims",
+    "scale": [
+      "Not at all",
+      "A little",
+      "Somewhat",
+      "Mostly",
+      "Very much"
+    ],
+    "items": [
+      {
+        "q": "I can describe what happened in one plain sentence, without attacking anyone.",
+        "dim": "named",
+        "rev": false
+      },
+      {
+        "q": "My partner and I both agree on the basic facts of what happened.",
+        "dim": "named",
+        "rev": false
+      },
+      {
+        "q": "I have said out loud to my partner how this affected me.",
+        "dim": "felt",
+        "rev": false
+      },
+      {
+        "q": "I feel my partner has really heard how much this hurt.",
+        "dim": "felt",
+        "rev": false
+      },
+      {
+        "q": "I still feel I haven't been allowed to be upset about it.",
+        "dim": "felt",
+        "rev": true
+      },
+      {
+        "q": "The person who caused the hurt has taken responsibility for it.",
+        "dim": "repaired",
+        "rev": false
+      },
+      {
+        "q": "What caused the hurt has changed, and it isn't still happening.",
+        "dim": "repaired",
+        "rev": false
+      },
+      {
+        "q": "I want to stop using this as ammunition in our fights.",
+        "dim": "ready",
+        "rev": false
+      },
+      {
+        "q": "I'm willing to agree on a lid rule for when we can reopen it.",
+        "dim": "ready",
+        "rev": false
+      },
+      {
+        "q": "I bring this up in arguments that are about something else.",
+        "dim": "ready",
+        "rev": true
+      }
+    ],
+    "dims": {
+      "named": {
+        "name": "Named",
+        "low": "It's still hard to say clearly what happened, or you see the facts very differently. Start there.",
+        "high": "You can name what happened plainly, and you agree on the basics.",
+        "knots": [
+          "same-fight",
+          "keeping-score"
+        ],
+        "tools": [
+          "unsent-letter",
+          "the-box"
+        ]
+      },
+      "felt": {
+        "name": "Felt",
+        "low": "Your feelings about it may not have been fully heard yet. That needs to happen before a box can close.",
+        "high": "You've said how it affected you and feel heard.",
+        "knots": [
+          "feelings-locked",
+          "old-wounds"
+        ],
+        "tools": [
+          "speaker-listener",
+          "mirror-validate",
+          "after-the-fight"
+        ]
+      },
+      "repaired": {
+        "name": "Repaired",
+        "low": "Responsibility or change hasn't happened yet. If the hurt is still going on, it's not ready for a box.",
+        "high": "The hurt has been owned and what caused it has changed.",
+        "knots": [
+          "no-apology",
+          "affair"
+        ],
+        "tools": [
+          "five-part-apology",
+          "rebuild-trust"
+        ]
+      },
+      "ready": {
+        "name": "Ready",
+        "low": "You may still need this hurt as protection or proof, which is understandable. Forgiveness can't be rushed.",
+        "high": "You're ready to stop using it as a weapon and agree on a lid rule.",
+        "knots": [
+          "keeping-score",
+          "same-fight"
+        ],
+        "tools": [
+          "lid-rule",
+          "reach-forgiveness",
+          "the-box"
+        ]
+      }
+    }
+  },
+  {
+    "id": "safety",
+    "name": "Is it a knot or a red flag?",
+    "line": "Fourteen yes or no questions to help tell an ordinary couple knot from something that isn't safe.",
+    "time": "3 minutes",
+    "intro": "Everything you answer stays in your browser and nothing is sent anywhere. It's our own check, not a validated test or a diagnosis. Ordinary knots are things to work on together. Red flags, like fear, threats or control, are not your fault and not something to fix together; if any apply, please read the Safety page.",
+    "kind": "flags",
+    "scale": [
+      "No",
+      "Yes"
+    ],
+    "items": [
+      {
+        "q": "We have the same argument about chores or money again and again.",
+        "flag": false
+      },
+      {
+        "q": "We sometimes raise our voices, but I'm never afraid of my partner.",
+        "flag": false
+      },
+      {
+        "q": "We've drifted apart and feel more like roommates.",
+        "flag": false
+      },
+      {
+        "q": "My partner sometimes goes quiet for a while after a fight.",
+        "flag": false
+      },
+      {
+        "q": "I feel afraid of my partner or of how they'll react.",
+        "flag": true
+      },
+      {
+        "q": "My partner has threatened to hurt me, themselves, my children or my pets.",
+        "flag": true
+      },
+      {
+        "q": "My partner has hit, pushed, grabbed, choked or restrained me.",
+        "flag": true
+      },
+      {
+        "q": "My partner has pressured or forced me into sexual acts I didn't want.",
+        "flag": true
+      },
+      {
+        "q": "My partner checks my phone, messages or location without my agreement.",
+        "flag": true
+      },
+      {
+        "q": "My partner controls our money or stops me from accessing it.",
+        "flag": true
+      },
+      {
+        "q": "My partner tries to cut me off from friends or family.",
+        "flag": true
+      },
+      {
+        "q": "I change what I say or do to avoid my partner's anger.",
+        "flag": true
+      },
+      {
+        "q": "My partner calls me names, humiliates me or puts me down in front of others.",
+        "flag": true
+      },
+      {
+        "q": "My partner has destroyed my things or punched walls during arguments.",
+        "flag": true
+      }
+    ],
+    "dims": {}
+  }
+]

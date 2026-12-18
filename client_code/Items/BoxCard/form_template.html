@@ -1,0 +1,18 @@
+<div class="yb-boxc-host">
+  <article class="yb-boxc" anvil:name="card">
+    <div class="yb-box-art" anvil:name="art" aria-hidden="true">
+      <span class="lid"></span><span class="body"></span><span class="latch"></span><span class="ribbon"></span>
+    </div>
+    <div class="yb-boxc-tx">
+      <anvil-component type="Label" name="title" prop:role='["box-title"]' bind:text="self.item['title']"></anvil-component>
+      <anvil-component type="Label" name="status" prop:role='["box-status"]'></anvil-component>
+      <anvil-component type="Label" name="lid" prop:role='["box-lid"]' bind:text="self.item['lid_label']"></anvil-component>
+    </div>
+    <div class="yb-boxc-act">
+      <anvil-component type="Button" name="seal_button" prop:text="Seal it" prop:role='["btn", "btn-sm", "btn-primary", "ic-heart"]'></anvil-component>
+      <anvil-component type="Button" name="edit_button" prop:text="Edit" prop:role='["btn", "btn-sm", "ic-edit"]'></anvil-component>
+      <anvil-component type="Button" name="open_button" prop:text="Open on purpose" prop:role='["btn", "btn-sm", "ic-box"]'></anvil-component>
+      <anvil-component type="Button" name="go_button" prop:text="Let it go" prop:role='["btn", "btn-sm", "btn-ghost", "ic-sprout"]'></anvil-component>
+    </div>
+  </article>
+</div>

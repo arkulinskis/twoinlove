@@ -1,0 +1,10 @@
+<div class="yb-bar-host">
+  <div class="yb-bar">
+    <div class="yb-bar-top">
+      <anvil-component type="Label" name="name" prop:role='["bar-name"]' bind:text="self.item['name']"></anvil-component>
+      <anvil-component type="Label" name="value" prop:role='["bar-value"]'></anvil-component>
+    </div>
+    <div class="yb-bar-track" anvil:name="track"><span class="yb-bar-fill" anvil:name="fill"></span></div>
+    <anvil-component type="Label" name="text" prop:role='["bar-text"]' bind:text="self.item.get('text', '')"></anvil-component>
+  </div>
+</div>

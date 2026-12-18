@@ -1,0 +1,2078 @@
+[
+ {
+  "id": "never-listen",
+  "area": "talk",
+  "name": "You never listen to me",
+  "line": "You talk, your partner nods or argues back, and you walk away feeling unheard, again.",
+  "signs": [
+   "One of you starts fixing the problem before the other has finished explaining it.",
+   "You repeat the same point louder because it didn't seem to land.",
+   "Your partner looks at a phone or screen while you talk.",
+   "One of you says 'that's not what I said' several times a week.",
+   "You stop bringing things up because 'what's the point'.",
+   "You both feel like the one who isn't listened to."
+  ],
+  "under": "Feeling unheard is rarely about hearing. It is about whether your partner shows they took your words in and that they matter. John Gottman's research found that couples who 'accept influence', who let a partner's view actually change their thinking or plans, do much better over time. Many listeners jump to advice, defence or their own story because it feels helpful, or because what you say sounds like blame. Underneath, the talker is usually asking 'do you get me?' and the listener is often protecting themselves from 'I failed you'. Structured listening (Markman's Speaker Listener Technique from PREP, or Hendrix's mirroring) works because it slows the exchange down until one person has been understood before the other replies. It feels clunky at first. That is normal.",
+  "myth": [
+   "Good listening means staying quiet until the other person stops talking.",
+   "Silence isn't enough. People feel heard when the listener checks what they understood and names the feeling back, before any advice or rebuttal."
+  ],
+  "steps": [
+   "Ask before you start: 'Do you want help solving this, or do you want me to just listen?' and respect the answer.",
+   "Summarise what you heard in a sentence or two and ask 'Did I get that right?' before you add your own view.",
+   "Put phones face down and turn your body toward your partner for the first few minutes of any real talk.",
+   "Hold your rebuttal. Write it on a note if you must, and give it after your partner says 'yes, you got it'.",
+   "Notice one thing your partner said this week that changed your mind, and tell them so.",
+   "If you are the talker, start with one point, not five, so there is something clear to hear."
+  ],
+  "box": "Box the long list of times you weren't heard; keep only the one pattern you both want to change.",
+  "grow": "Make 'Did I get that right?' a habit you both use before replying, even in small talks.",
+  "tools": [
+   "speaker-listener",
+   "mirror-validate",
+   "stress-talk"
+  ],
+  "pro": "If talks keep turning into fights no matter how you try, or one of you has stopped talking altogether, a couples therapist (Gottman Method, EFT or PREP trained) can coach listening in the room, where it is easier to slow down.",
+  "source": "Gottman and Silver, The Seven Principles for Making Marriage Work (1999), on accepting influence; Markman, Stanley and Blumberg, Fighting for Your Marriage (PREP), Speaker Listener Technique; Hendrix, Getting the Love You Want (1988), Imago dialogue.",
+  "tags": [
+   "not listening",
+   "ignored",
+   "unheard",
+   "interrupts",
+   "doesn't hear me",
+   "advice",
+   "phone"
+  ],
+  "urgent": false
+ },
+ {
+  "id": "mind-reading",
+  "area": "talk",
+  "name": "Expecting your partner to read minds",
+  "line": "You feel hurt that your partner didn't know what you needed, or you're sure you know what they meant.",
+  "signs": [
+   "You think 'if they loved me, they would just know'.",
+   "One of you says 'I shouldn't have to ask'.",
+   "You fill in your partner's motives before they explain: 'you did that to annoy me'.",
+   "Small disappointments pile up because nobody said what they wanted.",
+   "One of you answers questions for the other in front of friends.",
+   "You argue about what was meant, not about what was said."
+  ],
+  "under": "Mind-reading runs both ways: expecting your partner to guess your needs, and guessing their intentions for them. Aaron Beck, a founder of cognitive therapy, described in Love Is Never Enough (1988) how partners build negative stories about each other's motives and then react to the story instead of the person. PREP research by Markman and Stanley lists 'negative interpretation' as one of four danger signs in couples. Long relationships make it worse, because you do know each other well, so the guesses feel like facts. But needs change, moods vary, and even close partners misread each other often. Asking is not a failure of love. Saying what you want, plainly and kindly, gives your partner a fair chance to succeed with you.",
+  "myth": [
+   "A partner who really loves you should know what you need without being told.",
+   "Knowing someone well does not let anyone read minds. Asking clearly is what gives love a chance to land."
+  ],
+  "steps": [
+   "Say one want a day out loud, small and specific: 'I'd love ten minutes on the sofa with you after dinner.'",
+   "When you catch yourself assuming a motive, ask: 'When you did X, what was going on for you?'",
+   "Swap 'you always' guesses for 'the story in my head is...' so your partner can correct it.",
+   "Check in on needs during a weekly talk rather than waiting for your partner to notice.",
+   "Thank your partner when they meet a need you named, so asking feels rewarded, not shameful."
+  ],
+  "box": "Box the old 'they should have known' grievances; from now on, unspoken needs don't count as broken promises.",
+  "grow": "Build a shared map of each other's needs by asking and updating it, instead of guessing.",
+  "tools": [
+   "i-statements",
+   "needs-inventory",
+   "weekly-check-in",
+   "thirty-six"
+  ],
+  "pro": "If assumptions about bad motives have hardened into a fixed view of your partner, or every talk starts with suspicion, a couples therapist can help you test those stories together.",
+  "source": "Beck, Love Is Never Enough (1988); Markman, Stanley and Blumberg, Fighting for Your Marriage (PREP), danger signs; Gottman, The Seven Principles for Making Marriage Work (1999), love maps.",
+  "tags": [
+   "should know",
+   "guessing",
+   "assume",
+   "hints",
+   "mind reading",
+   "expectations",
+   "unspoken"
+  ],
+  "urgent": false
+ },
+ {
+  "id": "pursue-withdraw",
+  "area": "talk",
+  "name": "One chases, one pulls away",
+  "line": "The more one of you pushes to talk, the more the other shuts down, and round it goes.",
+  "signs": [
+   "One of you follows the other from room to room to finish a talk.",
+   "One of you goes quiet, leaves, or says 'I'm fine' when things heat up.",
+   "The pursuer gets louder or more critical the more distance they feel.",
+   "The withdrawer feels attacked and the pursuer feels abandoned.",
+   "Both of you say the other one starts it.",
+   "After a fight one of you wants to talk it through and the other wants to drop it."
+  ],
+  "under": "Researchers call this the demand-withdraw pattern (Christensen and Heavey), and it is one of the most studied patterns in couples. Sue Johnson, who developed Emotionally Focused Therapy, calls it the 'protest polka'. The pursuer is protesting disconnection: 'Are you there? Do I matter?' The withdrawer is often trying to calm things down or avoid making it worse, and may feel they can never get it right. Each move triggers the other, so the pattern becomes the enemy, not the person. Either role can be played by any partner, and people can switch roles across topics. EFT studies show that when couples name the cycle together and share the softer feelings under it (fear, hurt, loneliness), the dance can change.",
+  "myth": [
+   "The one who nags is the problem, or the one who shuts down is the problem.",
+   "Both moves feed each other. The cycle is the problem, and both of you are caught in it."
+  ],
+  "steps": [
+   "Name the dance together when calm: 'When I push, you pull back, and when you pull back, I push harder.'",
+   "Pursuer: lead with the soft feeling ('I miss you and I get scared') instead of the complaint.",
+   "Withdrawer: say when you will come back ('I need 30 minutes, then I'm back') instead of just leaving.",
+   "Agree on a code word that means 'we're in the dance again', so either of you can call a pause.",
+   "Pick a set time each week to talk about one hard thing, so the pursuer doesn't have to chase."
+  ],
+  "box": "Box the scorecard of who started which fight; the cycle started it, and you can both stop feeding it.",
+  "grow": "Learn to spot the dance early and step out of it together, as a team against the pattern.",
+  "tools": [
+   "hold-me-tight",
+   "time-out",
+   "soft-startup",
+   "self-soothe"
+  ],
+  "pro": "This is exactly what Emotionally Focused Therapy was built for. If the cycle runs most weeks or one of you feels hopeless, look for an EFT-trained couples therapist.",
+  "source": "Johnson, Hold Me Tight (2008), demon dialogues and the protest polka; Christensen and Heavey (1990), demand-withdraw pattern, Journal of Personality and Social Psychology; Eldridge and Christensen (2002) on demand-withdraw.",
+  "tags": [
+   "nag",
+   "shuts down",
+   "walks away",
+   "chasing",
+   "silent treatment",
+   "demand withdraw",
+   "distance"
+  ],
+  "urgent": false
+ },
+ {
+  "id": "feelings-locked",
+  "area": "talk",
+  "name": "Feelings locked away",
+  "line": "One of you finds it hard to say or even know what you feel, so the other feels shut out.",
+  "signs": [
+   "One of you answers 'how do you feel?' with 'fine' or a fact.",
+   "Feelings come out sideways, as irritation, sarcasm or silence.",
+   "One of you only shows feelings after a drink or a blow-up.",
+   "You get asked 'what's wrong?' and honestly don't know.",
+   "The other one guesses at feelings and gets it wrong.",
+   "Serious news is shared late, or not at all."
+  ],
+  "under": "Some people grow up in homes where feelings were ignored, mocked or dangerous, and they learn to keep them out of sight, sometimes even from themselves. That is not coldness; it is an old survival skill. Gottman's research on 'meta-emotion' found people differ a lot in how they think about feelings, and couples clash when one sees feelings as useful information and the other sees them as something to manage away. The good news: putting feelings into words is learnable, and it helps. In brain imaging work, Matthew Lieberman's team found that naming a feeling ('affect labelling') dampens the alarm response. Start small: a simple word for a body sensation counts. Pressure to open up usually closes people further.",
+  "myth": [
+   "Some people just don't have deep feelings.",
+   "Most people have them but lack the words or the safety to share them. Both can be built, slowly."
+  ],
+  "steps": [
+   "Use a short list of feeling words (glad, sad, mad, scared, ashamed, tired) and pick one at the end of each day.",
+   "Start with the body: 'my chest is tight' or 'my shoulders are up' is a fine first sentence.",
+   "If you are the asker, swap 'what's wrong?' for 'one word for today?' and accept the word without probing.",
+   "Share feelings side by side, on a walk or in the car, where eye contact feels less intense.",
+   "Thank your partner for any feeling shared, especially uncomfortable ones, and don't use it against them later."
+  ],
+  "box": "Box the old rule from childhood that feelings are weak or dangerous; it kept you safe then, it isn't needed now.",
+  "grow": "Grow a small shared feelings vocabulary and use it daily, a word at a time.",
+  "tools": [
+   "stress-talk",
+   "i-statements",
+   "needs-inventory",
+   "self-soothe"
+  ],
+  "pro": "If a feeling-shutdown links to trauma, depression or heavy drinking, individual therapy is a good first step; a couples therapist can help you both build a safe way to share.",
+  "source": "Gottman, Katz and Hooven, Meta-Emotion (1997); Lieberman et al. (2007), Putting feelings into words, Psychological Science; Johnson, Hold Me Tight (2008); Brown, Daring Greatly (2012).",
+  "tags": [
+   "closed off",
+   "won't open up",
+   "emotionless",
+   "fine",
+   "bottled up",
+   "cold",
+   "vulnerable"
+  ],
+  "urgent": false
+ },
+ {
+  "id": "different-styles",
+  "area": "talk",
+  "name": "Different ways of arguing",
+  "line": "One of you likes to hash things out loudly and now, the other wants calm, space or to let it go.",
+  "signs": [
+   "One of you calls the other 'dramatic'; the other says 'you never engage'.",
+   "One of you grew up in a loud family, the other in a quiet one.",
+   "You argue more about how you argue than about the topic.",
+   "One of you wants to settle it tonight; the other needs to sleep on it.",
+   "Raised voices feel normal to one of you and scary to the other."
+  ],
+  "under": "John Gottman found three conflict styles that can all work: validating (calm, lots of listening), volatile (passionate, loud, lots of warmth too) and conflict-avoiding (agree to disagree, focus on the good). Each style could be stable if the couple kept roughly five positive moments for every negative one during conflict. The trouble is mismatch: a volatile partner with an avoider can feel abandoned, while the avoider feels flooded. Neither style is wrong, and family history shapes a lot of it. The fix is not to copy each other but to agree on shared ground rules: when to talk, how loud is too loud, and how long a break can last.",
+  "myth": [
+   "Healthy couples don't raise their voices, or healthy couples never avoid a fight.",
+   "Several styles work. What hurts is a mismatch nobody talks about, and too little warmth around the conflict."
+  ],
+  "steps": [
+   "Tell each other how conflict looked in the homes you grew up in, without judging.",
+   "Agree on two or three ground rules, for example 'no big talks after 10 pm' or 'no yelling, ever'.",
+   "Agree how long a break can last before you come back, so avoiding doesn't become dropping.",
+   "Keep warmth in the room during disagreements: a touch, a joke, 'I love you, I'm still upset'.",
+   "Check after a fight: what about how we did that worked, and what didn't?"
+  ],
+  "box": "Box the idea that your family's way was the right way; it was one way.",
+  "grow": "Build a third style that is yours as a couple, with rules you both chose.",
+  "tools": [
+   "time-out",
+   "soft-startup",
+   "after-the-fight",
+   "weekly-check-in"
+  ],
+  "pro": "If raised voices make one of you afraid, that is not a style difference; read the Safety page. Otherwise, a few sessions with a couples therapist can help you write shared ground rules.",
+  "source": "Gottman, Why Marriages Succeed or Fail (1994), validating, volatile and conflict-avoiding couples and the 5 to 1 ratio.",
+  "tags": [
+   "yelling",
+   "avoid conflict",
+   "loud",
+   "drama",
+   "argue style",
+   "space",
+   "let it go"
+  ],
+  "urgent": false
+ },
+ {
+  "id": "same-fight",
+  "area": "fights",
+  "name": "The same fight on repeat",
+  "line": "You keep having the same argument about the same thing, and it never gets settled.",
+  "signs": [
+   "You could both recite the argument word for word.",
+   "It starts about dishes, money or family and ends in the same place.",
+   "Every 'solution' you agree on fades within weeks.",
+   "One of you sighs 'here we go again' as soon as it starts.",
+   "You feel stuck, as if nothing will ever change.",
+   "You avoid the topic altogether to keep the peace."
+  ],
+  "under": "Gottman's research found that most conflicts in lasting couples are 'perpetual problems': differences in personality or needs that never fully go away. He reports that about 69 percent of couple conflicts are of this kind. Happy couples still have them; they just talk about them with humour, curiosity and acceptance instead of trying to win. The repeat fight usually hides a deeper dream or value: security, freedom, respect, family loyalty. Until that is named, every compromise feels like giving up a piece of yourself. Gridlock eases when each partner explains the story behind their position and feels it understood. The goal moves from 'solving' to 'living well with the difference'.",
+  "myth": [
+   "If you keep fighting about it, you're incompatible.",
+   "Every couple has lasting differences. What matters is whether you can talk about them with warmth instead of contempt."
+  ],
+  "steps": [
+   "Name it as a perpetual difference: 'This is our tidy versus relaxed thing again.'",
+   "Ask each other: 'What does this mean to you? Is there a story from your past behind it?'",
+   "Find the part of your position that is flexible and the core you can't give up.",
+   "Agree a temporary deal for three months, then review, instead of hunting a forever answer.",
+   "Bring humour: give the fight a nickname so you can both laugh at it a little."
+  ],
+  "box": "Box the hope that this difference will disappear; keep the curiosity about what's behind it.",
+  "grow": "Turn the repeat fight into a repeat conversation about each other's dreams.",
+  "tools": [
+   "dreams-in-conflict",
+   "state-of-union",
+   "soft-startup",
+   "after-the-fight"
+  ],
+  "pro": "If the repeat fight has turned into gridlock with contempt, or either of you feels the relationship is defined by it, a Gottman Method or EFT therapist can help you get underneath it.",
+  "source": "Gottman and Silver, The Seven Principles for Making Marriage Work (1999), perpetual problems and dreams within conflict; Gottman Institute, 'Manage Conflict: Solvable vs. Perpetual Problems'.",
+  "tags": [
+   "same argument",
+   "repeat",
+   "stuck",
+   "gridlock",
+   "again",
+   "never solved",
+   "circles"
+  ],
+  "urgent": false
+ },
+ {
+  "id": "contempt",
+  "area": "fights",
+  "name": "Contempt and put-downs",
+  "line": "Eye-rolls, sneers, mockery or name-calling have crept in, and someone feels small.",
+  "signs": [
+   "One of you rolls eyes, sneers or laughs at the other during disagreements.",
+   "Jokes about your partner in front of friends feel more cutting than fun.",
+   "You call each other names, like 'pathetic', 'lazy' or 'idiot'.",
+   "You catch yourself thinking you're better than your partner.",
+   "Sarcasm has become the normal tone.",
+   "One of you corrects the other's words or grammar mid-fight."
+  ],
+  "under": "Gottman identified four 'horsemen' that predict breakups: criticism, contempt, defensiveness and stonewalling. Of these, he found contempt to be the single strongest predictor of divorce. Contempt says 'I am above you'. It grows from long-held negative thoughts about the partner that never got voiced as complaints. The antidote is building a culture of appreciation: noticing and saying what your partner does well, every day, and turning complaints into needs. It is also on you to describe your own feelings instead of your partner's flaws. Contempt is different from abuse, but if it comes with threats, control or fear, it is a safety issue, not a style problem.",
+  "myth": [
+   "It's just teasing, they know I don't mean it.",
+   "Repeated mockery wears love down. Gottman found contempt to be the most corrosive of the four horsemen."
+  ],
+  "steps": [
+   "Stop the eye-roll, the sneer, the sigh. Catch the body signal first; it shows up before the words.",
+   "Turn each put-down into a need: not 'you're useless', but 'I need help with the kids at bedtime'.",
+   "Say one specific appreciation a day: 'Thanks for fixing the bike, you did that carefully.'",
+   "Ask yourself what unsaid complaint is feeding the contempt, and raise it calmly as a complaint.",
+   "Agree on a rule: no mocking each other in front of others, even as a joke."
+  ],
+  "box": "Box the old list of your partner's flaws you've been keeping; keep only requests you can actually make.",
+  "grow": "Grow a daily habit of noticing what your partner does right and saying it out loud.",
+  "tools": [
+   "appreciation",
+   "soft-startup",
+   "own-your-part",
+   "i-statements"
+  ],
+  "pro": "Contempt that has become the default tone is hard to turn around alone; see a couples therapist soon. If put-downs come with threats, control or fear, read the Safety page first.",
+  "source": "Gottman, What Predicts Divorce? (1994); Gottman and Silver, The Seven Principles for Making Marriage Work (1999); Gottman Institute, 'The Four Horsemen: Contempt'.",
+  "tags": [
+   "eye roll",
+   "sarcasm",
+   "mocking",
+   "name calling",
+   "disrespect",
+   "put downs",
+   "four horsemen"
+  ],
+  "urgent": false
+ },
+ {
+  "id": "stonewalling",
+  "area": "fights",
+  "name": "The silent wall",
+  "line": "In a fight, one of you goes blank, stops responding, or leaves, and the other is left talking to a wall.",
+  "signs": [
+   "One of you stares at a phone, the TV or the floor when things heat up.",
+   "One of you goes silent for hours or days after a fight.",
+   "Your heart pounds and you can't think straight in arguments.",
+   "One of you walks out without saying when they'll be back.",
+   "The other partner escalates to get any response at all."
+  ],
+  "under": "Stonewalling is the fourth of Gottman's four horsemen. It often looks cold, but his lab found it is usually a sign of 'flooding': a body alarm with racing heart, stress hormones and narrowed thinking. When flooded, people cannot listen or problem-solve well, so shutting down is the body's way of protecting itself. The trouble is that the partner experiences it as rejection, which can make them push harder, which floods the stonewaller more. The fix is not to force talking but to pause on purpose: say you're flooded, take a real break of at least 20 minutes doing something calming, and come back. Using silence as punishment is a different thing, and worth naming honestly.",
+  "myth": [
+   "The silent one doesn't care.",
+   "Stonewalling is often a sign of overwhelm, not indifference. The body is flooded and needs a pause to come back."
+  ],
+  "steps": [
+   "Learn your flooding signs, like a racing heart, hot face or blank mind, and name them: 'I'm flooded.'",
+   "Take a break of at least 20 minutes, and say when you'll return, so it's a pause, not an exit.",
+   "During the break, calm the body: walk, breathe slowly, read. Avoid rehearsing the fight in your head.",
+   "Come back as promised and start softly, even if just to say 'I'm ready to listen now'.",
+   "If you're the one facing the wall, ask 'Are you flooded? Do you need a break?' instead of pushing."
+  ],
+  "box": "Box the story that silence means 'they don't care'; replace it with 'they may be flooded'.",
+  "grow": "Use agreed breaks as a team skill, so silence turns into a pause you both trust.",
+  "tools": [
+   "time-out",
+   "self-soothe",
+   "repair-attempts",
+   "hold-me-tight"
+  ],
+  "pro": "If shutdowns last days or are used to punish, or one of you has given up talking at all, see a couples therapist. If silence comes with threats or fear, read the Safety page.",
+  "source": "Gottman, What Predicts Divorce? (1994); Gottman and Silver, The Seven Principles for Making Marriage Work (1999), flooding and self-soothing; Gottman Institute, 'The Four Horsemen: Stonewalling'.",
+  "tags": [
+   "silent treatment",
+   "shuts down",
+   "walks out",
+   "ignores",
+   "flooded",
+   "cold shoulder",
+   "wall"
+  ],
+  "urgent": false
+ },
+ {
+  "id": "escalation",
+  "area": "fights",
+  "name": "Fights that blow up fast",
+  "line": "Small disagreements turn into big shouting matches in minutes, and you both say things you regret.",
+  "signs": [
+   "A comment about the dishes turns into 'you always' and 'you never'.",
+   "Voices get louder with each reply.",
+   "Old fights get dragged into new ones.",
+   "One of you threatens to leave or end things in the heat of it.",
+   "You both regret what was said afterwards.",
+   "Fights happen late at night or when you're tired or hungry."
+  ],
+  "under": "Markman and Stanley's PREP research names escalation as one of four danger signs in couples: each partner raises the stakes until the original topic is lost. Gottman found that the first three minutes of a conflict talk strongly predict how it ends, so a harsh start sets the rest. Escalation is also physical. Once heart rate and stress hormones climb, people lose access to calm thinking. Sleep matters too: a study by Amie Gordon and Serena Chen found couples had more conflict after poor nights of sleep. The answer is a set of agreed brakes: softer starts, early breaks, and repairs as soon as the heat rises. If escalation ever includes threats, breaking things or fear, that is a safety issue.",
+  "myth": [
+   "Getting it all out in a big fight clears the air.",
+   "Escalating fights tend to cause new wounds. Calm, softer talks are more likely to change anything."
+  ],
+  "steps": [
+   "Start with a complaint about one thing, not a list, and describe the situation, not your partner's character.",
+   "Agree on a stop word that either of you can use to call a 20 minute break, no questions asked.",
+   "Avoid big talks when tired, hungry or after drinking; book them for a better time.",
+   "Use a quick repair as soon as voices rise: 'Let me try that again' or 'I'm getting heated.'",
+   "Never threaten to leave in a fight. If you mean it, say it calmly another day."
+  ],
+  "box": "Box the dragged-in old fights; each one gets its own talk, or its own lid.",
+  "grow": "Build brakes you both respect, so heat becomes a signal to slow down.",
+  "tools": [
+   "time-out",
+   "soft-startup",
+   "repair-attempts",
+   "lid-rule"
+  ],
+  "pro": "If fights involve threats, breaking things, blocking doors or fear, read the Safety page; couples therapy isn't the first step there. Otherwise, a PREP or Gottman therapist can coach brakes.",
+  "source": "Markman, Stanley and Blumberg, Fighting for Your Marriage (PREP), danger signs; Gottman and Levenson on harsh start-up and flooding; Gordon and Chen (2014), The role of sleep in interpersonal conflict, Social Psychological and Personality Science.",
+  "tags": [
+   "shouting",
+   "blow up",
+   "yelling",
+   "explode",
+   "heated",
+   "regret",
+   "big fights"
+  ],
+  "urgent": false
+ },
+ {
+  "id": "no-apology",
+  "area": "fights",
+  "name": "Apologies that never come",
+  "line": "One of you rarely says sorry, or the sorry comes with a 'but', so the hurt never closes.",
+  "signs": [
+   "You hear 'I'm sorry you feel that way' instead of 'I'm sorry I did that'.",
+   "Apologies come with a 'but' and a counter-attack.",
+   "One of you always apologises first just to end it.",
+   "Things get swept under the rug with no repair.",
+   "You both wait for the other one to say it first.",
+   "Apologising feels like losing."
+  ],
+  "under": "Harriet Lerner, in Why Won't You Apologize? (2017), describes how shame makes apologies hard: for some people, admitting a mistake feels like admitting they are bad, so they defend instead. A real apology takes responsibility for the specific action, names the impact, and doesn't ask for anything back. Gottman's research shows that 'repair attempts', small efforts to de-escalate and reconnect, are one of the key differences between couples who last and those who don't, and that what matters is whether the repair gets accepted. Apologies are not only for the person who was more wrong. Each of you usually has some part to own, even if the parts aren't equal.",
+  "myth": [
+   "Saying sorry first means you lost the fight.",
+   "A clear apology for your part ends the battle so you can both start fixing things. Nobody wins a fight with their partner."
+  ],
+  "steps": [
+   "Name the specific thing you did: 'I snapped at you in front of your sister.' Skip 'if' and 'but'.",
+   "Name the impact on your partner: 'That must have felt humiliating.'",
+   "Say what you will do differently, and keep it small enough to actually do.",
+   "Don't ask for forgiveness on the spot. Let your partner take the time they need.",
+   "If you're receiving an apology, try to accept the attempt, even if it's clumsy."
+  ],
+  "box": "Box old non-apologies you've been waiting for; ask once, clearly, for the one that matters most, then close the lid.",
+  "grow": "Make quick, clean apologies a normal part of your week, in both directions.",
+  "tools": [
+   "five-part-apology",
+   "repair-attempts",
+   "own-your-part",
+   "after-the-fight"
+  ],
+  "pro": "If one partner never accepts any responsibility and uses blame to control, that's worth taking seriously; see the Controlling knot. Otherwise a couples therapist can help unpick shame around apologies.",
+  "source": "Lerner, Why Won't You Apologize? (2017); Gottman and Silver, The Seven Principles for Making Marriage Work (1999), repair attempts.",
+  "tags": [
+   "sorry",
+   "won't apologise",
+   "never wrong",
+   "fake apology",
+   "blame",
+   "repair",
+   "pride"
+  ],
+  "urgent": false
+ },
+ {
+  "id": "keeping-score",
+  "area": "fights",
+  "name": "Keeping score",
+  "line": "You track who did what, who gave more and who owes whom, and every fight pulls out the ledger.",
+  "signs": [
+   "You count chores, favours or nights out in your head.",
+   "Fights include 'well, last month you...' as evidence.",
+   "Kind acts come with an unspoken bill attached.",
+   "You feel you always give more and get less.",
+   "One of you refuses to do something until the other does their part."
+  ],
+  "under": "Psychologists Margaret Clark and Judson Mills described two kinds of relationships: 'exchange', where people keep tabs and expect payback, and 'communal', where people give in response to needs. Close couples tend to do better when they lean communal. Gottman noticed that unhappy couples often slip into a tit-for-tat mindset, while happy couples assume good intentions and give without tallying. But scorekeeping is usually a symptom, not a personality flaw. It often starts when one partner really is carrying more, or doesn't feel seen for what they give. So the answer is two-sided: fix real unfairness in the open, and stop using the ledger as a weapon.",
+  "myth": [
+   "Keeping track is the only way to make things fair.",
+   "Hidden tallies breed resentment. Fairness comes from talking about the load openly and agreeing who owns what."
+  ],
+  "steps": [
+   "Ask yourself if the ledger points to a real imbalance. If yes, raise it as one clear request.",
+   "Agree who owns which tasks from start to finish, so there's nothing left to count.",
+   "Say thank you for the things your partner does, even the expected ones.",
+   "In a fight, ban old examples: talk only about the thing that happened today.",
+   "Do one kind thing this week with no expectation of anything back, and notice how it feels."
+  ],
+  "box": "Box the ledger itself; keep the one fairness issue that still needs a real fix.",
+  "grow": "Shift from counting to caring: openly fair, quietly generous.",
+  "tools": [
+   "fair-play",
+   "appreciation",
+   "lid-rule",
+   "weekly-check-in"
+  ],
+  "pro": "If the scorekeeping is about money or freedom being controlled, read the Controlling knot. If resentment has become constant, a couples therapist can help you renegotiate the load.",
+  "source": "Clark and Mills (1979), Interpersonal attraction in exchange and communal relationships, Journal of Personality and Social Psychology; Gottman and Silver, The Seven Principles for Making Marriage Work (1999); Rodsky, Fair Play (2019).",
+  "tags": [
+   "keeping score",
+   "tit for tat",
+   "unfair",
+   "owe",
+   "resentment",
+   "ledger",
+   "who did more"
+  ],
+  "urgent": false
+ },
+ {
+  "id": "affair",
+  "area": "trust",
+  "name": "After an affair",
+  "line": "One of you had a sexual or romantic affair, and you're both trying to work out what now.",
+  "signs": [
+   "The hurt partner replays details and can't stop asking questions.",
+   "You swing between rage, numbness and wanting to be close.",
+   "The partner who strayed wants to 'move on' quickly.",
+   "You check phones, receipts or locations.",
+   "Sleep, appetite or work have been hit hard.",
+   "Friends and family are taking sides."
+  ],
+  "under": "Discovering an affair often hits like trauma: intrusive images, checking, sleeplessness and big mood swings are common and not a sign of 'overreacting'. Shirley Glass found many affairs happen in relationships that were not unhappy, often starting as friendships where boundaries slipped. Gottman's affair recovery model has three phases: atone (full responsibility, honest answers, no blaming), attune (rebuilding connection and understanding what was missing), and attach (a new, chosen intimacy). Esther Perel adds that affairs often carry meaning about the unfaithful partner's longing, without excusing the betrayal. Many couples do recover, but it takes time, usually measured in months to years, and it can't be rushed by the partner who caused the hurt.",
+  "myth": [
+   "An affair always means the relationship was bad, or it always means it's over.",
+   "Affairs happen in happy relationships too, and many couples rebuild. Recovery depends on honesty, remorse and time, not on what came before."
+  ],
+  "steps": [
+   "If you strayed: end all contact with the affair partner and tell your partner how you did it.",
+   "Answer questions honestly, including repeated ones; hiding more facts later restarts the hurt.",
+   "If you were hurt: protect your sleep and support, and set a daily time limit for affair talk.",
+   "Agree on transparency for a set period, such as open phones and locations, as a choice, not a punishment.",
+   "Postpone big decisions like divorce or moving for a few months if you safely can."
+  ],
+  "box": "Don't box this yet: an affair needs atonement and full answers first, and only then a box with a lid rule.",
+  "grow": "Build a new relationship on purpose, with honesty you both choose, rather than trying to go back to the old one.",
+  "tools": [
+   "rebuild-trust",
+   "five-part-apology",
+   "trigger-map",
+   "reach-forgiveness"
+  ],
+  "pro": "Affair recovery is hard to do alone. Look for a couples therapist trained in affair recovery (Gottman Method or EFT). Individual support for the hurt partner helps too.",
+  "source": "Glass, Not 'Just Friends' (2003); Gottman and Silver, What Makes Love Last? (2012), atone, attune, attach; Perel, The State of Affairs (2017); Gordon, Baucom and Snyder, Getting Past the Affair (2007).",
+  "tags": [
+   "cheating",
+   "affair",
+   "infidelity",
+   "betrayal",
+   "unfaithful",
+   "cheated",
+   "trust"
+  ],
+  "urgent": false
+ },
+ {
+  "id": "emotional-affair",
+  "area": "trust",
+  "name": "Too close to someone else",
+  "line": "One of you shares more with a friend, colleague or online contact than with each other, and it feels like betrayal.",
+  "signs": [
+   "One of you tells a friend things before telling your partner.",
+   "Messages to one person get deleted or hidden.",
+   "One of you lights up when that person texts.",
+   "Complaints about the relationship are shared with that person.",
+   "One of you says 'we're just friends' defensively.",
+   "Time with that person grows while couple time shrinks."
+  ],
+  "under": "Shirley Glass, in Not 'Just Friends', describes 'walls and windows'. In a secure relationship, partners keep a window open to each other and a wall up with outsiders. In an emotional affair this flips: there is a window to the other person and a wall toward the partner. Warning signs she lists include secrecy, emotional intimacy greater than with the partner, and sexual chemistry. Many emotional affairs start innocently, often at work, and grow through confiding about problems at home. Nothing physical has to happen for the partner to feel betrayed. The good news is that it can be caught early: the fix is moving the window back where it belongs.",
+  "myth": [
+   "If nothing sexual happened, it isn't cheating.",
+   "Secrecy and deep intimacy with someone else can hurt as much. What matters is where the walls and windows are."
+  ],
+  "steps": [
+   "Ask yourself: would I be fine if my partner read every message? If not, notice what that tells you.",
+   "Stop confiding problems about your relationship to the other person; bring them to your partner or a therapist.",
+   "Tell your partner honestly what happened, rather than waiting to be found out.",
+   "Agree together on new limits with that person, which may mean ending contact.",
+   "Rebuild the window at home: daily talk, shared plans, and sharing news with your partner first."
+  ],
+  "box": "Box the friendship's private history once it's been told; keep the boundaries you agreed in plain sight.",
+  "grow": "Keep the window open between you, and the wall up to outsiders, on purpose.",
+  "tools": [
+   "rebuild-trust",
+   "phone-free",
+   "stress-talk",
+   "reach-forgiveness"
+  ],
+  "pro": "If the emotional affair has gone on for a long time, or you can't agree on what counts as crossing a line, a couples therapist familiar with Glass's work can help.",
+  "source": "Glass, Not 'Just Friends' (2003), walls and windows; Gottman and Silver, What Makes Love Last? (2012).",
+  "tags": [
+   "emotional affair",
+   "work wife",
+   "work husband",
+   "texting",
+   "just friends",
+   "too close",
+   "secret"
+  ],
+  "urgent": false
+ },
+ {
+  "id": "small-lies",
+  "area": "trust",
+  "name": "Small lies, slipping trust",
+  "line": "Little untruths about spending, plans or what happened keep turning up, and you don't know what to believe.",
+  "signs": [
+   "One of you says 'I'm almost home' when you haven't left.",
+   "You find out about purchases, plans or calls after the fact.",
+   "One of you lies to avoid a fight, not to hide something big.",
+   "You double-check stories you'd once have taken as true.",
+   "Getting caught leads to 'it's not a big deal'."
+  ],
+  "under": "Gottman's work on trust, in The Science of Trust (2011), argues that trust is built in small moments: each time a partner is honest or shows up when it matters, a little is added. Small lies take a little away each time, and the hurt partner starts doubting even true things. People often lie to avoid conflict, criticism or shame, not to deceive in a big way. So two things need to change: the lying, and the climate that makes honesty feel unsafe. If the truth reliably leads to an explosion, both partners have a part. That never makes lying okay, but it explains why honesty needs a soft landing.",
+  "myth": [
+   "White lies keep the peace.",
+   "They save one fight and cost trust. Over time, a partner who finds out stops believing the true things too."
+  ],
+  "steps": [
+   "If you lie: catch yourself and correct it on the spot: 'Actually, that's not true, I haven't left yet.'",
+   "Notice what you're avoiding with the lie: a fight, a look, shame. Name that instead.",
+   "If you're on the receiving end, react to honest bad news calmly, so truth isn't punished.",
+   "Agree on a few things you both want to always know about, like big spends and changed plans.",
+   "Thank each other for honesty that was hard to share."
+  ],
+  "box": "Box past small lies once they've been owned; don't reopen them unless a new lie appears.",
+  "grow": "Build a home where the truth is safe to say, even when it's awkward.",
+  "tools": [
+   "rebuild-trust",
+   "own-your-part",
+   "soft-startup"
+  ],
+  "pro": "If lies are frequent, about drinking, gambling or money, or you feel you can't trust anything, see a couples therapist and consider help for the underlying issue.",
+  "source": "Gottman, The Science of Trust (2011); Gottman and Silver, What Makes Love Last? (2012).",
+  "tags": [
+   "lies",
+   "lying",
+   "white lies",
+   "dishonest",
+   "hiding",
+   "trust",
+   "fibs"
+  ],
+  "urgent": false
+ },
+ {
+  "id": "phone-secrecy",
+  "area": "trust",
+  "name": "The phone face down",
+  "line": "One of you guards a phone like a secret, and the other wonders what is on it.",
+  "signs": [
+   "One of you takes the phone to the bathroom or keeps it face down.",
+   "Passwords changed and nobody said why.",
+   "One of you deletes chats or uses hidden apps.",
+   "The other one is tempted to snoop, or already has.",
+   "Phone time crowds out talk at dinner and in bed."
+  ],
+  "under": "Phones carry two separate problems. One is secrecy: hiding messages that a partner would mind seeing. Glass's 'walls and windows' idea applies here, because secrecy is often the first sign of a boundary slipping. The other is distraction: Brandon McDaniel and Sarah Coyne coined 'technoference' for tech interrupting couple time, and their study linked it to more conflict and lower relationship satisfaction. Privacy is healthy; every adult deserves some. Secrecy is different: it hides things that affect the relationship. Snooping, on the other hand, rarely builds trust; it tends to feed anxiety. And demanding to check a partner's phone as a routine can be a sign of control. Talk openly about what you each think is private.",
+  "myth": [
+   "If you have nothing to hide, you should hand over your phone any time.",
+   "Privacy and secrecy are different. Constant checking can be controlling; honest agreements about what's shared work better."
+  ],
+  "steps": [
+   "Talk about what feels private (journals, friends' confidences) and what feels secret (flirting, hidden spending).",
+   "If you've been hiding something, tell your partner before they find it.",
+   "If you're tempted to snoop, say your worry out loud instead: 'I've been feeling uneasy about your phone.'",
+   "Agree on phone-free times, like meals and the first and last half hour in bed.",
+   "Use the phone in the open when it's with you: share funny messages, show who's calling."
+  ],
+  "box": "Box snooping you've already done; own it once, and stop doing it.",
+  "grow": "Make phones a shared, visible part of life rather than a private world, with clear phone-free time.",
+  "tools": [
+   "phone-free",
+   "rebuild-trust",
+   "i-statements"
+  ],
+  "pro": "If a partner demands your passwords, tracks your location or checks your phone without consent, read the Safety page. If secrecy has already revealed an affair, see a couples therapist.",
+  "source": "McDaniel and Coyne (2016), 'Technoference', Psychology of Popular Media Culture; Glass, Not 'Just Friends' (2003); Roberts and David (2016), partner phubbing, Computers in Human Behavior.",
+  "tags": [
+   "phone",
+   "secret",
+   "password",
+   "snooping",
+   "texting",
+   "phubbing",
+   "hiding messages"
+  ],
+  "urgent": false
+ },
+ {
+  "id": "jealousy",
+  "area": "trust",
+  "name": "Jealousy that won't let go",
+  "line": "One of you feels jealous a lot, about friends, colleagues or exes, and it's wearing you both down.",
+  "signs": [
+   "One of you asks who your partner was with, often.",
+   "A friendly chat with someone else ruins the evening.",
+   "One of you feels guilty for things you haven't done.",
+   "You compare yourself to your partner's friends or exes.",
+   "The jealous partner knows it's out of proportion but can't stop.",
+   "The other partner starts hiding harmless things to avoid a scene."
+  ],
+  "under": "Some jealousy is normal; it signals that the relationship matters. It becomes a problem when it is frequent, out of proportion, or acted on with checking and accusations. Attachment research (Levine and Heller's Attached, building on Bowlby and later studies) links frequent jealousy with attachment anxiety: a sensitive alarm that reads ambiguity as threat. Past betrayals, by this partner or an earlier one, can tune the alarm higher. The jealous partner usually suffers most. Reassurance helps briefly but rarely ends it, because the feeling comes from inside. Work on both sides: the jealous partner learns to soothe the alarm, and the other partner offers steady, predictable openness without being policed.",
+  "myth": [
+   "Jealousy proves how much you love someone.",
+   "Some jealousy is normal, but intense or constant jealousy is about fear, not love, and acting on it controls rather than protects."
+  ],
+  "steps": [
+   "Name the feeling to yourself first: 'This is my jealousy alarm, it may not be a real threat.'",
+   "Ask for what you need in one sentence ('a text when you're running late') instead of interrogating.",
+   "Notice the thoughts that feed it and write them down; check them against facts later.",
+   "If you're the partner, give small, steady signals, like texts, introductions and plans, without being asked.",
+   "Agree out loud that neither of you checks the other's phone or location without consent."
+  ],
+  "box": "Box past betrayals by other people; they belong to that story, not to this partner.",
+  "grow": "Grow security on purpose: predictable openness from one partner, self-soothing from the other.",
+  "tools": [
+   "self-soothe",
+   "trigger-map",
+   "i-statements",
+   "rebuild-trust"
+  ],
+  "pro": "If jealousy leads to tracking, checking phones, forbidding friends or anger, it's moving into control; read the Safety page. Otherwise individual therapy for anxiety can help a lot.",
+  "source": "Levine and Heller, Attached (2010); Bowlby, Attachment and Loss (1969); Glass, Not 'Just Friends' (2003); National Domestic Violence Hotline on jealousy and control.",
+  "tags": [
+   "jealous",
+   "insecure",
+   "possessive",
+   "suspicious",
+   "envy",
+   "exes",
+   "checking"
+  ],
+  "urgent": false
+ },
+ {
+  "id": "low-sex",
+  "area": "close",
+  "name": "Sex has faded",
+  "line": "You have sex much less than you used to, or not at all, and it's become hard to even talk about.",
+  "signs": [
+   "Weeks or months go by without sex.",
+   "Bedtime is screens, sleep or separate schedules.",
+   "One of you has stopped initiating to avoid a no.",
+   "Touch has become rare outside of sex too.",
+   "Jokes about it hide real hurt.",
+   "You compare yourselves to other couples."
+  ],
+  "under": "Desire often fades in long relationships, and it doesn't mean love has gone. Emily Nagoski's Come As You Are explains the dual control model (Bancroft and Janssen): desire has an accelerator and brakes. Stress, exhaustion, body worries, resentment and pressure all press the brakes. For many people, the problem is too many brakes, not too little accelerator. On frequency, a large study by Amy Muise and colleagues found sex was linked to well-being only up to about once a week; more was not linked to more happiness. So the goal is not a number. It is sex that both of you want and enjoy, at a rhythm that suits you. Rule out medical causes too: medicines, hormones and pain can all play a part.",
+  "myth": [
+   "Good couples have sex all the time, and if desire fades, it's over.",
+   "Desire naturally changes. Many satisfied couples have sex less than they think others do. What matters is that both feel wanted and the rhythm works for you."
+  ],
+  "steps": [
+   "Talk about sex outside the bedroom, at a calm time, starting with what you miss rather than what's wrong.",
+   "Make a list each of your brakes (stress, tiredness, hurts) and accelerators, and share them.",
+   "Bring back non-sexual touch daily: a long hug, a hand on the back, with no pressure for more.",
+   "Plan time for intimacy, like a date, so it's not left to the last tired minutes of the day.",
+   "See a doctor if pain, medication, menopause, erectile problems or low mood might be involved."
+  ],
+  "box": "Box the rejected advances of the last months; start fresh with a no-pressure plan.",
+  "grow": "Build a sex life on purpose: fewer brakes, more play, and a rhythm you agree on.",
+  "tools": [
+   "intimacy-menu",
+   "scheduled-intimacy",
+   "sensate-focus",
+   "six-second-kiss"
+  ],
+  "pro": "A certified sex therapist (for example AASECT certified in the US) or a couples therapist can help, especially if pain, trauma or a long sexless stretch are involved. See a doctor for physical causes.",
+  "source": "Nagoski, Come As You Are (2015, revised 2021); Bancroft and Janssen, dual control model; Muise, Schimmack and Impett (2016), Social Psychological and Personality Science; Basson (2000) on responsive desire.",
+  "tags": [
+   "no sex",
+   "sexless",
+   "dead bedroom",
+   "low libido",
+   "intimacy",
+   "desire",
+   "frequency"
+  ],
+  "urgent": false
+ },
+ {
+  "id": "desire-mismatch",
+  "area": "close",
+  "name": "Different levels of desire",
+  "line": "One of you wants sex more often than the other, and it causes hurt on both sides.",
+  "signs": [
+   "One of you initiates almost every time.",
+   "The higher-desire partner feels rejected; the other feels pressured.",
+   "One of you avoids touch in case it leads to sex.",
+   "You argue about how often is normal.",
+   "The lower-desire partner feels broken."
+  ],
+  "under": "Desire differences are among the most common issues sex therapists see, and they are not a defect in either partner. Emily Nagoski describes two desire styles: spontaneous, which appears out of the blue, and responsive, which appears after things start feeling good. Rosemary Basson's research showed that responsive desire is common and normal, especially in long relationships. The trap is a pursue-withdraw cycle: the more one asks, the more the other feels pressure, which presses the brakes. Amy Muise and colleagues have found that partners with 'sexual communal strength', a willingness to care about each other's sexual needs without self-sacrifice, tend to keep desire higher over time. Both partners have work to do, and blame doesn't help.",
+  "myth": [
+   "The partner who wants less sex has a problem to fix.",
+   "A difference in desire is normal. Both partners shape the pattern, and many people have responsive, not spontaneous, desire."
+  ],
+  "steps": [
+   "Talk about desire styles: does wanting come first for you, or does it show up once things start?",
+   "Higher-desire partner: take pressure off. Ask for touch and closeness that doesn't have to lead to sex.",
+   "Lower-desire partner: notice what helps you get into it and say so, rather than only saying no.",
+   "Agree on a warm way to say not tonight, plus an offer: 'Not now, but can we cuddle?'",
+   "Try a set time for intimacy where either outcome is fine, to break the ask-and-refuse loop."
+  ],
+  "box": "Box the old tally of rejections; it belongs to a pattern you're both now changing.",
+  "grow": "Grow a shared sexual language that makes room for both styles of desire.",
+  "tools": [
+   "intimacy-menu",
+   "sensate-focus",
+   "scheduled-intimacy",
+   "hold-me-tight"
+  ],
+  "pro": "If the gap causes constant pain or resentment, a certified sex therapist can help. If sex happens under pressure or threats, that is coercion; read the Safety page.",
+  "source": "Nagoski, Come As You Are (2015, revised 2021); Basson (2000), The female sexual response: a different model, Journal of Sex and Marital Therapy; Muise et al. (2013), sexual communal strength, Social Psychological and Personality Science.",
+  "tags": [
+   "libido",
+   "desire gap",
+   "rejection",
+   "pressure",
+   "mismatch",
+   "sex drive",
+   "responsive desire"
+  ],
+  "urgent": false
+ },
+ {
+  "id": "roommates",
+  "area": "close",
+  "name": "Living like roommates",
+  "line": "You get along fine and run a home together, but the spark and the 'us' have gone quiet.",
+  "signs": [
+   "Most of your talk is logistics: bills, groceries, kids, schedules.",
+   "You spend evenings in separate rooms or on separate screens.",
+   "Date nights have stopped or feel like a chore.",
+   "You can't remember the last time you laughed together.",
+   "You feel more like co-managers than partners."
+  ],
+  "under": "Arthur Aron's research on 'self-expansion' suggests that much of early romance comes from growing through each other: new experiences, new ideas, new sides of yourself. Routines are good for running a home, but they slowly drain that sense of novelty. In a well-known study, Aron and colleagues found couples who did novel and exciting activities together reported higher relationship quality than couples doing pleasant but familiar ones. Esther Perel adds that desire needs some mystery and space: seeing your partner in their element, competent and alive, can make them fresh again. The roommate phase is common and fixable, but it won't fix itself.",
+  "myth": [
+   "The spark just fades and there's nothing you can do.",
+   "Novelty and shared challenges can bring energy back. It takes doing new things together, not just more of the same."
+  ],
+  "steps": [
+   "Plan one new thing a month together: a class, a hike in a new place, a city you've never seen.",
+   "Ask one open question at dinner that isn't about logistics, like 'What's on your mind lately?'",
+   "Watch your partner do something they're good at, and tell them what you noticed.",
+   "Keep a 20 minute daily window for just the two of you, phones away.",
+   "Flirt again on purpose: a message in the day, a compliment, a lingering touch."
+  ],
+  "box": "Box the comparison with how things were early on; that version can't come back, a new one can.",
+  "grow": "Keep the 'us' fresh by trying new things together, often and on purpose.",
+  "tools": [
+   "two-two-two",
+   "thirty-six",
+   "reunion-ritual",
+   "six-second-kiss"
+  ],
+  "pro": "If roommate distance hides unspoken resentment, or one of you is thinking about leaving, a couples therapist can help you find out what's really in the way.",
+  "source": "Aron et al. (2000), Couples' shared participation in novel and arousing activities, Journal of Personality and Social Psychology; Perel, Mating in Captivity (2006); Gottman and Silver, The Seven Principles (1999).",
+  "tags": [
+   "roommates",
+   "no spark",
+   "boring",
+   "routine",
+   "disconnected",
+   "date night",
+   "flatmates"
+  ],
+  "urgent": false
+ },
+ {
+  "id": "touch-starved",
+  "area": "close",
+  "name": "Missing touch",
+  "line": "You long for hugs, hand-holding and casual touch, and it feels like you rarely get any.",
+  "signs": [
+   "Hugs are quick and only at hello or goodbye.",
+   "You avoid touch in case it's read as a request for sex.",
+   "One of you feels lonely even sitting side by side.",
+   "You notice you're craving touch from anyone.",
+   "Asking for a hug feels awkward."
+  ],
+  "under": "Kory Floyd's research on 'affection deprivation', wanting more affectionate touch than you get, links it to lower relationship satisfaction, lower happiness and poorer general health. Touch matters on its own, not only as a lead-in to sex. In many couples, non-sexual touch fades because one partner worries it will be taken as an invitation, so both pull back. Gottman suggests a six-second kiss at goodbye and hello as a small daily ritual. Touch preferences differ by person, culture and history, so this isn't about forcing it. It's about talking openly and agreeing on safe, welcome forms of touch that don't come with any expectations.",
+  "myth": [
+   "Touch is just a lead-up to sex.",
+   "Affectionate touch matters by itself, and many couples need more of it without any expectation of sex."
+  ],
+  "steps": [
+   "Tell your partner plainly: 'I miss being touched, can we hug more, with no strings?'",
+   "Agree that some touch is just touch, so neither of you has to worry about where it leads.",
+   "Add a six-second kiss or a long hug when one of you leaves and comes home.",
+   "Sit closer: shoulders touching on the sofa, holding hands on walks.",
+   "Ask what kinds of touch your partner likes and doesn't, and respect it."
+  ],
+  "box": "Box the months of awkward non-touching; you're starting a new habit today.",
+  "grow": "Make warm, no-pressure touch an everyday part of how you are together.",
+  "tools": [
+   "six-second-kiss",
+   "sensate-focus",
+   "reunion-ritual",
+   "intimacy-menu"
+  ],
+  "pro": "If touch is hard because of trauma, pain or anxiety, individual or sex therapy can help. A couples therapist can help if touch has become loaded with conflict.",
+  "source": "Floyd (2014), Relational and health correlates of affection deprivation, Western Journal of Communication; Gottman Institute on the six-second kiss.",
+  "tags": [
+   "touch",
+   "hugs",
+   "cuddle",
+   "affection",
+   "lonely",
+   "skin hunger",
+   "physical"
+  ],
+  "urgent": false
+ },
+ {
+  "id": "feeling-unseen",
+  "area": "close",
+  "name": "Feeling unseen",
+  "line": "You feel your partner doesn't notice you anymore: your efforts, your moods, your news.",
+  "signs": [
+   "You share good news and get a 'mm' back.",
+   "Your partner doesn't ask about your day or follow up on things.",
+   "You feel more like staff than a partner.",
+   "You've stopped sharing because nobody seems interested.",
+   "You notice other people notice you more than your partner does."
+  ],
+  "under": "Harry Reis's research on 'perceived partner responsiveness' shows that feeling understood, valued and cared for by a partner is central to closeness. Gottman studied 'bids', small attempts to connect, like 'look at that bird' or a sigh. In his newlywed study, couples who stayed together turned toward each other's bids far more often than couples who later split. Many bids are tiny and easy to miss when life is busy. Being unseen isn't always about not caring: partners can be distracted, stressed or simply unaware. But over time missed bids add up to loneliness. The fix starts with noticing bids, both the ones you make and the ones you miss.",
+  "myth": [
+   "If they loved me, they'd notice without me saying anything.",
+   "Busy, stressed people miss bids all the time. Clearer bids and better noticing usually help more than a test of love."
+  ],
+  "steps": [
+   "Tell your partner one specific thing: 'When I tell you about work, I'd love a question back.'",
+   "Make your bids clearer: 'I want to tell you something exciting, have you got a minute?'",
+   "Notice your partner's bids this week and turn toward three of them each day.",
+   "Ask about follow-ups: 'How did that meeting go?' shows you remember.",
+   "Share one appreciation each night about something your partner did that day."
+  ],
+  "box": "Box the missed moments of the last year; this week you're both learning to notice.",
+  "grow": "Grow a habit of seeing each other daily in small ways, bid by bid.",
+  "tools": [
+   "turn-toward",
+   "appreciation",
+   "thirty-six",
+   "needs-inventory"
+  ],
+  "pro": "If feeling unseen has turned into depression, or the distance is part of a bigger pattern, see a couples therapist or your doctor.",
+  "source": "Reis and Shaver (1988), intimacy as an interpersonal process; Gottman and DeClaire, The Relationship Cure (2001), bids; Gottman Institute, 'Turn Toward Instead of Away'.",
+  "tags": [
+   "invisible",
+   "unseen",
+   "ignored",
+   "taken for granted",
+   "lonely",
+   "unappreciated",
+   "bids"
+  ],
+  "urgent": false
+ },
+ {
+  "id": "money-fights",
+  "area": "money",
+  "name": "Fighting about money",
+  "line": "Money talks turn into arguments fast, so you either fight about it or avoid the subject.",
+  "signs": [
+   "Opening a bank statement makes one of you tense.",
+   "A purchase gets questioned and it turns into a fight.",
+   "You avoid talking about money until a bill forces it.",
+   "One of you handles everything and the other feels shut out or judged.",
+   "Money fights get personal: 'you're irresponsible' or 'you're controlling'."
+  ],
+  "under": "Money is one of the most common topics couples argue about, and the fights can be heavy. Jeffrey Dew, Sonya Britt and Sandra Huston studied about 4,500 couples and found that financial disagreements predicted divorce more strongly than other kinds of disagreements. Money fights are rarely about the numbers. They are about what money means: safety, freedom, status, love, control. Those meanings often come from how each of you grew up. A planned, regular money talk lowers the heat, because problems come up when they're small and nobody is caught off guard. Clear shared goals help too: it's easier to agree on a purchase when you know what you're saving for.",
+  "myth": [
+   "Couples who earn enough don't fight about money.",
+   "Dew and colleagues found money disagreements mattered whatever couples earned. How you talk about money matters more than the amount."
+  ],
+  "steps": [
+   "Book a regular money date, monthly or every two weeks, with snacks and a time limit.",
+   "Each tell a short money story from childhood: what did money mean in your home?",
+   "Agree on a spending limit above which you check with each other first.",
+   "Pick one or two shared goals and write down what each of you will do toward them.",
+   "Keep money talks to facts and plans; save feelings about the past for a calmer time."
+  ],
+  "box": "Box past spending mistakes once they're named and a plan is made; don't use them as ammunition.",
+  "grow": "Grow a shared money plan you check in on together, regularly and calmly.",
+  "tools": [
+   "money-date",
+   "dreams-in-conflict",
+   "soft-startup",
+   "values-compass"
+  ],
+  "pro": "If money fights are constant, a couples therapist or a fee-only financial counsellor can help. If one partner controls all the money or your access to it, read the Safety page.",
+  "source": "Dew, Britt and Huston (2012), Examining the relationship between financial issues and divorce, Family Relations; Gottman and Silver, The Seven Principles (1999); Klontz, money scripts research.",
+  "tags": [
+   "money",
+   "fights",
+   "budget",
+   "bills",
+   "spending",
+   "debt",
+   "finances"
+  ],
+  "urgent": false
+ },
+ {
+  "id": "spender-saver",
+  "area": "money",
+  "name": "Spender and saver",
+  "line": "One of you enjoys spending and the other feels safer saving, and every purchase is a tug of war.",
+  "signs": [
+   "One of you calls the other 'cheap'; the other says 'reckless'.",
+   "Holidays and gifts lead to arguments.",
+   "One of you hides purchases to avoid a lecture.",
+   "The saver feels anxious; the spender feels judged.",
+   "You can't agree on what's a need and what's a want."
+  ],
+  "under": "Scott Rick, Deborah Small and Eli Finkel studied 'tightwads' and 'spendthrifts' and found people tend to pair with their opposite. But the bigger the gap, the more couples argued about money, and the lower their satisfaction tended to be. Being opposites isn't the problem; it can balance you. The problem is when each sees the other's style as a character flaw. Spending often carries meaning like enjoying life now, generosity or relief; saving can carry security, freedom or avoiding past hardship. Both are real needs. A system that gives each person their own money to manage, plus shared goals, usually reduces the daily fights.",
+  "myth": [
+   "The saver is responsible and the spender is the problem.",
+   "Both styles have strengths and risks. Couples do better when they build a system that respects both."
+  ],
+  "steps": [
+   "Each name what spending or saving means to you: safety, freedom, enjoyment, generosity.",
+   "Set up personal spending money for each of you, no questions asked.",
+   "Agree on joint savings goals with numbers and dates, then automate them.",
+   "Pick a threshold for purchases that need a joint decision.",
+   "Celebrate progress on shared goals so the saver feels safe and the spender enjoys it."
+  ],
+  "box": "Box old labels like 'cheap' and 'reckless'; they describe a fight, not a person.",
+  "grow": "Build a money system with room for both safety and enjoyment.",
+  "tools": [
+   "money-date",
+   "dreams-in-conflict",
+   "values-compass"
+  ],
+  "pro": "If spending feels out of control, involves debt or gambling, or saving has become rigid control over the other, a couples therapist or financial counsellor can help.",
+  "source": "Rick, Small and Finkel (2011), Fatal (fiscal) attraction: Spendthrifts and tightwads in marriage, Journal of Marketing Research; Gottman and Silver, The Seven Principles (1999).",
+  "tags": [
+   "spender",
+   "saver",
+   "cheap",
+   "frugal",
+   "shopping",
+   "budget",
+   "tightwad"
+  ],
+  "urgent": false
+ },
+ {
+  "id": "money-secrets",
+  "area": "money",
+  "name": "Hidden money",
+  "line": "One of you has hidden spending, debt, accounts or income, and finding out has shaken trust.",
+  "signs": [
+   "Packages arrive and get hidden.",
+   "A credit card or loan you didn't know about shows up.",
+   "One of you deletes bank alerts or receipts.",
+   "Talk of money is shut down quickly.",
+   "One of you lies about what something cost."
+  ],
+  "under": "Researchers Emily Garbinsky, Joe Gladstone, Hristina Nikolova and Jenny Olson describe 'financial infidelity' as doing something with money that your partner would disapprove of, and deliberately hiding it. Their work developed a way to measure it and linked it to secretive buying habits. Money secrets often start from shame, fear of judgement or wanting freedom, and grow when there's no safe way to talk. Finding out can feel like betrayal, because it is about honesty, not just money. Rebuilding works like other trust repairs: full disclosure, a clear plan, and openness for a while. Hidden debt or gambling may also need specialist help.",
+  "myth": [
+   "It's my money, so it's not a betrayal.",
+   "Personal money is fine. Deliberately hiding things your partner would care about is a trust issue, whoever earned it."
+  ],
+  "steps": [
+   "If you've hidden money: tell all of it at once, with statements, rather than drip-feeding it.",
+   "Agree on a plan for any debt, with steps and dates, and check progress together.",
+   "Set up a system where each of you has some private money that doesn't need hiding.",
+   "Share access to joint accounts and look at them together each month.",
+   "Look at what made hiding feel easier than telling, and change that."
+  ],
+  "box": "Box the secret once it's fully told and there's a plan; reopen it only if new secrets appear.",
+  "grow": "Grow a money life that's open enough that nothing needs hiding, with room for some privacy.",
+  "tools": [
+   "money-date",
+   "rebuild-trust",
+   "five-part-apology"
+  ],
+  "pro": "If gambling, shopping or debt feel out of control, seek specialist help. If one partner hides money to control the other or limits your access, read the Safety page.",
+  "source": "Garbinsky, Gladstone, Nikolova and Olson (2020), Love, lies, and money: Financial infidelity in romantic relationships, Journal of Consumer Research; Gottman, The Science of Trust (2011).",
+  "tags": [
+   "financial infidelity",
+   "hidden debt",
+   "secret account",
+   "lying about money",
+   "gambling",
+   "spending secretly"
+  ],
+  "urgent": false
+ },
+ {
+  "id": "earning-gap",
+  "area": "money",
+  "name": "When one earns much more",
+  "line": "One of you earns a lot more, and it's affecting who decides, who feels valued and who feels stuck.",
+  "signs": [
+   "The higher earner has the final say on big purchases.",
+   "The lower earner asks permission to spend.",
+   "One of you feels guilty or resentful about the gap.",
+   "Unpaid work at home or with kids isn't counted.",
+   "Comments about 'my money' or 'your money' sting.",
+   "One of you has paused a career and feels smaller for it."
+  ],
+  "under": "An income gap isn't a problem in itself; the trouble comes when money turns into power or worth. Couples often drift into a pattern where the bigger earner decides and the other feels like a dependent, even if neither chose it. Eve Rodsky's Fair Play work points out that unpaid work, like childcare, household running and caring for parents, is real work, and couples do better when all of it is counted and shared on purpose. Gottman's research on 'accepting influence' applies: partners who share decision power have more stable relationships. Agreeing how to split costs (equally, in proportion to income, or fully pooled) matters less than agreeing together and reviewing it.",
+  "myth": [
+   "Whoever earns more should have more say.",
+   "Couples tend to do better when power is shared. Both paid and unpaid work keep a household going."
+  ],
+  "steps": [
+   "Talk openly about how the gap makes each of you feel, without solving yet.",
+   "Choose a model together: equal split, proportional to income, or fully pooled, and review it yearly.",
+   "Give each partner the same amount of personal spending money, whatever they earn.",
+   "List the unpaid work each of you does and give it real weight in decisions.",
+   "Make big decisions jointly, with a shared rule for what counts as big."
+  ],
+  "box": "Box remarks about 'my money' made in the past; agree on new words like 'our money' and 'your fun money'.",
+  "grow": "Grow a partnership where both kinds of work count and both voices decide.",
+  "tools": [
+   "money-date",
+   "fair-play",
+   "values-compass"
+  ],
+  "pro": "If one partner uses income to control or punish, or restricts the other's access to money, that's financial abuse; read the Safety page. Otherwise a couples therapist or financial planner can help.",
+  "source": "Rodsky, Fair Play (2019); Gottman and Silver, The Seven Principles (1999), accepting influence; National Domestic Violence Hotline on financial abuse.",
+  "tags": [
+   "income gap",
+   "breadwinner",
+   "salary",
+   "dependent",
+   "power",
+   "unpaid work",
+   "stay at home"
+  ],
+  "urgent": false
+ },
+ {
+  "id": "mental-load",
+  "area": "home",
+  "name": "Carrying the mental load",
+  "line": "One of you remembers, plans and keeps track of everything at home, and feels exhausted and alone in it.",
+  "signs": [
+   "One of you knows when the dentist, birthdays and school forms are due.",
+   "The other says 'just tell me what to do'.",
+   "Helping means doing a task but not noticing it needed doing.",
+   "One of you lies awake running a to-do list.",
+   "Asking for help feels like more work than doing it yourself.",
+   "Resentment comes out over tiny things like an empty milk carton."
+  ],
+  "under": "Sociologist Allison Daminger described the 'cognitive labour' of a household: anticipating needs, identifying options, deciding and monitoring. This work is invisible, so it's easy to miss who's carrying it. Eve Rodsky's Fair Play breaks each household task into three parts: conception, planning and execution. Doing a task when told covers only the last part; the mental load lives in the first two. When one partner holds most of it, they become the household manager and the other an assistant, which is tiring for one and frustrating for both. The fix isn't more helping; it's handing over whole tasks, start to finish, with clear standards agreed together.",
+  "myth": [
+   "If I do what I'm asked, the work is fair.",
+   "Doing tasks when asked leaves the planning, remembering and checking with your partner. Owning whole tasks is what shares the load."
+  ],
+  "steps": [
+   "Write down everything it takes to run your home, including the thinking work, together.",
+   "Hand over whole tasks, start to finish: not 'buy the gift', but 'own birthdays for your family'.",
+   "Agree a minimum standard for each task, then let the owner do it their way.",
+   "The partner handing over: don't check or redo. The partner taking over: don't ask for reminders.",
+   "Review the split every month and swap tasks if it's uneven."
+  ],
+  "box": "Box the years of uneven load after you've named them once; spend your energy on the new split.",
+  "grow": "Grow a home where both of you own, plan and notice, not just do.",
+  "tools": [
+   "fair-play",
+   "weekly-check-in",
+   "appreciation",
+   "soft-startup"
+  ],
+  "pro": "If resentment about the load has turned into contempt, or you've tried a new split and it keeps sliding back, a couples therapist can help you renegotiate.",
+  "source": "Daminger (2019), The cognitive dimension of household labor, American Sociological Review; Rodsky, Fair Play (2019).",
+  "tags": [
+   "mental load",
+   "invisible work",
+   "household",
+   "planning",
+   "to do list",
+   "exhausted",
+   "default parent"
+  ],
+  "urgent": false
+ },
+ {
+  "id": "chore-war",
+  "area": "home",
+  "name": "The chore war",
+  "line": "Who cleans, cooks and does the laundry has become a constant fight or a cold war.",
+  "signs": [
+   "Dirty dishes become a test of who will crack first.",
+   "One of you does chores loudly to make a point.",
+   "You argue about how things should be done.",
+   "One of you says 'I helped' and the other bristles.",
+   "Chores get redone because they weren't 'right'."
+  ],
+  "under": "Chore fights are rarely about the dishes. They're about fairness, respect and whether you feel like a team. When one partner feels the split is unfair, small resentments pile up and leak into everything else. Eve Rodsky's Fair Play method recommends clear ownership of tasks and agreed minimum standards, so you stop negotiating every plate. The word 'help' can sting, because it suggests the home belongs to one partner. Redoing a partner's work also backfires: it tells them their effort doesn't count. A short regular review keeps small imbalances from turning into a war.",
+  "myth": [
+   "It's just chores, it doesn't matter.",
+   "Feeling the load is unfair drains goodwill over time. Sharing housework is part of feeling like a team."
+  ],
+  "steps": [
+   "List all the chores and estimate how often each needs doing and how long it takes.",
+   "Split them by ownership, not helping, so each task has one owner.",
+   "Agree on a minimum standard for each and don't redo each other's work.",
+   "Swap the word 'help' for 'do': 'I'll do the laundry this week.'",
+   "Check in weekly for ten minutes and adjust if someone's overloaded."
+  ],
+  "box": "Box past scorekeeping about chores; start the new split from zero today.",
+  "grow": "Grow a home routine that feels fair to both of you and gets reviewed, not fought over.",
+  "tools": [
+   "fair-play",
+   "weekly-check-in",
+   "appreciation"
+  ],
+  "pro": "If the chore fight is a front for bigger resentment, or one partner refuses to take any part, a couples therapist can help you get to what's underneath.",
+  "source": "Rodsky, Fair Play (2019); Gottman and Silver, The Seven Principles for Making Marriage Work (1999).",
+  "tags": [
+   "chores",
+   "housework",
+   "dishes",
+   "laundry",
+   "cleaning",
+   "unfair",
+   "help"
+  ],
+  "urgent": false
+ },
+ {
+  "id": "tidy-messy",
+  "area": "home",
+  "name": "Tidy versus messy",
+  "line": "One of you needs order to relax, the other doesn't notice clutter, and home feels like a battleground.",
+  "signs": [
+   "One of you sees the mess immediately; the other honestly doesn't.",
+   "Piles of stuff cause sighs and pointed comments.",
+   "The tidier one feels like a parent; the other feels nagged.",
+   "You argue about what 'clean' means.",
+   "One of you can't relax until things are put away."
+  ],
+  "under": "Differences in tidiness are a classic 'perpetual problem' in Gottman's terms: rooted in personality and upbringing, unlikely to disappear. For some people, clutter is genuinely stressful. Darby Saxbe and Rena Repetti found that people who described their homes as cluttered or unfinished showed less healthy daily cortisol patterns, though the study was small and correlational. Others honestly don't register mess until it gets big. Neither is wrong. Tidiness can also hide deeper meanings: control, calm, feeling cared for or being free from rules. Work out zones and standards so neither of you has to change your personality, just your agreements.",
+  "myth": [
+   "If my partner loved me, they'd keep things tidy for me.",
+   "Noticing mess is partly personality. Agreements about shared spaces work better than tests of love."
+  ],
+  "steps": [
+   "Each describe what a 'good enough' room looks like to you, and why it matters.",
+   "Pick shared zones that stay tidy (kitchen counter, sofa) and personal zones where anything goes.",
+   "Set a short daily reset, like ten minutes before bed, that you do together.",
+   "Use storage that makes tidying easy, like baskets and hooks, so less depends on memory.",
+   "Name the difference with humour when it shows up, instead of a lecture."
+  ],
+  "box": "Box the nagging and the eye-rolls of the past; you're starting a zone plan now.",
+  "grow": "Grow a home with room for both your styles, by agreement rather than tug of war.",
+  "tools": [
+   "dreams-in-conflict",
+   "fair-play",
+   "soft-startup"
+  ],
+  "pro": "If tidiness worries feel extreme (hoarding, or anxiety when things aren't perfect), individual help may matter. Otherwise, a couples therapist can help if this is a constant flashpoint.",
+  "source": "Gottman and Silver, The Seven Principles (1999), perpetual problems; Saxbe and Repetti (2010), No place like home: Home tours correlate with daily patterns of mood and cortisol, Personality and Social Psychology Bulletin.",
+  "tags": [
+   "messy",
+   "tidy",
+   "clutter",
+   "clean",
+   "neat freak",
+   "piles",
+   "untidy"
+  ],
+  "urgent": false
+ },
+ {
+  "id": "in-laws",
+  "area": "family",
+  "name": "In-law trouble",
+  "line": "Your partner's family, or yours, keeps stepping in, and you feel your partner doesn't back you up.",
+  "signs": [
+   "A parent comments on your parenting, cooking or choices.",
+   "Visits are dreaded and leave one of you hurt.",
+   "Your partner says 'that's just how they are'.",
+   "Holidays are a fight about whose family gets you.",
+   "One of you tells family about your private arguments.",
+   "Decisions get made with a parent before the partner hears about it."
+  ],
+  "under": "In-law tension is common across cultures. Gottman's view is that couples do best when they make their own relationship the primary unit: partners form a 'we' and stand together, even while staying close to family. That usually means each partner handles their own family: speaking up, setting limits, delivering hard news. When a partner stays neutral, the other often feels abandoned. Family loyalty is real and good, and cultural expectations differ, so this isn't about cutting anyone off. It's about agreeing on boundaries as a couple first, then presenting them together, kindly and firmly.",
+  "myth": [
+   "You marry the person, not the family.",
+   "Families come along in some form. What helps is a strong couple 'we' with clear, kind boundaries."
+  ],
+  "steps": [
+   "Agree privately on your boundaries before any visit: length, topics off limits, who handles what.",
+   "Each partner speaks to their own family about issues, using 'we decided'.",
+   "Keep private fights private; don't share them with parents.",
+   "Plan holidays a few months ahead, taking turns or splitting time fairly.",
+   "After visits, check in with each other: what went well, what needs changing?"
+  ],
+  "box": "Box old in-law remarks once you've talked them through; they don't need to be replayed every visit.",
+  "grow": "Grow a clear 'us' that both your families can see and respect.",
+  "tools": [
+   "family-boundaries",
+   "dreams-in-conflict",
+   "i-statements",
+   "weekly-check-in"
+  ],
+  "pro": "If family conflict is tearing at the relationship, or a parent is hostile or controlling, a couples or family therapist can help. If your partner uses family to isolate you, read the Safety page.",
+  "source": "Gottman and Silver, The Seven Principles for Making Marriage Work (1999); Gottman Institute articles on in-laws and boundaries.",
+  "tags": [
+   "in-laws",
+   "mother in law",
+   "father in law",
+   "parents",
+   "family",
+   "boundaries",
+   "holidays"
+  ],
+  "urgent": false
+ },
+ {
+  "id": "friends-vs-partner",
+  "area": "family",
+  "name": "Friends versus partner",
+  "line": "One of you feels the other's friends get more time, energy or loyalty than the relationship does.",
+  "signs": [
+   "Weekends fill up with one partner's friends.",
+   "One of you feels left out or second best.",
+   "Friends hear about your problems before you do.",
+   "One of you has stopped seeing friends to keep the peace.",
+   "Plans are made without checking with each other."
+  ],
+  "under": "Friendships are good for couples. Eli Finkel, in The All-or-Nothing Marriage (2017), argues that expecting one partner to meet every need puts heavy pressure on a relationship; a wider circle eases that. Research by Susan Sprecher and Diane Felmlee found that approval from friends and family was linked to more stable relationships. But balance matters. When friends get the best of someone's time and the partner gets what's left, the partner can feel unimportant. Equally, being expected to give up friends is a warning sign, not a compromise. The goal is a shared plan: time together, time with friends, and agreement on what's private.",
+  "myth": [
+   "If you're happy together, you shouldn't need much time with friends.",
+   "Couples tend to do better with outside friendships. The question is balance and agreement, not choosing one."
+  ],
+  "steps": [
+   "Look at the last month's calendar together and see how time was really spent.",
+   "Agree on protected couple time each week that friends don't touch.",
+   "Check before committing to big plans, especially weekends and holidays.",
+   "Agree what's okay to share with friends about your relationship and what's private.",
+   "Make room for friends you both like, as well as your own separate ones."
+  ],
+  "box": "Box old complaints about missed evenings; plan the next month together instead.",
+  "grow": "Grow a life with both strong friendships and a protected 'us'.",
+  "tools": [
+   "weekly-check-in",
+   "needs-inventory",
+   "values-compass"
+  ],
+  "pro": "If one partner pressures the other to drop friends or monitors who they see, that's a sign of control; read the Safety page. Otherwise a couples therapist can help with balance.",
+  "source": "Finkel, The All-or-Nothing Marriage (2017); Sprecher and Felmlee (1992), The influence of parents and friends on the quality and stability of romantic relationships, Journal of Marriage and the Family.",
+  "tags": [
+   "friends",
+   "going out",
+   "left out",
+   "time",
+   "priorities",
+   "nights out",
+   "best friend"
+  ],
+  "urgent": false
+ },
+ {
+  "id": "ex-shadow",
+  "area": "family",
+  "name": "The ex in the room",
+  "line": "An ex still affects your relationship, through co-parenting, contact, old comparisons or feelings that never settled.",
+  "signs": [
+   "One of you still messages an ex often.",
+   "Co-parenting talks with an ex cause fights at home.",
+   "One of you compares the other to an ex, out loud or in your head.",
+   "You think about your partner's past relationships more than you'd like.",
+   "Old photos or gifts cause tension."
+  ],
+  "under": "Exes come in many forms: a co-parent you see every week, a friend from long ago, or a past you can't stop picturing. Some contact is healthy and needed, especially when there are children. Trouble starts when boundaries are unclear, when the ex gets confidences the partner doesn't, or when one partner keeps comparing. Shirley Glass's 'walls and windows' idea fits here too: the current partner should have the window, not the ex. Some people struggle with 'retroactive jealousy', intrusive thoughts about a partner's past. It responds better to working with the anxiety than to asking for more details. The past can't be changed, but it can be put in its place.",
+  "myth": [
+   "If your partner still talks to an ex, they're not over them.",
+   "Contact can be practical and healthy. What matters is openness and boundaries you both agree on."
+  ],
+  "steps": [
+   "Agree on what contact with exes is fine, and keep it open: no hidden chats.",
+   "For co-parenting, keep talks focused on the children and share the main points with your partner.",
+   "If you catch yourself comparing, notice it and bring your attention back to now.",
+   "If your partner's past haunts you, limit questions; more details usually feed the worry.",
+   "Clear out old reminders that bother your partner, if you can do so without losing important memories."
+  ],
+  "box": "Box your partner's past relationships: they happened, they shaped the person you love, they're not your story.",
+  "grow": "Grow a relationship that gets your full window, with exes in their right place.",
+  "tools": [
+   "the-box",
+   "lid-rule",
+   "family-boundaries",
+   "trigger-map"
+  ],
+  "pro": "If co-parenting with an ex is high-conflict, a family mediator can help. If thoughts about a partner's past become obsessive, individual therapy for anxiety or OCD-type thoughts can help.",
+  "source": "Glass, Not 'Just Friends' (2003); Papernow, Surviving and Thriving in Stepfamily Relationships (2013), on former partners and co-parenting.",
+  "tags": [
+   "ex",
+   "ex partner",
+   "co-parenting",
+   "retroactive jealousy",
+   "past",
+   "comparing",
+   "former"
+  ],
+  "urgent": false
+ },
+ {
+  "id": "blended-family",
+  "area": "family",
+  "name": "Blending two families",
+  "line": "You're bringing children from earlier relationships together, and loyalties, rules and roles keep clashing.",
+  "signs": [
+   "Kids treat the stepparent as an intruder.",
+   "Parents disagree on rules and discipline.",
+   "Each parent feels the other favours their own children.",
+   "The couple has almost no time alone.",
+   "An ex's schedule runs the household calendar."
+  ],
+  "under": "Patricia Papernow, a leading stepfamily researcher and therapist, describes how stepfamilies start with built-in divides: the parent and their kids are insiders with shared history, while the stepparent is an outsider. Loyalty binds are normal: children may feel that warming to a stepparent betrays their other parent. Papernow's advice, backed by research she reviews, is that discipline should stay mostly with the biological parent early on, while the stepparent builds a relationship first, more like a friendly adult than a rule-setter. Blending takes years, not months. Couples who expect instant closeness often feel like failures when it's just normal growing pains.",
+  "myth": [
+   "A blended family should feel like one happy family soon.",
+   "Stepfamilies often take years to settle. Slow, patient bonding works better than forcing closeness."
+  ],
+  "steps": [
+   "Let each parent handle discipline of their own children for now, while the stepparent builds warmth.",
+   "Agree on a small set of house rules together, and present them as joint.",
+   "Make one-on-one time for each parent with their own kids, so they don't feel replaced.",
+   "Protect couple time, even short, to keep your own bond strong.",
+   "Never criticise the children's other parent in front of them."
+  ],
+  "box": "Box the picture of how a family 'should' look; you're building a different shape.",
+  "grow": "Grow a stepfamily slowly, one relationship at a time, with your couple bond as the centre.",
+  "tools": [
+   "family-boundaries",
+   "weekly-check-in",
+   "dreams-in-conflict",
+   "reunion-ritual"
+  ],
+  "pro": "A therapist who specialises in stepfamilies can help a lot, especially with loyalty conflicts or a struggling child. Family therapy can help the kids too.",
+  "source": "Papernow, Surviving and Thriving in Stepfamily Relationships (2013); Papernow, Becoming a Stepfamily (1993).",
+  "tags": [
+   "stepfamily",
+   "stepkids",
+   "stepparent",
+   "blended",
+   "custody",
+   "step children",
+   "discipline"
+  ],
+  "urgent": false
+ },
+ {
+  "id": "new-baby",
+  "area": "change",
+  "name": "After the baby came",
+  "line": "Since the baby arrived, you're exhausted, snappy and more like co-workers on a night shift than a couple.",
+  "signs": [
+   "You argue about who's more tired.",
+   "Conversations are about feeds, nappies and sleep only.",
+   "Sex and touch have mostly stopped.",
+   "One of you feels left out of the parent-baby bond.",
+   "Small comments turn into big fights.",
+   "One of you feels low, anxious or not like yourself."
+  ],
+  "under": "The first years with a baby are hard on most relationships. In a study of newlyweds, Alyson Shapiro, John Gottman and Sybil Carrere found that many reported a drop in marital satisfaction after their first baby, while those with a strong friendship, fondness and awareness of each other were much better protected. Brian Doss and colleagues followed couples for eight years and found satisfaction tended to drop more after a first child than for comparable couples without kids. Sleep loss makes everything harder: Amie Gordon and Serena Chen found poor sleep linked to more couple conflict. A dip is common, not a sign you chose wrong. Postnatal depression and anxiety can affect any parent and are treatable.",
+  "myth": [
+   "A baby brings a couple closer together.",
+   "A baby often strains a couple at first. Couples who protect their friendship and share the load cope best."
+  ],
+  "steps": [
+   "Protect sleep: take shifts so each of you gets one longer block of sleep when possible.",
+   "Spend ten minutes a day talking about anything but the baby.",
+   "Thank each other for the invisible work: night feeds, washing, appointments.",
+   "Agree a fair plan for chores and night duty, and review it weekly.",
+   "Ask a doctor or midwife if either of you feels low, anxious or numb for more than two weeks."
+  ],
+  "box": "Box the hurtful things said at 3 am; you were both running on empty.",
+  "grow": "Grow your team as parents while keeping a small daily space just for the two of you.",
+  "tools": [
+   "stress-talk",
+   "fair-play",
+   "appreciation",
+   "turn-toward"
+  ],
+  "pro": "Speak to a doctor if either parent has signs of postnatal depression or anxiety, which can affect any parent. A couples therapist or a Bringing Baby Home workshop can help with the strain.",
+  "source": "Shapiro, Gottman and Carrere (2000), The baby and the marriage, Journal of Family Psychology; Doss, Rhoades, Stanley and Markman (2009), Journal of Personality and Social Psychology; Gordon and Chen (2014); Gottman and Gottman, And Baby Makes Three (2007).",
+  "tags": [
+   "new baby",
+   "newborn",
+   "parents",
+   "sleep deprived",
+   "postpartum",
+   "postnatal",
+   "tired"
+  ],
+  "urgent": false
+ },
+ {
+  "id": "kids-took-over",
+  "area": "change",
+  "name": "The kids took over",
+  "line": "Your days are all school runs, activities and homework, and the two of you as a couple have almost vanished.",
+  "signs": [
+   "Every conversation is about the children.",
+   "Kids sleep in your bed or interrupt every moment.",
+   "You haven't been out alone together in months.",
+   "You disagree about parenting and it spills into everything.",
+   "You feel like parents, not partners."
+  ],
+  "under": "Child-centred life is common, and a lot of it is love. But couples researchers like Gottman stress that children do best when parents' relationship is strong, and that the couple needs its own time to stay connected. Brian Doss and colleagues found satisfaction tends to drop after children arrive and doesn't simply bounce back. Without some protected time, couples drift into running a small business together. Small rituals help: a daily check-in, a weekly time alone, and showing affection in front of kids. Parenting disagreements are also common; solving them together, not in front of the children, keeps you a team.",
+  "myth": [
+   "Good parents put the kids first, always.",
+   "Kids benefit when their parents' relationship is strong. Protecting couple time is part of good parenting."
+  ],
+  "steps": [
+   "Set a daily 15 minute check-in after the kids are in bed, before screens.",
+   "Book a regular time alone, even an hour at home with a closed door.",
+   "Settle parenting disagreements privately, then present a united front.",
+   "Show affection in front of the kids: a hug, a kiss, a kind word.",
+   "Say no to one extra activity to free up family and couple time."
+  ],
+  "box": "Box the guilt about wanting time without the kids; it's healthy for all of you.",
+  "grow": "Grow a family where the couple has its own small, protected space.",
+  "tools": [
+   "stress-talk",
+   "two-two-two",
+   "reunion-ritual",
+   "weekly-check-in"
+  ],
+  "pro": "If parenting fights are constant or a child has extra needs that are stretching you, a couples or family therapist can help you get back on the same team.",
+  "source": "Doss, Rhoades, Stanley and Markman (2009), Journal of Personality and Social Psychology; Gottman and Gottman, And Baby Makes Three (2007).",
+  "tags": [
+   "kids",
+   "children",
+   "parenting",
+   "no time",
+   "family life",
+   "busy",
+   "date night"
+  ],
+  "urgent": false
+ },
+ {
+  "id": "long-distance",
+  "area": "change",
+  "name": "Love at a distance",
+  "line": "You live apart for work, study or visas, and keeping the closeness alive is hard.",
+  "signs": [
+   "Calls feel like status updates.",
+   "Time zones mean you rarely talk at a good time.",
+   "Visits are wonderful and then end in a fight.",
+   "One of you feels left out of the other's daily life.",
+   "You don't know when the distance will end."
+  ],
+  "under": "Long-distance couples aren't doomed. Crystal Jiang and Jeffrey Hancock compared long-distance and nearby couples using diaries and found the long-distance couples reported more intimacy, linked to sharing more and idealising each other's messages. The risks are different: idealising can make reunions harder, and the lack of everyday moments can leave one partner feeling outside the other's life. A clear end date or plan matters a lot, because uncertainty breeds anxiety. Rituals help too: regular calls at a set time, small shared activities, and talking about feelings, not just schedules.",
+  "myth": [
+   "Long-distance relationships never really work out.",
+   "Many work. Research even found long-distance couples sometimes report more intimacy. Plans, rituals and honest talk matter most."
+  ],
+  "steps": [
+   "Talk about a plan for closing the distance, even if the date is uncertain.",
+   "Set regular call times and protect them like appointments.",
+   "Share everyday moments, like a photo of your lunch or a voice note on a walk.",
+   "Do something together at the same time: watch a film, cook the same meal, play a game.",
+   "Plan for reunions and goodbyes, which are often the hardest moments, with extra gentleness."
+  ],
+  "box": "Box the arguments from rushed goodbyes; they were about missing each other.",
+  "grow": "Grow rituals that keep you close across the distance, and a plan to close it.",
+  "tools": [
+   "reunion-ritual",
+   "thirty-six",
+   "weekly-check-in",
+   "dreams-in-conflict"
+  ],
+  "pro": "If you can't agree on a plan, or distance has brought up trust problems, a couples therapist (many work online) can help.",
+  "source": "Jiang and Hancock (2013), Absence makes the communication grow fonder, Journal of Communication.",
+  "tags": [
+   "long distance",
+   "ldr",
+   "apart",
+   "time zones",
+   "visa",
+   "living apart",
+   "travel"
+  ],
+  "urgent": false
+ },
+ {
+  "id": "illness",
+  "area": "change",
+  "name": "When one of you is ill",
+  "line": "Illness, injury or chronic pain has changed your roles, and you're struggling as a couple, not just as patient and carer.",
+  "signs": [
+   "One of you has become mostly the carer.",
+   "The ill partner feels like a burden.",
+   "You avoid talking about fears about the future.",
+   "Sex and fun have disappeared.",
+   "The carer feels guilty for feeling resentful or tired.",
+   "Friends ask about the patient but never the carer."
+  ],
+  "under": "Serious or long-term illness changes a relationship. Guy Bodenmann's research on 'dyadic coping' shows that couples who treat stress as 'our problem', facing it together, tend to cope better than those who leave each partner to manage alone. Roles can shift from partners to patient and carer, which can be lonely for both. Carers often hide exhaustion, and the person who is ill may hide pain or fear to protect the other. Grief is part of it: for plans, health, the life you expected. Keeping some couple identity alive, beyond the illness, helps both of you. Neither of you is weak for needing outside help.",
+  "myth": [
+   "The healthy partner should be strong and never complain.",
+   "Carers need support and honesty too. Couples who face illness as a team, sharing feelings both ways, tend to cope better."
+  ],
+  "steps": [
+   "Name it as 'our' challenge and talk regularly about how each of you is really doing.",
+   "Keep one small thing that isn't about illness: a show you watch, a joke, a short outing.",
+   "Get outside help, such as respite care, support groups or friends, so the carer can rest.",
+   "Talk openly about fears and grief, even if it's hard to hear.",
+   "Find new ways of being close if sex or old activities aren't possible right now."
+  ],
+  "box": "Box the life you'd planned for this year; grieve it, then make room for the life you have.",
+  "grow": "Grow a 'we' that faces illness together, as partners first.",
+  "tools": [
+   "stress-talk",
+   "needs-inventory",
+   "self-soothe",
+   "intimacy-menu"
+  ],
+  "pro": "Look for a therapist who works with chronic illness or caregiving, or a support group for carers. If either of you is depressed, see a doctor.",
+  "source": "Bodenmann (2005), dyadic coping and its significance for marital functioning; Bodenmann, Randall and colleagues on 'we-ness' in coping.",
+  "tags": [
+   "illness",
+   "sick",
+   "chronic pain",
+   "carer",
+   "caregiver",
+   "disability",
+   "cancer"
+  ],
+  "urgent": false
+ },
+ {
+  "id": "job-stress",
+  "area": "change",
+  "name": "Work stress comes home",
+  "line": "Job pressure, long hours or job loss follow one of you home and land on the relationship.",
+  "signs": [
+   "One of you comes home silent and drained.",
+   "Small things at home set off big reactions.",
+   "Work emails and calls fill the evenings.",
+   "One of you lost a job and feels ashamed or lost.",
+   "The other partner walks on eggshells after hard days."
+  ],
+  "under": "Rena Repetti's studies of air traffic controllers found that after heavy workdays, people tended to withdraw from their families; after stressful days with conflict, they were more irritable. Lisa Neff and Benjamin Karney have shown that outside stress 'spills over' into relationships, making partners notice each other's flaws more and give less benefit of the doubt. Job loss can hit identity hard. Gottman's 'stress-reducing conversation' helps: partners talk about outside stress for twenty minutes, and the listener takes their side without trying to fix it. Recovery time matters too: a short buffer between work and home lets the body calm down before you engage.",
+  "myth": [
+   "Leave work at work and it won't affect us.",
+   "Stress travels home whether we want it to or not. Talking about it on purpose, with support, keeps it from turning into fights."
+  ],
+  "steps": [
+   "Build a 15 minute buffer after work: a walk, music, a shower, before deep talk.",
+   "Have a daily stress talk where you listen, take your partner's side and don't fix.",
+   "Agree on screen-free hours so work stays out of some evenings.",
+   "If one of you lost a job, keep routines and remind each other of strengths beyond work.",
+   "Notice when work stress makes you harsh at home, and own it: 'Sorry, that was work talking.'"
+  ],
+  "box": "Box sharp words said on bad work days, once they're owned; they came from the job, not your relationship.",
+  "grow": "Grow a home that refuels you both, with stress talked about, not taken out on each other.",
+  "tools": [
+   "stress-talk",
+   "reunion-ritual",
+   "self-soothe",
+   "phone-free"
+  ],
+  "pro": "If work stress has become burnout, depression or heavy drinking, see a doctor or therapist. A couples therapist can help if it's driving you apart.",
+  "source": "Repetti (1989), Journal of Personality and Social Psychology; Neff and Karney (2004, 2009) on stress spillover; Gottman and Silver, The Seven Principles (1999), stress-reducing conversation.",
+  "tags": [
+   "work stress",
+   "burnout",
+   "long hours",
+   "job loss",
+   "unemployed",
+   "overworked",
+   "career"
+  ],
+  "urgent": false
+ },
+ {
+  "id": "empty-nest",
+  "area": "change",
+  "name": "The empty nest",
+  "line": "The kids have moved out, and you're looking at each other wondering who you are as a couple now.",
+  "signs": [
+   "The house feels too quiet.",
+   "You realise you don't know what to talk about.",
+   "One of you is relieved and the other is grieving.",
+   "Old couple issues, hidden by busy years, come back.",
+   "You're unsure what the next chapter looks like."
+  ],
+  "under": "The empty nest can be a hard change, but it can also be a good one. Sara Gorchoff, Oliver John and Ravenna Helson followed a group of women from their 40s to early 60s and found marital satisfaction rose after the children left home. The gain came from enjoying time together more, not just having more of it. The sample was small and specific, so take it as hopeful rather than certain. Grief is also normal: parents can miss the role and the noise. Partners may feel this differently, which can cause friction. It's a natural time to get to know each other again and to plan the next chapter together.",
+  "myth": [
+   "The empty nest is always a sad, lonely time.",
+   "Many couples find it brings them closer, especially when they use the time to reconnect on purpose."
+  ],
+  "steps": [
+   "Talk about how each of you feels about the change: relief, grief, or both.",
+   "Ask new questions about each other; people change a lot over twenty years.",
+   "Try something new together that the kid years made hard: travel, a class, a project.",
+   "Write down what each of you wants for the next ten years, and compare.",
+   "Raise old issues that got parked during the busy years, one at a time, gently."
+  ],
+  "box": "Box the parenting years with love; keep the stories, put down the roles.",
+  "grow": "Grow a fresh chapter as a couple, with shared plans and new adventures.",
+  "tools": [
+   "thirty-six",
+   "dreams-in-conflict",
+   "two-two-two",
+   "values-compass"
+  ],
+  "pro": "If the change has brought up deep distance or one of you feels depressed, a couples therapist or your doctor can help.",
+  "source": "Gorchoff, John and Helson (2008), Contextualizing change in marital satisfaction during middle age, Psychological Science; Aron et al. (2000) on novel activities.",
+  "tags": [
+   "empty nest",
+   "kids left",
+   "midlife",
+   "retirement",
+   "quiet house",
+   "reconnect",
+   "next chapter"
+  ],
+  "urgent": false
+ },
+ {
+  "id": "different-futures",
+  "area": "change",
+  "name": "Wanting different futures",
+  "line": "You disagree about a big life question: kids, moving, marriage, career or where you'll live.",
+  "signs": [
+   "One of you wants children and the other doesn't.",
+   "One of you wants to move for a job and the other is rooted.",
+   "Talk about the future ends in silence or tears.",
+   "One of you hopes the other will change their mind.",
+   "You avoid planning anything far ahead."
+  ],
+  "under": "Some disagreements can be solved with compromise; others touch life dreams. Gottman's 'dreams within conflict' approach helps couples explore the meaning behind each position, which often reveals more flexibility than expected. But it's honest to say some differences, like wanting or not wanting children, may not have a middle ground. In those cases, clarity matters more than staying stuck. Postponing the talk tends to make it harder. Values work, such as in Acceptance and Commitment Therapy, can help each of you know what matters most. Facing it together, with care, gives you the best chance of a path you both can live with, whether that's a shared path or not.",
+  "myth": [
+   "Love will work it out somehow.",
+   "Love helps, but some big differences need open, honest talks and real choices. Avoiding them doesn't make them go away."
+  ],
+  "steps": [
+   "Each write down your dream for the next ten years, then share without arguing.",
+   "Ask about the meaning behind each dream: what would it give you?",
+   "Look for what's flexible: timing, location, scale. Separate core needs from preferences.",
+   "Set a time frame for deciding, rather than waiting for someone to give in.",
+   "If it's a true either-or, get help to talk it through with care."
+  ],
+  "box": "Box the hope that your partner will simply change their mind; work with who they are.",
+  "grow": "Grow a future built on honest dreams, even if it takes hard choices.",
+  "tools": [
+   "dreams-in-conflict",
+   "values-compass",
+   "state-of-union"
+  ],
+  "pro": "For big either-or questions (children, moving countries), a couples therapist or discernment counsellor can help you decide with care rather than resentment.",
+  "source": "Gottman and Silver, The Seven Principles for Making Marriage Work (1999), dreams within conflict; Hayes, Strosahl and Wilson, Acceptance and Commitment Therapy, values work.",
+  "tags": [
+   "future",
+   "kids or not",
+   "moving",
+   "marriage",
+   "life goals",
+   "dealbreaker",
+   "plans"
+  ],
+  "urgent": false
+ },
+ {
+  "id": "anxious-attachment",
+  "area": "self",
+  "name": "Needing constant reassurance",
+  "line": "You worry your partner will leave or lose interest, and you need lots of reassurance to feel okay.",
+  "signs": [
+   "A slow reply to a message sends your mind racing.",
+   "You ask 'do you still love me?' often.",
+   "You feel calm only when you're close, and anxious when apart.",
+   "You read small changes in tone as signs of trouble.",
+   "You protest when you feel distant: calling a lot, sulking or picking fights."
+  ],
+  "under": "Attachment research, from John Bowlby to modern adult studies by Chris Fraley and others, describes 'attachment anxiety': a sensitive alarm for rejection, often shaped by early or past relationships. Amir Levine and Rachel Heller's book Attached made the idea popular. People high in attachment anxiety often protest when they sense distance, which can push partners away and make the fear seem true. Attachment styles aren't fixed labels. They can shift with experience, and many people become more secure with a steady partner or therapy. The goal is to soothe the alarm and ask for needs directly, not to stop needing closeness.",
+  "myth": [
+   "Needing reassurance means you're too needy.",
+   "Needing closeness is human. The aim is to ask for it clearly and soothe your alarm, not to stop needing."
+  ],
+  "steps": [
+   "Notice the alarm: 'My worry is spiking, it may be the old fear talking.'",
+   "Ask for one clear thing, like 'can you text when you land?', rather than testing your partner.",
+   "Calm your body before you reach out: slow breathing, a walk, a short delay.",
+   "Write down the evidence for and against the fear, then decide what to do.",
+   "Share with your partner, when calm, what helps you feel safe."
+  ],
+  "box": "Box old rejections from other relationships; they taught you the alarm, they don't predict this one.",
+  "grow": "Grow security together: clear asks from you, steady signals from your partner.",
+  "tools": [
+   "self-soothe",
+   "hold-me-tight",
+   "needs-inventory",
+   "trigger-map"
+  ],
+  "pro": "Individual therapy can help a lot with attachment anxiety. If you're in a pursue-withdraw cycle, an EFT couples therapist is a good fit.",
+  "source": "Bowlby, Attachment and Loss (1969); Fraley, Waller and Brennan (2000), ECR-R, Journal of Personality and Social Psychology; Levine and Heller, Attached (2010); Johnson, Hold Me Tight (2008).",
+  "tags": [
+   "anxious",
+   "needy",
+   "reassurance",
+   "fear of abandonment",
+   "insecure",
+   "clingy",
+   "attachment"
+  ],
+  "urgent": false
+ },
+ {
+  "id": "avoidant-partner",
+  "area": "self",
+  "name": "Close, then pulling away",
+  "line": "Closeness seems to make one of you need space, and the other feels pushed away after every good moment.",
+  "signs": [
+   "After a close weekend, one of you goes distant.",
+   "One of you changes the subject when talk gets personal.",
+   "Talk about the future makes one of you uneasy.",
+   "One of you values independence fiercely and feels smothered easily.",
+   "The other partner feels like they're always the one reaching."
+  ],
+  "under": "Attachment researchers describe 'attachment avoidance': a tendency to feel uneasy with too much closeness and to rely on oneself. It often grows from early experiences where needs weren't met, so self-reliance felt safer. Levine and Heller describe how avoidant tendencies can show up as 'deactivating' moves, like focusing on flaws or needing space after intimacy. This isn't a lack of love. People who pull away still need connection; they just get overwhelmed. This knot is about the pattern, not labelling anyone: you might be the one pulling away, or the one reaching. Change comes from making closeness feel safer, in small steps, with space built in on purpose.",
+  "myth": [
+   "People who need space don't really love you.",
+   "Needing space after closeness is often about overwhelm, not lack of love. Planned space can make closeness easier."
+  ],
+  "steps": [
+   "If you pull away: say it instead of disappearing, 'I need a quiet evening, I'm not upset with you.'",
+   "If you reach: give space without punishing, and trust the return.",
+   "Build in planned alone time, so space isn't something to fight for.",
+   "Take closeness in small steps: shorter, regular check-ins rather than big emotional talks.",
+   "Each say what helps you feel safe: space, reassurance, routine."
+  ],
+  "box": "Box the story that the pulling away means rejection; it's a pattern you can work with.",
+  "grow": "Grow a rhythm of closeness and space that both of you can trust.",
+  "tools": [
+   "hold-me-tight",
+   "needs-inventory",
+   "own-your-part",
+   "weekly-check-in"
+  ],
+  "pro": "Individual therapy can help with deep discomfort with closeness. An EFT couples therapist can help both partners feel safer in the dance.",
+  "source": "Levine and Heller, Attached (2010); Fraley, Waller and Brennan (2000), ECR-R; Johnson, Hold Me Tight (2008).",
+  "tags": [
+   "avoidant",
+   "distant",
+   "needs space",
+   "commitment",
+   "independent",
+   "pulls away",
+   "cold"
+  ],
+  "urgent": false
+ },
+ {
+  "id": "old-wounds",
+  "area": "self",
+  "name": "Old wounds, new fights",
+  "line": "Something your partner does hits an old hurt from childhood or past relationships, and you react far more than the moment calls for.",
+  "signs": [
+   "A small comment makes you feel suddenly tiny, furious or panicked.",
+   "You know your reaction is bigger than the event, but can't stop it.",
+   "Fights echo things a parent or ex used to say.",
+   "Your partner says 'that's not what I meant' a lot.",
+   "You feel like a child again in certain arguments."
+  ],
+  "under": "Sue Johnson calls these 'raw spots': sensitivities from past hurts that get rubbed in present relationships. Harville Hendrix's Imago theory suggests we're often drawn to partners who echo old wounds, giving us a chance to heal them or repeat them. Not every claim of that theory is well tested, but the core idea fits clinical experience: old pain shapes current reactions. When a raw spot is hit, the body reacts as if the old threat were back. Knowing your triggers, and letting your partner know them, turns a confusing blow-up into something you can both understand. Trauma can be part of this; specialised help works.",
+  "myth": [
+   "The past is the past, it shouldn't affect us now.",
+   "Old hurts shape how we react. Naming them helps both of you stop fighting the past in the present."
+  ],
+  "steps": [
+   "Map your raw spots: what situations set off big reactions, and when did you first feel that way?",
+   "Tell your partner one raw spot at a calm time, and what helps when it's hit.",
+   "When triggered, name it: 'This is hitting an old spot, give me a minute.'",
+   "Soothe your body before you reply: slow breathing, feet on the floor.",
+   "Learn your partner's raw spots too, and be gentle near them."
+  ],
+  "box": "Box the old hurt with its own label and lid, so it's acknowledged but doesn't run today's fights.",
+  "grow": "Grow a relationship where each of you knows the other's tender spots and handles them with care.",
+  "tools": [
+   "trigger-map",
+   "the-box",
+   "self-soothe",
+   "hold-me-tight"
+  ],
+  "pro": "If old wounds include trauma or abuse, an individual trauma-informed therapist is a good first step. EFT couples therapy works directly with raw spots.",
+  "source": "Johnson, Hold Me Tight (2008), raw spots; Hendrix, Getting the Love You Want (1988); van der Kolk, The Body Keeps the Score (2014).",
+  "tags": [
+   "triggers",
+   "childhood",
+   "trauma",
+   "past hurt",
+   "overreact",
+   "baggage",
+   "wounds"
+  ],
+  "urgent": false
+ },
+ {
+  "id": "stress-spillover",
+  "area": "self",
+  "name": "Taking it out on each other",
+  "line": "Stress from life outside, like work, money, family or health, leaks into how you treat each other at home.",
+  "signs": [
+   "You snap at your partner after a hard day.",
+   "You notice your partner's flaws more when you're stressed.",
+   "Small irritations feel huge in busy weeks.",
+   "You come home and want to be left alone.",
+   "Good days feel easy; bad days feel like you're incompatible."
+  ],
+  "under": "Lisa Neff and Benjamin Karney found that couples under more outside stress tended to see their relationship more negatively and to react more strongly to day-to-day problems. Stress uses up patience and attention, leaving less for your partner. Guy Bodenmann's work on 'dyadic coping' shows that couples who support each other through stress, and face it as 'our' problem, tend to do better. This knot is about your part: noticing when stress is driving your reactions, and owning it. That doesn't mean blaming yourself for being stressed; it means telling your partner what's happening so they don't take it personally.",
+  "myth": [
+   "If we're fighting more, our relationship must be getting worse.",
+   "Outside stress makes most couples more irritable. Naming the stress and facing it together often eases the fights."
+  ],
+  "steps": [
+   "Check yourself before reacting: 'Am I upset about this, or is it stress?'",
+   "Tell your partner when you're stressed: 'Rough day, I'm short-fused, it's not you.'",
+   "Have a daily stress talk where you take each other's side against the outside problem.",
+   "Protect sleep, food and movement in stressful weeks; they're your buffer.",
+   "Own it and repair quickly when you snap at your partner."
+  ],
+  "box": "Box the snappy moments of stressful weeks, once you've apologised; they're not who you are together.",
+  "grow": "Grow a habit of facing outside stress as a team, so it brings you closer, not apart.",
+  "tools": [
+   "stress-talk",
+   "self-soothe",
+   "own-your-part",
+   "repair-attempts"
+  ],
+  "pro": "If stress has turned into anxiety, depression or heavy drinking, see a doctor or therapist. If stress ever leads to threats or violence, read the Safety page.",
+  "source": "Neff and Karney (2004), How does context affect intimate relationships?, Personality and Social Psychology Bulletin; Bodenmann (2005), dyadic coping; Gottman and Silver, The Seven Principles (1999).",
+  "tags": [
+   "stress",
+   "snapping",
+   "irritable",
+   "taking it out",
+   "bad day",
+   "pressure",
+   "moody"
+  ],
+  "urgent": false
+ },
+ {
+  "id": "losing-yourself",
+  "area": "self",
+  "name": "Losing yourself",
+  "line": "You've made yourself so small for the relationship that you've lost touch with your own friends, interests and voice.",
+  "signs": [
+   "You can't remember the last thing you did just for you.",
+   "You've dropped friends or hobbies along the way.",
+   "You agree to keep the peace, even when you don't agree.",
+   "You're not sure what you want anymore.",
+   "You feel more like a role than a person."
+  ],
+  "under": "Arthur Aron's self-expansion research suggests that healthy relationships help us grow as people, not shrink. When one partner gradually gives up their interests, friends and opinions, the relationship can lose energy and the person can lose confidence. Esther Perel argues that desire needs some separateness: seeing your partner as their own person keeps attraction alive. Losing yourself often happens slowly, through many small compromises, or from fear of conflict. Sometimes it's pressure from a partner; if you've been made to give up friends or activities, that's a warning sign of control. Usually though, it's a drift you can reverse by reclaiming small pieces of your life.",
+  "myth": [
+   "Being a good partner means putting your own needs last.",
+   "Relationships tend to be healthier when both people keep their own interests and voice."
+  ],
+  "steps": [
+   "List three things you used to love doing, and pick one to restart this month.",
+   "Reconnect with one old friend this week, even by message.",
+   "Practise saying what you think on small things: films, food, weekend plans.",
+   "Tell your partner you're reclaiming some time, and ask for their support.",
+   "Notice where you say yes to avoid conflict, and try one honest no."
+  ],
+  "box": "Box the guilt about wanting your own life; it's good for both of you.",
+  "grow": "Grow a relationship with two whole people in it, each bringing something new.",
+  "tools": [
+   "values-compass",
+   "needs-inventory",
+   "i-statements"
+  ],
+  "pro": "If you've been pressured to give up friends, money or freedom, read the Safety page. If you feel lost or low, individual therapy can help you find your voice again.",
+  "source": "Aron and Aron, self-expansion model (1986); Perel, Mating in Captivity (2006).",
+  "tags": [
+   "lost myself",
+   "identity",
+   "people pleaser",
+   "no hobbies",
+   "self",
+   "doormat",
+   "independence"
+  ],
+  "urgent": false
+ },
+ {
+  "id": "controlling",
+  "area": "safety",
+  "name": "Feeling controlled",
+  "line": "Your partner checks, restricts or decides for you, and you've started changing your life to avoid their reaction.",
+  "signs": [
+   "Your partner checks your phone, messages or location without your agreement.",
+   "You need permission to see friends, family or spend money.",
+   "Your partner controls the money or your access to it.",
+   "You're criticised, mocked or called names, then told you're too sensitive.",
+   "You feel you're walking on eggshells to avoid an outburst.",
+   "You've been cut off from people who care about you.",
+   "Your partner threatens to leave, hurt themselves or expose you if you don't comply."
+  ],
+  "under": "This is not a communication problem to fix together. Sociologist Evan Stark described 'coercive control': a pattern of isolation, monitoring, intimidation and restriction that takes away a person's freedom, often without physical violence. Lundy Bancroft, who worked for years with abusive partners, writes that the core issue is a belief in being entitled to control, not poor anger management. The National Domestic Violence Hotline lists control over money, friends and devices among the warning signs of abuse. Couples therapy is not recommended in these situations: it can make things more dangerous, because what you say in a session may be used against you afterwards. Your safety and your own support come first.",
+  "myth": [
+   "If I'm more careful, the controlling will stop.",
+   "Control is the other person's choice, not your fault. Changing yourself usually doesn't end it; outside support does help."
+  ],
+  "steps": [
+   "Trust your sense that something is wrong; control often feels confusing from the inside.",
+   "Talk to someone you trust or a domestic violence hotline in confidence, even just to think it through.",
+   "Keep a private record of incidents somewhere your partner can't access.",
+   "Make a safety plan with an advocate before taking big steps, like confronting or leaving.",
+   "Use the Safety page for help lines in your country and how to browse safely."
+  ],
+  "box": "Don't box this: control is not your past to pack away, it's a present safety issue that needs outside support.",
+  "grow": "Grow your own support network first: people and services who can help you stay safe and decide.",
+  "tools": [
+   "self-soothe",
+   "values-compass"
+  ],
+  "pro": "Couples therapy isn't advised where there is control or abuse, because it can increase risk. Contact a domestic violence advocate or hotline first; they can help with safety planning.",
+  "source": "Stark, Coercive Control (2007); Bancroft, Why Does He Do That? (2002); National Domestic Violence Hotline, 'Warning Signs of Abuse' and 'Should I Go To Couples Therapy With My Abusive Partner?'.",
+  "tags": [
+   "controlling",
+   "coercive control",
+   "jealous",
+   "isolated",
+   "walking on eggshells",
+   "financial abuse",
+   "monitoring"
+  ],
+  "urgent": true
+ },
+ {
+  "id": "abuse",
+  "area": "safety",
+  "name": "Hurt, threatened or afraid",
+  "line": "Your partner has hit, pushed, threatened, forced sex on you, or you feel afraid of them.",
+  "signs": [
+   "You've been hit, pushed, grabbed, choked or restrained.",
+   "You've been pressured or forced into sexual acts.",
+   "Your partner breaks things, punches walls or threatens violence.",
+   "You're afraid of what your partner might do.",
+   "Your partner threatens you, your children, pets or themselves.",
+   "You've been stopped from leaving, calling for help or getting medical care."
+  ],
+  "under": "Violence, threats and sexual coercion are abuse, and they are never a relationship problem to fix as a couple. The National Domestic Violence Hotline is clear that abuse is about power and control, and that the person being hurt is not to blame. Abuse often follows a pattern of escalation, with calm periods in between that can make it confusing. Some signs are linked to higher danger: research on intimate partner homicide by Jacquelyn Campbell found that strangulation, threats with weapons and escalating violence are serious warning signs. Couples therapy is not recommended because it can put you at greater risk. Support from trained advocates, who can help with safety planning, is the right first step.",
+  "myth": [
+   "If I stay calm and do things right, it won't happen again.",
+   "Abuse is the choice of the person doing it. Nothing you did caused it, and you deserve safety and support."
+  ],
+  "steps": [
+   "If you're in danger now, call your local emergency number.",
+   "Reach out to a domestic violence hotline; they're confidential and can help you plan.",
+   "Make a safety plan: important documents, a bag, a safe place, a trusted person.",
+   "Tell someone you trust what's happening, so you're not alone with it.",
+   "Use the Safety page for help lines in your country and tips for browsing safely."
+  ],
+  "box": "Don't box this: abuse is not a past to put away while it's still happening; your safety comes first.",
+  "grow": "Grow a circle of support, people and services, that can help you be safe.",
+  "tools": [
+   "self-soothe",
+   "values-compass"
+  ],
+  "pro": "Couples therapy isn't advised where there is abuse; it can increase danger. Contact a domestic violence hotline or advocate first. If you're in immediate danger, call emergency services.",
+  "source": "National Domestic Violence Hotline, 'Warning Signs of Abuse' and 'Should I Go To Couples Therapy With My Abusive Partner?'; Campbell et al. (2003), American Journal of Public Health, risk factors for femicide in abusive relationships; Bancroft, Why Does He Do That? (2002).",
+  "tags": [
+   "abuse",
+   "violence",
+   "hit",
+   "afraid",
+   "threats",
+   "domestic violence",
+   "sexual coercion",
+   "help"
+  ],
+  "urgent": true
+ }
+]

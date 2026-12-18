@@ -1,0 +1,13 @@
+<div class="yb-course-host">
+  <section class="yb-course">
+    <div class="yb-course-head">
+      <span class="yb-course-n" aria-hidden="true"><anvil-component type="Label" name="n" bind:text="str(self.item['n'])"></anvil-component></span>
+      <div>
+        <anvil-component type="Label" name="name" prop:role='["course-name"]' bind:text="self.item['name']"></anvil-component>
+        <anvil-component type="Label" name="line" prop:role='["course-line"]' bind:text="self.item['line']"></anvil-component>
+      </div>
+      <anvil-component type="Label" name="count" prop:role='["course-count"]'></anvil-component>
+    </div>
+    <anvil-component type="RepeatingPanel" name="lessons_panel" prop:item_template="Yaboob.Items.LessonRow" prop:role='["lr-list"]'></anvil-component>
+  </section>
+</div>

@@ -1,0 +1,19 @@
+<div class="ui-item ad-fb-item">
+  <div class="grow">
+    <div class="meta">
+      <anvil-component type="Label" name="reason" prop:role='["badge", "badge-brand"]' bind:text="self.item['reason_label']"></anvil-component>
+      <a anvil:name="link"><anvil-component type="Label" name="title" prop:role='["strong"]' bind:text="self.item['title']"></anvil-component></a>
+      <anvil-component type="Label" name="who" bind:text="self.item['who']"></anvil-component>
+      <anvil-component type="Label" name="when"></anvil-component>
+    </div>
+    <anvil-component type="Label" name="comment" prop:role='["ad-msg"]' bind:text="self.item['comment']"></anvil-component>
+    <anvil-component type="TextArea" name="note_box" prop:placeholder="Private note (what you changed, or why it stays)" prop:height="60" bind:text="self.item['note']"></anvil-component>
+    <div class="ui-row ad-fb-actions">
+      <anvil-component type="Button" name="new_button" prop:text="New" prop:role='["btn", "btn-sm"]'></anvil-component>
+      <anvil-component type="Button" name="heard_button" prop:text="Heard" prop:role='["btn", "btn-sm"]'></anvil-component>
+      <anvil-component type="Button" name="fixed_button" prop:text="Fixed" prop:role='["btn", "btn-sm"]'></anvil-component>
+      <span class="ui-spacer"></span>
+      <anvil-component type="Button" name="delete_button" prop:text="Delete" prop:role='["btn", "btn-sm", "btn-danger", "ic-trash"]'></anvil-component>
+    </div>
+  </div>
+</div>

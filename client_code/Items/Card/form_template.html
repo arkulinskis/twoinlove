@@ -1,0 +1,10 @@
+<div class="yb-card-host">
+  <a class="yb-card" anvil:name="link">
+    <span class="yb-card-ic" aria-hidden="true"><i class="ic" anvil:name="icon"></i></span>
+    <span class="yb-card-tx">
+      <anvil-component type="Label" name="name" prop:role='["card-name"]' bind:text="self.item['name']"></anvil-component>
+      <anvil-component type="Label" name="line" prop:role='["card-line"]' bind:text="self.item.get('line', '')"></anvil-component>
+      <anvil-component type="Label" name="meta" prop:role='["card-meta"]' bind:text="self.item.get('meta', '')"></anvil-component>
+    </span>
+  </a>
+</div>

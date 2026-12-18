@@ -1,0 +1,17 @@
+<div class="yb-plan-host">
+  <article class="yb-plan" anvil:name="card">
+    <div class="yb-plan-tx">
+      <a anvil:name="link" class="yb-plan-name"><anvil-component type="Label" name="name" prop:role='["plan-name"]' bind:text="self.item['name']"></anvil-component></a>
+      <anvil-component type="Label" name="line" prop:role='["card-line"]' bind:text="self.item['line']"></anvil-component>
+      <div class="yb-weeks" anvil:name="weeks" role="img">
+        <span anvil:name="w0"></span><span anvil:name="w1"></span><span anvil:name="w2"></span><span anvil:name="w3"></span>
+        <span anvil:name="w4"></span><span anvil:name="w5"></span><span anvil:name="w6"></span><span anvil:name="w7"></span>
+      </div>
+      <anvil-component type="Label" name="streak" prop:role='["card-meta"]'></anvil-component>
+    </div>
+    <div class="yb-plan-act">
+      <anvil-component type="Button" name="tick_button" prop:role='["btn", "btn-sm", "ic-check"]'></anvil-component>
+      <anvil-component type="Button" name="remove_button" prop:text="Remove" prop:role='["btn", "btn-sm", "btn-ghost", "btn-icon", "ic-trash"]' prop:tooltip="Remove from the plan"></anvil-component>
+    </div>
+  </article>
+</div>

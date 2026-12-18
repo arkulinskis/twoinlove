@@ -1,0 +1,32 @@
+<anvil-form layout="Yaboob.Layouts.Shell">
+  <anvil-block slot="content">
+    <div class="ui-wrap ">
+      <div class="ui-page-head">
+        <div>
+          <h1>Talk cards</h1>
+          <p class="muted">Take turns: one reads a card, both answer. Listen more than you talk. Skip any card, no reason needed.</p>
+        </div>
+      </div>
+      <nav class="yb-chips" aria-label="Decks">
+        <anvil-component type="RepeatingPanel" name="chips_panel" prop:item_template="Yaboob.Items.Chip" prop:role='["contents"]'></anvil-component>
+      </nav>
+      <div class="cd-stage">
+        <div class="cd-card" anvil:name="card">
+          <span class="cd-hearts" aria-hidden="true"></span>
+          <anvil-component type="Label" name="deck_name" prop:role='["cd-deck"]'></anvil-component>
+          <anvil-component type="Label" name="text" prop:role='["cd-text"]'></anvil-component>
+          <anvil-component type="Label" name="pos" prop:role='["cd-pos"]'></anvil-component>
+        </div>
+        <div class="ui-row cd-controls">
+          <anvil-component type="Button" name="prev_button" prop:text="Back" prop:role='["btn", "ic-back"]'></anvil-component>
+          <anvil-component type="Button" name="shuffle_button" prop:text="Shuffle" prop:role='["btn", "btn-ghost", "ic-dice"]'></anvil-component>
+          <anvil-component type="Button" name="next_button" prop:text="Next card" prop:role='["btn", "btn-primary"]'></anvil-component>
+        </div>
+        <div class="cd-foot">
+          <anvil-component type="Label" name="deck_line" prop:role='["fine-print"]'></anvil-component>
+          <anvil-component type="Yaboob.Components.Baloney" name="baloney" prop:kind="card"></anvil-component>
+        </div>
+      </div>
+    </div>
+  </anvil-block>
+</anvil-form>
