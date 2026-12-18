@@ -643,10 +643,9 @@ db_schema:
     server: full
     title: Users
 metadata:
-  description: 'A free relationship helper for adults 25+ in any couple: find what''s knotted, take check-ups, box old hurts
-    and grow together with small habits.'
-  logo_img: asset:icon-512.png
-  title: 'Twoinlove: fix your relationship, box the past, grow together'
+  description: "A free relationship helper for adults 25+ in any couple: find what's knotted, take check-ups, box old hurts and grow together with small habits."
+  logo_img: "asset:icon-512.png"
+  title: "Twoinlove: fix your relationship, box the past, grow together"
 name: Twoinlove
 native_deps:
   head_html: |
