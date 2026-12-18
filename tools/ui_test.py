@@ -27,7 +27,7 @@ import time
 import urllib.request
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-KEY = "yaboob"
+KEY = "twoinlove"
 NAME, IMAGE = KEY + "-dev", "anvilworks/anvil-app-server:1.18.0"
 PORT = 3100 + sum(map(ord, KEY)) % 800  # one port per app, so several apps can run side by side
 URL = "http://localhost:%d" % PORT

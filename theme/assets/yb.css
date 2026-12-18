@@ -1,4 +1,4 @@
-/* yb.css: Yaboob's own pages and parts (loaded after app.css). Hearts are the ornament: bullets, section marks,
+/* yb.css: Twoinlove's own pages and parts (loaded after app.css). Hearts are the ornament: bullets, section marks,
    card corners, the box latch, the vine. Flat colours from the tokens in app.css; no gradients. */
 :root {
   --heart: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 21C5 16.4 2 12.9 2 9.1 2 6.2 4.2 4 7 4c2 0 3.7 1 5 2.8C13.3 5 15 4 17 4c2.8 0 5 2.2 5 5.1 0 3.8-3 7.3-10 11.9z'/%3E%3C/svg%3E");

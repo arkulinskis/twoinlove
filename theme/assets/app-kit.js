@@ -4,7 +4,7 @@
 (function () {
   'use strict';
   var UI = window.UI = window.UI || {};
-  UI.config = { key: 'yaboob' };   // prefix for this app's browser storage
+  UI.config = { key: 'twoinlove' };   // prefix for this app's browser storage
   UI.esc = function (s) {
     return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
       return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];

@@ -1,4 +1,4 @@
-<anvil-form layout="Yaboob.Layouts.Shell">
+<anvil-form layout="Twoinlove.Layouts.Shell">
   <anvil-block slot="content">
     <div class="ui-wrap">
       <div class="ui-page-head"><div><h1>Admin</h1><p class="muted">Only admins see this page.</p></div></div>
@@ -33,7 +33,7 @@
           </div>
         </div>
         <anvil-component type="Label" name="top_line" prop:role='["fine-print"]'></anvil-component>
-        <anvil-component type="RepeatingPanel" name="baloney_panel" prop:item_template="Yaboob.Items.BaloneyRow" prop:role='["ad-fb"]'></anvil-component>
+        <anvil-component type="RepeatingPanel" name="baloney_panel" prop:item_template="Twoinlove.Items.BaloneyRow" prop:role='["ad-fb"]'></anvil-component>
         <div class="ui-empty" anvil:name="no_baloney">
           <i class="ic ic-flag"></i>
           <h2>No baloney here</h2>
@@ -50,7 +50,7 @@
             <anvil-component type="Button" name="f_all" prop:text="All" prop:role='["seg"]'></anvil-component>
           </div>
         </div>
-        <anvil-component type="RepeatingPanel" name="feedback_panel" prop:item_template="Yaboob.Items.FeedbackRow" prop:role='["ad-fb"]'></anvil-component>
+        <anvil-component type="RepeatingPanel" name="feedback_panel" prop:item_template="Twoinlove.Items.FeedbackRow" prop:role='["ad-fb"]'></anvil-component>
         <div class="ui-empty" anvil:name="no_feedback">
           <i class="ic ic-inbox"></i>
           <h2>No messages here</h2>
@@ -65,7 +65,7 @@
           <anvil-component type="Label" name="users_count" prop:role='["fine-print"]'></anvil-component>
         </div>
         <div class="ad-table ad-users-head"><b>Name</b><b>Email</b><b>Joined</b><b>Admin</b><b>Active</b></div>
-        <anvil-component type="RepeatingPanel" name="users_panel" prop:item_template="Yaboob.Items.UserRow"></anvil-component>
+        <anvil-component type="RepeatingPanel" name="users_panel" prop:item_template="Twoinlove.Items.UserRow"></anvil-component>
       </div>
 
       <div anvil:name="demo_part">

@@ -1,4 +1,4 @@
-<anvil-form layout="Yaboob.Layouts.Shell">
+<anvil-form layout="Twoinlove.Layouts.Shell">
   <anvil-block slot="content">
     <div class="ui-wrap ">
       <div class="ui-narrow kt">
@@ -10,18 +10,18 @@
           <div class="ui-row tl-actions">
             <anvil-component type="Button" name="plan_button" prop:text="Add to my grow plan" prop:role='["btn", "btn-primary", "ic-sprout"]'></anvil-component>
             <a class="ui-btn" anvil:name="plan_link" href="#plan">In your grow plan <i class="ic ic-check"></i></a>
-            <anvil-component type="Yaboob.Components.Baloney" name="baloney" prop:kind="tool"></anvil-component>
+            <anvil-component type="Twoinlove.Components.Baloney" name="baloney" prop:kind="tool"></anvil-component>
           </div>
         </div>
 
-        <div anvil:name="timer_box" class="tl-widget"><anvil-component type="Yaboob.Components.Timer" name="timer" prop:minutes="20"></anvil-component></div>
-        <div anvil:name="breath_box" class="tl-widget"><anvil-component type="Yaboob.Components.Breath" name="breath"></anvil-component></div>
+        <div anvil:name="timer_box" class="tl-widget"><anvil-component type="Twoinlove.Components.Timer" name="timer" prop:minutes="20"></anvil-component></div>
+        <div anvil:name="breath_box" class="tl-widget"><anvil-component type="Twoinlove.Components.Breath" name="breath"></anvil-component></div>
         <a anvil:name="deck_link" class="tl-widget tl-deck"><i class="ic ic-cards"></i><span><b>Open the cards</b><anvil-component type="Label" name="deck_text" prop:role='["card-line"]'></anvil-component></span><i class="ic ic-arrow"></i></a>
         <a anvil:name="box_link" href="#boxes" class="tl-widget tl-deck"><i class="ic ic-box"></i><span><b>Go to the Box Room</b><span class="small muted">Pack it, seal it, choose a lid rule.</span></span><i class="ic ic-arrow"></i></a>
 
         <section class="kt-sec">
           <h2>How to do it</h2>
-          <div role="list"><anvil-component type="RepeatingPanel" name="steps_panel" prop:item_template="Yaboob.Items.Step" prop:role='["step-list"]'></anvil-component></div>
+          <div role="list"><anvil-component type="RepeatingPanel" name="steps_panel" prop:item_template="Twoinlove.Items.Step" prop:role='["step-list"]'></anvil-component></div>
         </section>
         <section class="kt-sec tl-script" anvil:name="script_sec">
           <h2>Words you can use</h2>
@@ -29,7 +29,7 @@
             <anvil-component type="TextBox" name="name_box" prop:placeholder="Your partner's name"></anvil-component>
             <anvil-component type="Button" name="name_button" prop:text="Use this name" prop:role='["btn", "btn-sm"]'></anvil-component>
           </div>
-          <anvil-component type="RepeatingPanel" name="script_panel" prop:item_template="Yaboob.Items.Para" prop:role='["script-list"]'></anvil-component>
+          <anvil-component type="RepeatingPanel" name="script_panel" prop:item_template="Twoinlove.Items.Para" prop:role='["script-list"]'></anvil-component>
         </section>
         <section class="kt-watch">
           <i class="ic ic-info" aria-hidden="true"></i><div><b>Watch out for</b><anvil-component type="Label" name="watch" prop:role='["para"]'></anvil-component></div>
@@ -40,11 +40,11 @@
         </section>
         <section class="kt-sec" anvil:name="knots_sec">
           <h2>Helps with</h2>
-          <div class="yb-chips"><anvil-component type="RepeatingPanel" name="knots_panel" prop:item_template="Yaboob.Items.Chip" prop:role='["contents"]'></anvil-component></div>
+          <div class="yb-chips"><anvil-component type="RepeatingPanel" name="knots_panel" prop:item_template="Twoinlove.Items.Chip" prop:role='["contents"]'></anvil-component></div>
         </section>
         <section class="kt-sec" anvil:name="lessons_sec">
           <h2>Learn more</h2>
-          <anvil-component type="RepeatingPanel" name="lessons_panel" prop:item_template="Yaboob.Items.Card" prop:role='["card-grid", "two"]'></anvil-component>
+          <anvil-component type="RepeatingPanel" name="lessons_panel" prop:item_template="Twoinlove.Items.Card" prop:role='["card-grid", "two"]'></anvil-component>
         </section>
         <anvil-component type="Label" name="source" prop:role='["source"]'></anvil-component>
       </div>

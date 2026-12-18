@@ -12,7 +12,7 @@
     owner_of(user)        optional: who pays for this person (e.g. the workspace or studio owner); default themselves
 Written by tools/payments_rollout.py from APP_MAKER/money/lifetime/plan.json; edit freely afterwards.
 """
-APP_NAME = "Yaboob"
+APP_NAME = "Twoinlove"
 PLAN_NAME = "Pro"
 PRICE = 29
 YEARLY = 290

@@ -1,4 +1,4 @@
-"""Check Yaboob's content (content/*.json, see content/BRIEF.md) and build theme/assets/yb-data.js.
+"""Check Twoinlove's content (content/*.json, see content/BRIEF.md) and build theme/assets/yb-data.js.
 
     python -I tools/build_content.py              check every file, then write theme/assets/yb-data.js
     python -I tools/build_content.py --check F    check one file only (knots.json, tools.json, ...); writes nothing
@@ -326,7 +326,7 @@ def main(argv):
     out["AREAS"] = [{"id": a, "name": n} for a, n in AREAS.items()]
     out["TOOL_CATS"] = list(TOOLS.keys())
     body = json.dumps(out, ensure_ascii=False, separators=(",", ":"))
-    js = ("/* yb-data.js: Yaboob's content, built by tools/build_content.py from content/*.json. Don't edit by hand. */\n"
+    js = ("/* yb-data.js: Twoinlove's content, built by tools/build_content.py from content/*.json. Don't edit by hand. */\n"
           "window.YB_DATA = " + body.replace("</", "<\\/") + ";\n")
     with open(OUT, "wb") as f:
         f.write(js.encode("utf-8"))

@@ -12,7 +12,7 @@ THEMES = ["auto", "light", "dark"]
 
 class Shell(ShellTemplate):
     """The frame around every page: header (menu for members, Sign in / Get started for visitors), the account menu,
-    the footer and the phone tab bar. Pages use it with <anvil-form layout="Yaboob.Layouts.Shell">.
+    the footer and the phone tab bar. Pages use it with <anvil-form layout="Twoinlove.Layouts.Shell">.
 
     Anvil keeps ONE Shell while pages come and go (open_form only swaps the "content" slot when the layout matches),
     so everything that depends on who is signed in or which page is open is drawn in refresh(), which router.show()
@@ -20,7 +20,7 @@ class Shell(ShellTemplate):
 
     def __init__(self, **properties):
         super().__init__(**properties)
-        self.copyright_label.text = "© %d Yaboob" % datetime.date.today().year
+        self.copyright_label.text = "© %d Twoinlove" % datetime.date.today().year
         self._outside = anvil.js.report_exceptions(self._close_menu_outside)
         self._keys = anvil.js.report_exceptions(self._key)
         self.refresh("")

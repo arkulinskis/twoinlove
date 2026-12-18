@@ -8,7 +8,7 @@ PRODUCTS = {code: {...}}:
     guest        True: no account needed (supporter buttons in apps without sign-in)
 Written by tools/payments_rollout.py; edit freely afterwards.
 """
-APP_NAME = "Yaboob"
+APP_NAME = "Twoinlove"
 PRODUCTS = {
     "thanks5": {"name": "Say thanks", "price": 5, "kind": "support",
                 "description": "Helps keep this app free. Unlocks nothing."},

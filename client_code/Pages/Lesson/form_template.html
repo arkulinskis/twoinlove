@@ -1,4 +1,4 @@
-<anvil-form layout="Yaboob.Layouts.Shell">
+<anvil-form layout="Twoinlove.Layouts.Shell">
   <anvil-block slot="content">
     <div class="ui-wrap ">
       <div class="ui-narrow ls">
@@ -6,20 +6,20 @@
         <div class="kt-title">
           <anvil-component type="Label" name="meta" prop:role='["badge", "badge-brand"]'></anvil-component>
           <anvil-component type="Label" name="title" prop:role='["page-title"]'></anvil-component>
-          <anvil-component type="Yaboob.Components.Baloney" name="baloney" prop:kind="lesson"></anvil-component>
+          <anvil-component type="Twoinlove.Components.Baloney" name="baloney" prop:kind="lesson"></anvil-component>
         </div>
         <article class="ls-read">
-          <anvil-component type="RepeatingPanel" name="read_panel" prop:item_template="Yaboob.Items.Para"></anvil-component>
+          <anvil-component type="RepeatingPanel" name="read_panel" prop:item_template="Twoinlove.Items.Para"></anvil-component>
         </article>
         <div class="ls-key"><i class="ic ic-heart" aria-hidden="true"></i><div><b>Take this with you</b><anvil-component type="Label" name="key" prop:role='["para"]'></anvil-component></div></div>
         <section class="kt-sec">
           <h2>Three quick questions</h2>
-          <anvil-component type="RepeatingPanel" name="quiz_panel" prop:item_template="Yaboob.Items.QuizQ" prop:role='["quiz-list"]'></anvil-component>
+          <anvil-component type="RepeatingPanel" name="quiz_panel" prop:item_template="Twoinlove.Items.QuizQ" prop:role='["quiz-list"]'></anvil-component>
           <anvil-component type="Label" name="result" prop:role='["msg-note"]' prop:visible="false"></anvil-component>
         </section>
         <section class="kt-sec">
           <h2>Try it this week</h2>
-          <anvil-component type="RepeatingPanel" name="try_panel" prop:item_template="Yaboob.Items.Card" prop:role='["card-grid"]'></anvil-component>
+          <anvil-component type="RepeatingPanel" name="try_panel" prop:item_template="Twoinlove.Items.Card" prop:role='["card-grid"]'></anvil-component>
         </section>
         <anvil-component type="Label" name="source" prop:role='["source"]'></anvil-component>
         <nav class="ls-nav" aria-label="Lessons">

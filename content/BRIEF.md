@@ -1,6 +1,6 @@
-# Yaboob content brief (read all of it before writing)
+# Twoinlove content brief (read all of it before writing)
 
-Yaboob (yaboob.com) is a free relationship helper for adults **25 and over**, in any kind of couple (woman + man,
+Twoinlove (twoinlove.yourupskill.com) is a free relationship helper for adults **25 and over**, in any kind of couple (woman + man,
 man + man, woman + woman, and anyone else). One person uses it alone (their partner may or may not); it helps them
 **identify problems** ("knots") and **find solutions** ("tools", lessons, conversation cards).
 
@@ -194,6 +194,6 @@ or set `rev: true` when agreeing is the problem.
 
 ## Before you finish
 
-Run `python -I tools/build_content.py --check <file>` in `C:\Users\arkvi\Documents\CLAUDE\yaboob` until it prints
+Run `python -I tools/build_content.py --check <file>` in `C:\Users\arkvi\Documents\CLAUDE\twoinlove` until it prints
 `OK`. Fix every error it lists. Don't edit other files in the app. Report: what you wrote, sources you leaned on,
 anything you couldn't verify.

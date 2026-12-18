@@ -4,7 +4,7 @@
 
 /* core.css: design tokens + the shared components. Restyle an app mostly by changing the tokens below
    (colours, fonts, radius, shadow); fonts are loaded in web/head.html. Light and dark are both required. */
-/* Yaboob, "Love Letters": blush page, plum ink, raspberry pink for actions, purple as the second colour,
+/* Twoinlove, "Love Letters": blush page, plum ink, raspberry pink for actions, purple as the second colour,
    hearts as the ornament. Flat colours only (no gradients). Every text colour passes 4.5:1 on every surface. */
 :root {
   --c-bg: #fff4f8;          /* page: blush (pink, not cream) */

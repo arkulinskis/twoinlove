@@ -1,4 +1,4 @@
-<anvil-form layout="Yaboob.Layouts.Shell">
+<anvil-form layout="Twoinlove.Layouts.Shell">
   <anvil-block slot="content">
     <div class="ui-wrap ">
       <div class="bx-head">
@@ -26,7 +26,7 @@
           <h2>Your shelf</h2>
           <anvil-component type="Label" name="count" prop:role='["fine-print"]'></anvil-component>
         </div>
-        <anvil-component type="RepeatingPanel" name="boxes_panel" prop:item_template="Yaboob.Items.BoxCard" prop:role='["box-shelf"]'></anvil-component>
+        <anvil-component type="RepeatingPanel" name="boxes_panel" prop:item_template="Twoinlove.Items.BoxCard" prop:role='["box-shelf"]'></anvil-component>
         <div class="ui-empty" anvil:name="empty">
           <i class="ic ic-box"></i>
           <h2>An empty shelf</h2>
@@ -46,8 +46,8 @@
 
       <section class="bx-rules">
         <h2>Fair rules for boxes</h2>
-        <div role="list"><anvil-component type="RepeatingPanel" name="rules_panel" prop:item_template="Yaboob.Items.Li" prop:role='["li-list"]'></anvil-component></div>
-        <anvil-component type="Yaboob.Components.Baloney" name="baloney" prop:kind="box" prop:ref="ritual" prop:title="The Box Room ritual"></anvil-component>
+        <div role="list"><anvil-component type="RepeatingPanel" name="rules_panel" prop:item_template="Twoinlove.Items.Li" prop:role='["li-list"]'></anvil-component></div>
+        <anvil-component type="Twoinlove.Components.Baloney" name="baloney" prop:kind="box" prop:ref="ritual" prop:title="The Box Room ritual"></anvil-component>
       </section>
     </div>
   </anvil-block>

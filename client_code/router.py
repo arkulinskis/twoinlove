@@ -37,7 +37,7 @@ NAV_GUEST = [("knots", "Untangle", "knot"), ("checks", "Check-up", "pulse"), ("l
              ("tools", "Grow", "sprout")]
 # pages that light up a menu entry when open
 NAV_PARENT = {"knot": "knots", "lesson": "learn", "check": "checks", "tool": "tools", "plan": "home", "cards": "learn"}
-APP_NAME = "Yaboob"
+APP_NAME = "Twoinlove"
 _r: dict = {"after": "", "listening": False}
 
 

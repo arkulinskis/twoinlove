@@ -1,4 +1,4 @@
-"""One-off generator (kept for reference): writes Yaboob's Items, Components and Dialogs forms.
+"""One-off generator (kept for reference): writes Twoinlove's Items, Components and Dialogs forms.
     python -I tools/forms_parts.py
 Edit the forms themselves afterwards; this file isn't the source of truth once they exist."""
 import os
@@ -320,7 +320,7 @@ FILES["Items/CourseBlock/form_template.html"] = r'''<div class="yb-course-host">
       </div>
       <anvil-component type="Label" name="count" prop:role='["course-count"]'></anvil-component>
     </div>
-    <anvil-component type="RepeatingPanel" name="lessons_panel" prop:item_template="Yaboob.Items.LessonRow" prop:role='["lr-list"]'></anvil-component>
+    <anvil-component type="RepeatingPanel" name="lessons_panel" prop:item_template="Twoinlove.Items.LessonRow" prop:role='["lr-list"]'></anvil-component>
   </section>
 </div>
 '''
@@ -721,7 +721,7 @@ FILES["Dialogs/BaloneyDialog/form_template.html"] = r'''<div class="ui yb-dlg">
   <label class="ui-field yb-bal-field"><span>Your comment <em>(optional)</em></span>
     <anvil-component type="TextArea" name="comment_box" prop:placeholder="What happened when you tried it, or what would be better?" prop:height="110"></anvil-component>
   </label>
-  <p class="small muted">Comments go to the people who write Yaboob, not to a public wall. Please leave out names and anything that identifies you.</p>
+  <p class="small muted">Comments go to the people who write Twoinlove, not to a public wall. Please leave out names and anything that identifies you.</p>
   <anvil-component type="Label" name="error" prop:role='["msg-error"]' prop:visible="false"></anvil-component>
   <div class="ui-row end">
     <anvil-component type="Button" name="cancel_button" prop:text="Cancel" prop:role='["btn", "btn-ghost"]'></anvil-component>

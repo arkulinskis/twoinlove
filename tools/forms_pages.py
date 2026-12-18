@@ -1,4 +1,4 @@
-"""One-off generator (kept for reference): writes Yaboob's page Forms. python -I tools/forms_pages.py
+"""One-off generator (kept for reference): writes Twoinlove's page Forms. python -I tools/forms_pages.py
 The forms are the source of truth once written; edit them, not this file."""
 import os
 import sys
@@ -8,7 +8,7 @@ FILES = {}
 
 
 def page(body, cls=""):
-    return ('<anvil-form layout="Yaboob.Layouts.Shell">\n  <anvil-block slot="content">\n    <div class="ui-wrap %s">\n'
+    return ('<anvil-form layout="Twoinlove.Layouts.Shell">\n  <anvil-block slot="content">\n    <div class="ui-wrap %s">\n'
             % cls + body + '\n    </div>\n  </anvil-block>\n</anvil-form>\n')
 
 
@@ -37,7 +37,7 @@ FILES["Pages/Home/form_template.html"] = page(r'''      <div class="hm-head">
           <anvil-component type="Label" name="today_text" prop:role='["today-text"]'></anvil-component>
           <div class="ui-row between hm-today-foot">
             <a anvil:name="today_link" class="small"><anvil-component type="Label" name="today_deck" prop:role='["chip-text"]'></anvil-component></a>
-            <anvil-component type="Yaboob.Components.Baloney" name="today_baloney" prop:kind="card"></anvil-component>
+            <anvil-component type="Twoinlove.Components.Baloney" name="today_baloney" prop:kind="card"></anvil-component>
           </div>
         </div>
       </section>
@@ -57,13 +57,13 @@ FILES["Pages/Home/form_template.html"] = page(r'''      <div class="hm-head">
         <section class="ui-card hm-panel">
           <div class="hm-panel-head"><i class="ic ic-sprout"></i><h2 class="hm-h">Growing together</h2></div>
           <anvil-component type="Label" name="plan_line" prop:role='["card-line"]'></anvil-component>
-          <anvil-component type="Yaboob.Components.Vine" name="vine" prop:level="0"></anvil-component>
+          <anvil-component type="Twoinlove.Components.Vine" name="vine" prop:level="0"></anvil-component>
           <a class="ui-btn" href="#plan">Your grow plan <i class="ic ic-arrow"></i></a>
         </section>
         <section class="ui-card hm-panel">
           <div class="hm-panel-head"><i class="ic ic-pulse"></i><h2 class="hm-h">Check-ups</h2></div>
           <anvil-component type="Label" name="check_line" prop:role='["card-line"]'></anvil-component>
-          <anvil-component type="RepeatingPanel" name="check_panel" prop:item_template="Yaboob.Items.Bar" prop:role='["bars"]'></anvil-component>
+          <anvil-component type="RepeatingPanel" name="check_panel" prop:item_template="Twoinlove.Items.Bar" prop:role='["bars"]'></anvil-component>
           <a class="ui-btn" href="#checks">Take a check-up <i class="ic ic-arrow"></i></a>
         </section>
       </div>
@@ -172,10 +172,10 @@ FILES["Pages/Knots/form_template.html"] = page(r'''      <div class="ui-page-hea
         <anvil-component type="Button" name="search_button" prop:text="Find it" prop:role='["btn", "btn-primary"]'></anvil-component>
       </div>
       <nav class="yb-chips" aria-label="Areas">
-        <anvil-component type="RepeatingPanel" name="chips_panel" prop:item_template="Yaboob.Items.Chip" prop:role='["contents"]'></anvil-component>
+        <anvil-component type="RepeatingPanel" name="chips_panel" prop:item_template="Twoinlove.Items.Chip" prop:role='["contents"]'></anvil-component>
       </nav>
       <anvil-component type="Label" name="result_line" prop:role='["fine-print", "kn-result"]'></anvil-component>
-      <anvil-component type="RepeatingPanel" name="cards_panel" prop:item_template="Yaboob.Items.Card" prop:role='["card-grid"]'></anvil-component>
+      <anvil-component type="RepeatingPanel" name="cards_panel" prop:item_template="Twoinlove.Items.Card" prop:role='["card-grid"]'></anvil-component>
       <div class="ui-empty" anvil:name="empty">
         <i class="ic ic-knot"></i>
         <h2>Nothing matched that</h2>
@@ -261,12 +261,12 @@ FILES["Pages/Knot/form_template.html"] = page(r'''      <div class="ui-narrow kt
           <anvil-component type="Label" name="area" prop:role='["badge", "badge-brand"]'></anvil-component>
           <anvil-component type="Label" name="title" prop:role='["page-title"]'></anvil-component>
           <anvil-component type="Label" name="line" prop:role='["lead"]'></anvil-component>
-          <anvil-component type="Yaboob.Components.Baloney" name="baloney" prop:kind="knot"></anvil-component>
+          <anvil-component type="Twoinlove.Components.Baloney" name="baloney" prop:kind="knot"></anvil-component>
         </div>
 
         <section class="kt-sec">
           <h2>What it looks like</h2>
-          <div role="list"><anvil-component type="RepeatingPanel" name="signs_panel" prop:item_template="Yaboob.Items.Li" prop:role='["li-list"]'></anvil-component></div>
+          <div role="list"><anvil-component type="RepeatingPanel" name="signs_panel" prop:item_template="Twoinlove.Items.Li" prop:role='["li-list"]'></anvil-component></div>
         </section>
         <section class="kt-sec">
           <h2>What's under it</h2>
@@ -278,7 +278,7 @@ FILES["Pages/Knot/form_template.html"] = page(r'''      <div class="ui-narrow kt
         </section>
         <section class="kt-sec">
           <h2>What helps</h2>
-          <div role="list"><anvil-component type="RepeatingPanel" name="steps_panel" prop:item_template="Yaboob.Items.Step" prop:role='["step-list"]'></anvil-component></div>
+          <div role="list"><anvil-component type="RepeatingPanel" name="steps_panel" prop:item_template="Twoinlove.Items.Step" prop:role='["step-list"]'></anvil-component></div>
         </section>
         <section class="kt-motto">
           <div class="kt-motto-box"><i class="ic ic-box" aria-hidden="true"></i><div><b>Put in a box</b><anvil-component type="Label" name="box" prop:role='["para"]'></anvil-component></div></div>
@@ -286,11 +286,11 @@ FILES["Pages/Knot/form_template.html"] = page(r'''      <div class="ui-narrow kt
         </section>
         <section class="kt-sec">
           <h2>Tools to try</h2>
-          <anvil-component type="RepeatingPanel" name="tools_panel" prop:item_template="Yaboob.Items.Card" prop:role='["card-grid", "two"]'></anvil-component>
+          <anvil-component type="RepeatingPanel" name="tools_panel" prop:item_template="Twoinlove.Items.Card" prop:role='["card-grid", "two"]'></anvil-component>
         </section>
         <section class="kt-sec" anvil:name="lessons_sec">
           <h2>Learn more</h2>
-          <anvil-component type="RepeatingPanel" name="lessons_panel" prop:item_template="Yaboob.Items.Card" prop:role='["card-grid", "two"]'></anvil-component>
+          <anvil-component type="RepeatingPanel" name="lessons_panel" prop:item_template="Twoinlove.Items.Card" prop:role='["card-grid", "two"]'></anvil-component>
         </section>
         <section class="kt-pro">
           <h2>When to get help</h2>
@@ -299,7 +299,7 @@ FILES["Pages/Knot/form_template.html"] = page(r'''      <div class="ui-narrow kt
         <anvil-component type="Label" name="source" prop:role='["source"]'></anvil-component>
         <section class="kt-sec">
           <h2>Other knots in this area</h2>
-          <div class="yb-chips"><anvil-component type="RepeatingPanel" name="more_panel" prop:item_template="Yaboob.Items.Chip" prop:role='["contents"]'></anvil-component></div>
+          <div class="yb-chips"><anvil-component type="RepeatingPanel" name="more_panel" prop:item_template="Twoinlove.Items.Chip" prop:role='["contents"]'></anvil-component></div>
         </section>
       </div>''')
 FILES["Pages/Knot/__init__.py"] = r'''from anvil import *
@@ -360,10 +360,10 @@ FILES["Pages/Tools/form_template.html"] = page(r'''      <div class="ui-page-hea
         </div>
       </div>
       <nav class="yb-chips" aria-label="Kinds of tools">
-        <anvil-component type="RepeatingPanel" name="chips_panel" prop:item_template="Yaboob.Items.Chip" prop:role='["contents"]'></anvil-component>
+        <anvil-component type="RepeatingPanel" name="chips_panel" prop:item_template="Twoinlove.Items.Chip" prop:role='["contents"]'></anvil-component>
       </nav>
       <anvil-component type="Label" name="result_line" prop:role='["fine-print", "kn-result"]'></anvil-component>
-      <anvil-component type="RepeatingPanel" name="cards_panel" prop:item_template="Yaboob.Items.Card" prop:role='["card-grid"]'></anvil-component>''')
+      <anvil-component type="RepeatingPanel" name="cards_panel" prop:item_template="Twoinlove.Items.Card" prop:role='["card-grid"]'></anvil-component>''')
 FILES["Pages/Tools/__init__.py"] = r'''from anvil import *
 
 from ._anvil_designer import ToolsTemplate
@@ -399,18 +399,18 @@ FILES["Pages/Tool/form_template.html"] = page(r'''      <div class="ui-narrow kt
           <div class="ui-row tl-actions">
             <anvil-component type="Button" name="plan_button" prop:text="Add to my grow plan" prop:role='["btn", "btn-primary", "ic-sprout"]'></anvil-component>
             <a class="ui-btn" anvil:name="plan_link" href="#plan">In your grow plan <i class="ic ic-check"></i></a>
-            <anvil-component type="Yaboob.Components.Baloney" name="baloney" prop:kind="tool"></anvil-component>
+            <anvil-component type="Twoinlove.Components.Baloney" name="baloney" prop:kind="tool"></anvil-component>
           </div>
         </div>
 
-        <div anvil:name="timer_box" class="tl-widget"><anvil-component type="Yaboob.Components.Timer" name="timer" prop:minutes="20"></anvil-component></div>
-        <div anvil:name="breath_box" class="tl-widget"><anvil-component type="Yaboob.Components.Breath" name="breath"></anvil-component></div>
+        <div anvil:name="timer_box" class="tl-widget"><anvil-component type="Twoinlove.Components.Timer" name="timer" prop:minutes="20"></anvil-component></div>
+        <div anvil:name="breath_box" class="tl-widget"><anvil-component type="Twoinlove.Components.Breath" name="breath"></anvil-component></div>
         <a anvil:name="deck_link" class="tl-widget tl-deck"><i class="ic ic-cards"></i><span><b>Open the cards</b><anvil-component type="Label" name="deck_text" prop:role='["card-line"]'></anvil-component></span><i class="ic ic-arrow"></i></a>
         <a anvil:name="box_link" href="#boxes" class="tl-widget tl-deck"><i class="ic ic-box"></i><span><b>Go to the Box Room</b><span class="small muted">Pack it, seal it, choose a lid rule.</span></span><i class="ic ic-arrow"></i></a>
 
         <section class="kt-sec">
           <h2>How to do it</h2>
-          <div role="list"><anvil-component type="RepeatingPanel" name="steps_panel" prop:item_template="Yaboob.Items.Step" prop:role='["step-list"]'></anvil-component></div>
+          <div role="list"><anvil-component type="RepeatingPanel" name="steps_panel" prop:item_template="Twoinlove.Items.Step" prop:role='["step-list"]'></anvil-component></div>
         </section>
         <section class="kt-sec tl-script" anvil:name="script_sec">
           <h2>Words you can use</h2>
@@ -418,7 +418,7 @@ FILES["Pages/Tool/form_template.html"] = page(r'''      <div class="ui-narrow kt
             <anvil-component type="TextBox" name="name_box" prop:placeholder="Your partner's name"></anvil-component>
             <anvil-component type="Button" name="name_button" prop:text="Use this name" prop:role='["btn", "btn-sm"]'></anvil-component>
           </div>
-          <anvil-component type="RepeatingPanel" name="script_panel" prop:item_template="Yaboob.Items.Para" prop:role='["script-list"]'></anvil-component>
+          <anvil-component type="RepeatingPanel" name="script_panel" prop:item_template="Twoinlove.Items.Para" prop:role='["script-list"]'></anvil-component>
         </section>
         <section class="kt-watch">
           <i class="ic ic-info" aria-hidden="true"></i><div><b>Watch out for</b><anvil-component type="Label" name="watch" prop:role='["para"]'></anvil-component></div>
@@ -429,11 +429,11 @@ FILES["Pages/Tool/form_template.html"] = page(r'''      <div class="ui-narrow kt
         </section>
         <section class="kt-sec" anvil:name="knots_sec">
           <h2>Helps with</h2>
-          <div class="yb-chips"><anvil-component type="RepeatingPanel" name="knots_panel" prop:item_template="Yaboob.Items.Chip" prop:role='["contents"]'></anvil-component></div>
+          <div class="yb-chips"><anvil-component type="RepeatingPanel" name="knots_panel" prop:item_template="Twoinlove.Items.Chip" prop:role='["contents"]'></anvil-component></div>
         </section>
         <section class="kt-sec" anvil:name="lessons_sec">
           <h2>Learn more</h2>
-          <anvil-component type="RepeatingPanel" name="lessons_panel" prop:item_template="Yaboob.Items.Card" prop:role='["card-grid", "two"]'></anvil-component>
+          <anvil-component type="RepeatingPanel" name="lessons_panel" prop:item_template="Twoinlove.Items.Card" prop:role='["card-grid", "two"]'></anvil-component>
         </section>
         <anvil-component type="Label" name="source" prop:role='["source"]'></anvil-component>
       </div>''')
@@ -545,7 +545,7 @@ FILES["Pages/Learn/form_template.html"] = page(r'''      <div class="ui-page-hea
         </div>
       </div>
       <anvil-component type="Label" name="guest_note" prop:role='["msg-note"]' prop:text="Your progress is kept in this browser. Sign up to keep it on every device."></anvil-component>
-      <anvil-component type="RepeatingPanel" name="courses_panel" prop:item_template="Yaboob.Items.CourseBlock" prop:role='["courses"]'></anvil-component>
+      <anvil-component type="RepeatingPanel" name="courses_panel" prop:item_template="Twoinlove.Items.CourseBlock" prop:role='["courses"]'></anvil-component>
       <section class="ln-also">
         <a class="hm-link" href="#cards"><i class="ic ic-cards"></i><span><b>Talk cards</b><small>Eight decks of questions to ask each other</small></span></a>
         <a class="hm-link" href="#checks"><i class="ic ic-pulse"></i><span><b>Check-ups</b><small>See where you stand, in a few minutes</small></span></a>
@@ -581,20 +581,20 @@ FILES["Pages/Lesson/form_template.html"] = page(r'''      <div class="ui-narrow 
         <div class="kt-title">
           <anvil-component type="Label" name="meta" prop:role='["badge", "badge-brand"]'></anvil-component>
           <anvil-component type="Label" name="title" prop:role='["page-title"]'></anvil-component>
-          <anvil-component type="Yaboob.Components.Baloney" name="baloney" prop:kind="lesson"></anvil-component>
+          <anvil-component type="Twoinlove.Components.Baloney" name="baloney" prop:kind="lesson"></anvil-component>
         </div>
         <article class="ls-read">
-          <anvil-component type="RepeatingPanel" name="read_panel" prop:item_template="Yaboob.Items.Para"></anvil-component>
+          <anvil-component type="RepeatingPanel" name="read_panel" prop:item_template="Twoinlove.Items.Para"></anvil-component>
         </article>
         <div class="ls-key"><i class="ic ic-heart" aria-hidden="true"></i><div><b>Take this with you</b><anvil-component type="Label" name="key" prop:role='["para"]'></anvil-component></div></div>
         <section class="kt-sec">
           <h2>Three quick questions</h2>
-          <anvil-component type="RepeatingPanel" name="quiz_panel" prop:item_template="Yaboob.Items.QuizQ" prop:role='["quiz-list"]'></anvil-component>
+          <anvil-component type="RepeatingPanel" name="quiz_panel" prop:item_template="Twoinlove.Items.QuizQ" prop:role='["quiz-list"]'></anvil-component>
           <anvil-component type="Label" name="result" prop:role='["msg-note"]' prop:visible="false"></anvil-component>
         </section>
         <section class="kt-sec">
           <h2>Try it this week</h2>
-          <anvil-component type="RepeatingPanel" name="try_panel" prop:item_template="Yaboob.Items.Card" prop:role='["card-grid"]'></anvil-component>
+          <anvil-component type="RepeatingPanel" name="try_panel" prop:item_template="Twoinlove.Items.Card" prop:role='["card-grid"]'></anvil-component>
         </section>
         <anvil-component type="Label" name="source" prop:role='["source"]'></anvil-component>
         <nav class="ls-nav" aria-label="Lessons">
@@ -669,7 +669,7 @@ FILES["Pages/Checks/form_template.html"] = page(r'''      <div class="ui-page-he
           <p class="muted">A few honest minutes, then a picture of where you are and where to start. These are our own checks for reflection, not tests that diagnose anyone.</p>
         </div>
       </div>
-      <anvil-component type="RepeatingPanel" name="cards_panel" prop:item_template="Yaboob.Items.Card" prop:role='["card-grid"]'></anvil-component>''')
+      <anvil-component type="RepeatingPanel" name="cards_panel" prop:item_template="Twoinlove.Items.Card" prop:role='["card-grid"]'></anvil-component>''')
 FILES["Pages/Checks/__init__.py"] = r'''from anvil import *
 
 from ._anvil_designer import ChecksTemplate
@@ -698,7 +698,7 @@ FILES["Pages/Check/form_template.html"] = page(r'''      <div class="ui-narrow c
           <anvil-component type="Label" name="intro" prop:role='["lead"]'></anvil-component>
         </div>
         <div anvil:name="questions_part">
-          <anvil-component type="RepeatingPanel" name="q_panel" prop:item_template="Yaboob.Items.CheckQ" prop:role='["cq-list"]'></anvil-component>
+          <anvil-component type="RepeatingPanel" name="q_panel" prop:item_template="Twoinlove.Items.CheckQ" prop:role='["cq-list"]'></anvil-component>
           <div class="ck-bar">
             <anvil-component type="Label" name="count" prop:role='["fine-print"]'></anvil-component>
             <anvil-component type="Button" name="done_button" prop:text="Show my results" prop:role='["btn", "btn-primary", "btn-lg"]'></anvil-component>
@@ -712,20 +712,20 @@ FILES["Pages/Check/form_template.html"] = page(r'''      <div class="ui-narrow c
           <anvil-component type="Label" name="headline" prop:role='["sec-title"]'></anvil-component>
           <anvil-component type="Label" name="summary" prop:role='["para"]'></anvil-component>
           <anvil-component type="Label" name="last_time" prop:role='["fine-print"]'></anvil-component>
-          <anvil-component type="RepeatingPanel" name="bars_panel" prop:item_template="Yaboob.Items.Bar" prop:role='["bars"]'></anvil-component>
+          <anvil-component type="RepeatingPanel" name="bars_panel" prop:item_template="Twoinlove.Items.Bar" prop:role='["bars"]'></anvil-component>
           <anvil-component type="Label" name="note" prop:role='["msg-note"]'></anvil-component>
           <section class="kt-sec" anvil:name="knots_sec">
             <h2>Knots to look at</h2>
-            <anvil-component type="RepeatingPanel" name="knots_panel" prop:item_template="Yaboob.Items.Card" prop:role='["card-grid", "two"]'></anvil-component>
+            <anvil-component type="RepeatingPanel" name="knots_panel" prop:item_template="Twoinlove.Items.Card" prop:role='["card-grid", "two"]'></anvil-component>
           </section>
           <section class="kt-sec" anvil:name="tools_sec">
             <h2>Tools to try</h2>
-            <anvil-component type="RepeatingPanel" name="tools_panel" prop:item_template="Yaboob.Items.Card" prop:role='["card-grid", "two"]'></anvil-component>
+            <anvil-component type="RepeatingPanel" name="tools_panel" prop:item_template="Twoinlove.Items.Card" prop:role='["card-grid", "two"]'></anvil-component>
           </section>
           <anvil-component type="Label" name="saved" prop:role='["fine-print"]'></anvil-component>
           <div class="ui-row ck-after">
             <anvil-component type="Button" name="again_button" prop:text="Take it again" prop:role='["btn", "ic-refresh"]'></anvil-component>
-            <anvil-component type="Yaboob.Components.Baloney" name="baloney" prop:kind="check"></anvil-component>
+            <anvil-component type="Twoinlove.Components.Baloney" name="baloney" prop:kind="check"></anvil-component>
           </div>
         </div>
       </div>''')
@@ -899,7 +899,7 @@ FILES["Pages/Cards/form_template.html"] = page(r'''      <div class="ui-page-hea
         </div>
       </div>
       <nav class="yb-chips" aria-label="Decks">
-        <anvil-component type="RepeatingPanel" name="chips_panel" prop:item_template="Yaboob.Items.Chip" prop:role='["contents"]'></anvil-component>
+        <anvil-component type="RepeatingPanel" name="chips_panel" prop:item_template="Twoinlove.Items.Chip" prop:role='["contents"]'></anvil-component>
       </nav>
       <div class="cd-stage">
         <div class="cd-card" anvil:name="card">
@@ -915,7 +915,7 @@ FILES["Pages/Cards/form_template.html"] = page(r'''      <div class="ui-page-hea
         </div>
         <div class="cd-foot">
           <anvil-component type="Label" name="deck_line" prop:role='["fine-print"]'></anvil-component>
-          <anvil-component type="Yaboob.Components.Baloney" name="baloney" prop:kind="card"></anvil-component>
+          <anvil-component type="Twoinlove.Components.Baloney" name="baloney" prop:kind="card"></anvil-component>
         </div>
       </div>''')
 FILES["Pages/Cards/__init__.py"] = r'''from anvil import *
@@ -998,7 +998,7 @@ FILES["Pages/Boxes/form_template.html"] = page(r'''      <div class="bx-head">
           <h2>Your shelf</h2>
           <anvil-component type="Label" name="count" prop:role='["fine-print"]'></anvil-component>
         </div>
-        <anvil-component type="RepeatingPanel" name="boxes_panel" prop:item_template="Yaboob.Items.BoxCard" prop:role='["box-shelf"]'></anvil-component>
+        <anvil-component type="RepeatingPanel" name="boxes_panel" prop:item_template="Twoinlove.Items.BoxCard" prop:role='["box-shelf"]'></anvil-component>
         <div class="ui-empty" anvil:name="empty">
           <i class="ic ic-box"></i>
           <h2>An empty shelf</h2>
@@ -1018,8 +1018,8 @@ FILES["Pages/Boxes/form_template.html"] = page(r'''      <div class="bx-head">
 
       <section class="bx-rules">
         <h2>Fair rules for boxes</h2>
-        <div role="list"><anvil-component type="RepeatingPanel" name="rules_panel" prop:item_template="Yaboob.Items.Li" prop:role='["li-list"]'></anvil-component></div>
-        <anvil-component type="Yaboob.Components.Baloney" name="baloney" prop:kind="box" prop:ref="ritual" prop:title="The Box Room ritual"></anvil-component>
+        <div role="list"><anvil-component type="RepeatingPanel" name="rules_panel" prop:item_template="Twoinlove.Items.Li" prop:role='["li-list"]'></anvil-component></div>
+        <anvil-component type="Twoinlove.Components.Baloney" name="baloney" prop:kind="box" prop:ref="ritual" prop:title="The Box Room ritual"></anvil-component>
       </section>''')
 FILES["Pages/Boxes/__init__.py"] = r'''from anvil import *
 import anvil.server
@@ -1079,14 +1079,14 @@ FILES["Pages/Plan/form_template.html"] = page(r'''      <div class="pl-head">
           <p class="muted">A few small things, done every week, grow more than one big talk. Tick each one the week you do it; every heart adds a leaf.</p>
           <a class="ui-btn" href="#tools"><i class="ic ic-plus"></i>Add a tool</a>
         </div>
-        <anvil-component type="Yaboob.Components.Vine" name="vine" prop:level="0"></anvil-component>
+        <anvil-component type="Twoinlove.Components.Vine" name="vine" prop:level="0"></anvil-component>
       </div>
       <anvil-component type="Label" name="week_line" prop:role='["fine-print"]'></anvil-component>
-      <anvil-component type="RepeatingPanel" name="plan_panel" prop:item_template="Yaboob.Items.PlanRow" prop:role='["plan-list"]'></anvil-component>
+      <anvil-component type="RepeatingPanel" name="plan_panel" prop:item_template="Twoinlove.Items.PlanRow" prop:role='["plan-list"]'></anvil-component>
       <section anvil:name="empty" class="pl-empty">
         <h2>Start with one or two</h2>
         <p class="muted">These are good first tools: small, weekly, and they work for most couples.</p>
-        <anvil-component type="RepeatingPanel" name="suggest_panel" prop:item_template="Yaboob.Items.Card" prop:role='["card-grid", "two"]'></anvil-component>
+        <anvil-component type="RepeatingPanel" name="suggest_panel" prop:item_template="Twoinlove.Items.Card" prop:role='["card-grid", "two"]'></anvil-component>
       </section>''')
 FILES["Pages/Plan/__init__.py"] = r'''from anvil import *
 import anvil.server
@@ -1141,17 +1141,17 @@ FILES["Pages/Safety/form_template.html"] = page(r'''      <div class="ui-narrow 
           <span class="small muted">Leaves at once and replaces this page in your history.</span>
         </div>
         <h1>Safety and help</h1>
-        <p class="lead-p">Most of Yaboob is about knots two people can untangle together. This page is for when it's something else: fear, threats, force or control. That isn't a communication problem, and it isn't your fault.</p>
+        <p class="lead-p">Most of Twoinlove is about knots two people can untangle together. This page is for when it's something else: fear, threats, force or control. That isn't a communication problem, and it isn't your fault.</p>
         <div class="sf-now" role="note"><i class="ic ic-phone" aria-hidden="true"></i><div><b>In danger right now?</b> Call your local emergency number: 911 in North America, 112 in Europe, 999 in the UK, 000 in Australia.</div></div>
 
         <section class="kt-sec">
           <h2>Talk to someone, confidentially</h2>
-          <anvil-component type="RepeatingPanel" name="lines_panel" prop:item_template="Yaboob.Items.HelpLine" prop:role='["help-grid"]'></anvil-component>
+          <anvil-component type="RepeatingPanel" name="lines_panel" prop:item_template="Twoinlove.Items.HelpLine" prop:role='["help-grid"]'></anvil-component>
           <p class="small muted">Numbers checked December 2026. Services can change: findahelpline.com always has the current ones for your country.</p>
         </section>
         <section class="kt-sec">
           <h2>Signs it's more than a knot</h2>
-          <div role="list"><anvil-component type="RepeatingPanel" name="signs_panel" prop:item_template="Yaboob.Items.Li" prop:role='["li-list"]'></anvil-component></div>
+          <div role="list"><anvil-component type="RepeatingPanel" name="signs_panel" prop:item_template="Twoinlove.Items.Li" prop:role='["li-list"]'></anvil-component></div>
           <p><a href="#knot/controlling">Control and coercion</a> · <a href="#knot/abuse">Abuse</a> · <a href="#check/safety">Is it a knot or a red flag? (a private check)</a></p>
         </section>
         <section class="kt-pro">
@@ -1160,7 +1160,7 @@ FILES["Pages/Safety/form_template.html"] = page(r'''      <div class="ui-narrow 
         </section>
         <section class="kt-sec">
           <h2>Leave no trace</h2>
-          <p class="muted">Yaboob keeps check-up answers for guests only in this browser, and the safety check is never saved anywhere. If someone checks your phone or computer, use a private window, and clear this site's data in your browser settings afterwards.</p>
+          <p class="muted">Twoinlove keeps check-up answers for guests only in this browser, and the safety check is never saved anywhere. If someone checks your phone or computer, use a private window, and clear this site's data in your browser settings afterwards.</p>
         </section>
       </div>''')
 FILES["Pages/Safety/__init__.py"] = r'''from anvil import *

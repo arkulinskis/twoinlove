@@ -7,7 +7,7 @@
     FREE_CAPS  the same limits for free users, e.g. {"scans": 3}
 Written by tools/lifetime_rollout.py from APP_MAKER/money/lifetime/plan.json; edit freely afterwards.
 """
-APP_NAME = "Yaboob"
+APP_NAME = "Twoinlove"
 FREE = ["Everything you use today"]
 PAID = ["Every paid feature, for good"]
 CAPS = {}

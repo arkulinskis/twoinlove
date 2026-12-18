@@ -1,15 +1,15 @@
 ---
-name: yaboob
-description: Context, workflow and recipes for Yaboob (folder yaboob), the user's Anvil app built as native Anvil Forms (Python + HTML templates, a layout, custom components, RepeatingPanels). A relationship helper for adults 25+ in any kind of couple: knots, check-ups, lessons, talk cards, tools, a private Box Room, a grow plan and a Baloney button on every piece of advice. Load this before any feature request, bug fix, restyle, content change or deploy for this app.
+name: twoinlove
+description: Context, workflow and recipes for Twoinlove (folder twoinlove), the user's Anvil app built as native Anvil Forms (Python + HTML templates, a layout, custom components, RepeatingPanels). A relationship helper for adults 25+ in any kind of couple: knots, check-ups, lessons, talk cards, tools, a private Box Room, a grow plan and a Baloney button on every piece of advice. Load this before any feature request, bug fix, restyle, content change or deploy for this app.
 ---
 
-# Yaboob: working on the app
+# Twoinlove: working on the app
 
 **What it is:** a self-help app for one partner (25+, any couple: man/woman, two men, two women). Core loop: find your knot (search / check-up) -> read what's under it and what helps -> box the old hurt (Box Room) -> add 2-3 tools to the grow plan and tick them weekly. Learn (6 courses), talk cards (8 decks) and Safety around it. Motto: *there's no undo for the past, but there are boxes to put it away, and new ways to grow together.* Every piece of advice has the **Baloney?** button (reason + comment; admins read them in Admin -> Baloney).
 
 **Where it lives:**
-- Folder `C:\Users\arkvi\Documents\CLAUDE\yaboob\` = the git clone of **github.com/arkulinskis/yaboob**, branch `master`.
-  "git" layout: the folder *is* the Anvil app. Anvil pulls master; pushing is the deploy. Live: https://yaboob.com (planned, not published yet).
+- Folder `C:\Users\arkvi\Documents\CLAUDE\twoinlove\` = the git clone of **github.com/arkulinskis/twoinlove**, branch `master`.
+  "git" layout: the folder *is* the Anvil app. Anvil pulls master; pushing is the deploy. Live: https://twoinlove.yourupskill.com (planned, not published yet).
 - Made from `C:\Users\arkvi\Documents\CLAUDE\APP_MAKER\template-forms` (native Anvil Forms, Nov 2026). Anvil's own agent
   skills describe the same model: `client-forms`, `data-models`, `server-code`, `client-modules`, `anvil-yaml`
   (github.com/anvil-works/anvil-agent-references; see APP_MAKER/ANVIL_NOTES.md, "Native Anvil Forms").
@@ -26,7 +26,7 @@ details and builds; Claude deploys. Mobile-first: every page must fit 390 px. Li
    template and Python file against Anvil's API), JS syntax, asset hashes (`tools/assets.py`), server tests.
    Needs the Anvil CLI once: `npm install -g @anvil-works/anvil-cli`.
 4. `python -I tools/ui_test.py` (Docker Desktop running) -> **ALL UI TESTS PASSED**: the folder runs as-is in the
-   open-source Anvil App Server (container `yaboob-dev`) and headless Chrome walks tools/ui/flow.js, phone.js
+   open-source Anvil App Server (container `twoinlove-dev`) and headless Chrome walks tools/ui/flow.js, phone.js
    (true 390 px, no sideways scroll), admin.js and a11y.js (axe-core WCAG 2.2 AA on every page, light + dark, plus
    keyboard checks). Client edits show on reload; server edits need `--restart`. `--only a11y.js` runs one script.
    `--shots DIR` = screenshots of every page, desktop + phone, light + dark, guest + member: Read them.
@@ -54,7 +54,7 @@ client_code/
   Dialogs/                 BaloneyDialog, BoxDialog (pack/edit), BoxOpen; payments-kit dialogs (unused, app is free)
 server_code/               common.py (C.*), Accounts, Admin, Baloney, BoxRoom, Growth (partner name, plan, progress,
                            check-ups, home_summary, delete_my_account), DemoData, Feedback, SchemaCheck
-theme/assets/              app.css (tokens + the role layer), yb.css (all Yaboob pages/parts), yb-data.js (built
+theme/assets/              app.css (tokens + the role layer), yb.css (all Twoinlove pages/parts), yb-data.js (built
                            content), yb-kit.js (YB.json bridge, YB.timer, YB.quickExit), icons.css, app-kit.js, theme.css
                            (loading spinner), icon.svg + PNGs (tools/make_icons.py)
 tools/                     check.py, assets.py, build_icons.py, make_icons.py, ui_test.py + ui/, live/drive.mjs, testing/
@@ -62,7 +62,7 @@ tools/                     check.py, assets.py, build_icons.py, make_icons.py, u
 
 ## How things are done here
 
-- **Page** = `client_code/Pages/X/` with `<anvil-form layout="Yaboob.Layouts.Shell"><anvil-block slot="content">`
+- **Page** = `client_code/Pages/X/` with `<anvil-form layout="Twoinlove.Layouts.Shell"><anvil-block slot="content">`
   and `class X(XTemplate)` taking `args=()` (the URL parts after `#x/`). Register it in router.py: `PAGES`, `_form`,
   and `NAV` if it belongs in the menu (max 4). Add its address to tools/ui/phone.js and its journey to flow.js.
 - **The layout is reused between pages** (open_form keeps the Shell when the layout matches): anything in the Shell
@@ -114,11 +114,11 @@ tools/                     check.py, assets.py, build_icons.py, make_icons.py, u
   "AI-made" tells, motion rules, worst-case data). app.css carries its CSS between `design-kit:start/end` (easing and
   duration tokens, browser surfaces, text wrapping, press feedback, gentle reduced motion): every transition uses
   `--ease-*` / `--dur-*`, no `ease-in`, no `transition: all`, no eyebrow labels, no gradient text. Checks:
-  `python -I APP_MAKER/tools/design_check.py yaboob` (source; check.py prints its summary) and tools/ui/design.js
+  `python -I APP_MAKER/tools/design_check.py twoinlove` (source; check.py prints its summary) and tools/ui/design.js
   (rendered, desktop + phone, inside ui_test.py; add new pages to its PUBLIC/MEMBER). Deliberate exceptions:
   `design-ok: <rule>` comment on the line.
 
-## Yaboob specifics
+## Twoinlove specifics
 
 - **Content is data, not code.** `content/knots.json`, `tools.json`, `decks.json`, `courses.json`, `checks.json`
   (voice + format rules in `content/BRIEF.md`). After any edit: `python tools/build_content.py` (checks ids, links
@@ -136,7 +136,7 @@ tools/                     check.py, assets.py, build_icons.py, make_icons.py, u
   `router.NAV` / `NAV_GUEST`; the menu adds Grow plan + Safety.
 - **Tests:** `seed.js` fills a member with a long partner name, 3 plan items (one ticked) and 3 boxes (example, a
   very long label with an unbroken word, a sealed one). Sealing/opening a box asks a confirm first.
-- **Not used:** the template's payments kits (items.js/plans.js UI tests are dropped from ui_test.py). Yaboob is free.
+- **Not used:** the template's payments kits (items.js/plans.js UI tests are dropped from ui_test.py). Twoinlove is free.
 
 ## Recipes
 
@@ -146,7 +146,7 @@ tools/                     check.py, assets.py, build_icons.py, make_icons.py, u
   someone not allowed; public ones in `PUBLIC`).
 - **Demo content:** DemoData.py (`is_demo=True`, `DEMO_TABLES`, children first).
 - **Restyle:** tokens at the top of app.css (light and dark blocks), fonts in head_html, the spinner in theme.css
-  (`python -I APP_MAKER/tools/loaders.py apply yaboob <preset>`), `LEGAL_THEME` in startup.py.
+  (`python -I APP_MAKER/tools/loaders.py apply twoinlove <preset>`), `LEGAL_THEME` in startup.py.
 - **Icon:** edit theme/assets/icon.svg, `python -I tools/make_icons.py`, then `python tools/assets.py`.
 
 ## Gotchas
@@ -165,8 +165,8 @@ tools/                     check.py, assets.py, build_icons.py, make_icons.py, u
 
 ## Privacy & Terms (legal kit)
 
-From `C:/Users/arkvi/Documents/CLAUDE/APP_MAKER/legal-kit`: change `apps/yaboob.json`, then there
-`python -I build.py yaboob && python -I install.py yaboob` (writes theme/assets/legal-kit.js,
+From `C:/Users/arkvi/Documents/CLAUDE/APP_MAKER/legal-kit`: change `apps/twoinlove.json`, then there
+`python -I build.py twoinlove && python -I install.py twoinlove` (writes theme/assets/legal-kit.js,
 client_code/legal.py, server_code/legal_server.py and the head_html tag), then `python tools/assets.py` and deploy.
 Sign-up keeps the tick box (`legal.consent_field()` in Pages/Auth). Feedback = Prepsto only ("Submit feedback").
 - Client and server modules share ONE Python package: a server module can't have the same name as a client

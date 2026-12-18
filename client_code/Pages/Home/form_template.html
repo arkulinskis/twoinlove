@@ -1,4 +1,4 @@
-<anvil-form layout="Yaboob.Layouts.Shell">
+<anvil-form layout="Twoinlove.Layouts.Shell">
   <anvil-block slot="content">
     <div class="ui-wrap hm">
       <div class="hm-head">
@@ -25,7 +25,7 @@
           <anvil-component type="Label" name="today_text" prop:role='["today-text"]'></anvil-component>
           <div class="ui-row between hm-today-foot">
             <a anvil:name="today_link" class="small"><anvil-component type="Label" name="today_deck" prop:role='["chip-text"]'></anvil-component></a>
-            <anvil-component type="Yaboob.Components.Baloney" name="today_baloney" prop:kind="card"></anvil-component>
+            <anvil-component type="Twoinlove.Components.Baloney" name="today_baloney" prop:kind="card"></anvil-component>
           </div>
         </div>
       </section>
@@ -45,13 +45,13 @@
         <section class="ui-card hm-panel">
           <div class="hm-panel-head"><i class="ic ic-sprout"></i><h2 class="hm-h">Growing together</h2></div>
           <anvil-component type="Label" name="plan_line" prop:role='["card-line"]'></anvil-component>
-          <anvil-component type="Yaboob.Components.Vine" name="vine" prop:level="0"></anvil-component>
+          <anvil-component type="Twoinlove.Components.Vine" name="vine" prop:level="0"></anvil-component>
           <a class="ui-btn" href="#plan">Your grow plan <i class="ic ic-arrow"></i></a>
         </section>
         <section class="ui-card hm-panel">
           <div class="hm-panel-head"><i class="ic ic-pulse"></i><h2 class="hm-h">Check-ups</h2></div>
           <anvil-component type="Label" name="check_line" prop:role='["card-line"]'></anvil-component>
-          <anvil-component type="RepeatingPanel" name="check_panel" prop:item_template="Yaboob.Items.Bar" prop:role='["bars"]'></anvil-component>
+          <anvil-component type="RepeatingPanel" name="check_panel" prop:item_template="Twoinlove.Items.Bar" prop:role='["bars"]'></anvil-component>
           <a class="ui-btn" href="#checks">Take a check-up <i class="ic ic-arrow"></i></a>
         </section>
       </div>

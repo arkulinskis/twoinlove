@@ -1,4 +1,4 @@
-"""Yaboob's content for the Python side (wraps theme/assets/yb-kit.js + yb-data.js; JSON crosses the bridge).
+"""Twoinlove's content for the Python side (wraps theme/assets/yb-kit.js + yb-data.js; JSON crosses the bridge).
 
     yb.meta()            areas, tool categories, counts
     yb.knots(area)       knot cards (id, name, line, area, area_name, urgent, icon); yb.knot(id) = the whole knot

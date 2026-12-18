@@ -1,4 +1,4 @@
-/* yb-kit.js: Yaboob's content engine for the Python side (client_code/yb.py wraps it).
+/* yb-kit.js: Twoinlove's content engine for the Python side (client_code/yb.py wraps it).
    The content itself is window.YB_DATA (yb-data.js, built by tools/build_content.py from content/*.json).
    Every YB.json.* function returns a JSON string, so Python always gets plain dicts and lists.
    Also: YB.timer (the countdown ring for the time-out, stress talk and check-in widgets). */
