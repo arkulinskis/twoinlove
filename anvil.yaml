@@ -643,13 +643,45 @@ db_schema:
     server: full
     title: Users
 metadata:
-  description: 'Yaboob: say what it does in one sentence (link previews).'
-  logo_img: asset:icon-512.png
-  title: Yaboob
+  description: "A free relationship helper for adults 25+ in any couple: find what's knotted, take check-ups, box old hurts and grow together with small habits."
+  logo_img: "asset:icon-512.png"
+  title: "Yaboob: fix your relationship, box the past, grow together"
 name: Yaboob
 native_deps:
   head_html: |
     <script src="_/theme/legal-kit.js?v=6fadf16fe5"></script>
+    <!-- seo:start (APP_MAKER/seo: edit seo/apps/yaboob.json and run seo.py, not here) -->
+    <link rel="canonical" href="https://yaboob.com/">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <meta name="keywords" content="how to fix my relationship, relationship help for couples, we keep fighting about the same thing, how to stop bringing up the past in a relationship, four horsemen relationship test, attachment style quiz for couples, relationship check up quiz, questions to ask your partner, mental load in relationships, how to rebuild trust after a fight, same sex couple relationship advice, couples exercises to do at home">
+    <meta name="author" content="Arkvital">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Yaboob">
+    <meta property="og:title" content="Yaboob: fix your relationship, box the past, grow together">
+    <meta property="og:description" content="A free relationship helper for adults 25+ in any couple: find what&#x27;s knotted, take check-ups, box old hurts and grow together with small habits.">
+    <meta property="og:locale" content="en_CA">
+    <meta property="og:url" content="https://yaboob.com/">
+    <meta property="og:image" content="https://yaboob.com/_/theme/og-image.png">
+    <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Yaboob: There&#x27;s no undo for the past. But there are boxes.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Yaboob: fix your relationship, box the past, grow together">
+    <meta name="twitter:description" content="A free relationship helper for adults 25+ in any couple: find what&#x27;s knotted, take check-ups, box old hurts and grow together with small habits.">
+    <meta name="twitter:image" content="https://yaboob.com/_/theme/og-image.png">
+    <link rel="alternate" type="text/plain" title="Yaboob for AI assistants" href="https://yaboob.com/llms.txt">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Service", "@id": "https://yaboob.com/#app", "name": "Yaboob", "url": "https://yaboob.com/", "description": "A free relationship helper for adults 25+ in any couple: find what's knotted, take check-ups, box old hurts and grow together with small habits.", "image": "https://yaboob.com/_/theme/og-image.png", "serviceType": "There's no undo for the past. But there are boxes.", "provider": {"@id": "https://arkvital.com/#org"}, "areaServed": "Worldwide", "availableChannel": {"@type": "ServiceChannel", "serviceUrl": "https://yaboob.com/", "name": "Web browser", "availableLanguage": "en"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "CAD"}, "audience": {"@type": "Audience", "audienceType": "Adults 25 and over in an ongoing relationship of any kind (man and woman, two men, two women; married or not) who want to fix what's stuck"}}, {"@type": "WebSite", "@id": "https://yaboob.com/#site", "url": "https://yaboob.com/", "name": "Yaboob", "publisher": {"@id": "https://arkvital.com/#org"}}, {"@type": "Organization", "@id": "https://arkvital.com/#org", "name": "Arkvital", "url": "https://arkvital.com", "email": "arkvital@outlook.com", "address": {"@type": "PostalAddress", "addressLocality": "Montreal", "addressRegion": "QC", "addressCountry": "CA"}}]}</script>
+    <noscript><div class="seo-noscript">
+    <h1>Yaboob: fix your relationship, box the past, grow together</h1>
+    <p>A free relationship helper for adults 25+ in any couple: find what&#x27;s knotted, take check-ups, box old hurts and grow together with small habits.</p>
+    <p>Yaboob is a free self-help app for grown-up couples. One partner can use it alone: name what&#x27;s knotted between you, see what&#x27;s really under it and your part in it, and find what helps. It is written for adults 25 and over in any kind of couple, and it never assumes genders.</p>
+    <p>The motto is simple: there&#x27;s no undo for the past, but there are boxes to put it away, and new ways to grow together. The Box Room lets you pack an old hurt with what it taught you and a lid rule, seal it, and only open it on purpose. A weekly grow plan turns two or three small tools into habits, with a vine that grows as you go.</p>
+    <p>The advice draws on published research (Gottman, Sue Johnson, Esther Perel, Emily Nagoski and others) in plain words. Every piece of advice has a Baloney button, so readers can say when it doesn&#x27;t fit, and it gets rewritten. Yaboob is not therapy, and its Safety page lists help lines for anyone who is afraid of their partner.</p>
+    <p>Who it's for: Adults 25 and over in an ongoing relationship of any kind (man and woman, two men, two women; married or not) who want to fix what&#x27;s stuck</p>
+    <h2>What it does</h2><ul><li>46 relationship knots in 10 areas, from the same fight on repeat to the mental load, with what helps</li><li>7 check-ups: the relationship check-up, the four horsemen, attachment style, pursue or withdraw, how you feel loved, ready to box it, and a private safety check</li><li>6 short courses with 24 lessons and quizzes</li><li>36 couple and solo tools with timers, a breathing pacer and scripts that use your partner&#x27;s name</li><li>8 decks of talk cards for tonight</li><li>The Box Room: pack, seal and only open old hurts on purpose</li><li>A weekly grow plan with hearts and a growing vine</li><li>A Baloney button on every piece of advice</li></ul>
+    <h2>Questions</h2><h3>Is Yaboob therapy?</h3><p>No. It is self-help based on published research, written plainly. It can&#x27;t see your situation, and each knot says when a couples therapist would help more.</p><h3>Does my partner need to use it too?</h3><p>No. One person changing how they show up changes the dance. The talk cards and check-ins work best together, on one phone.</p><h3>Why is it for people 25 and over?</h3><p>The brain&#x27;s planning and impulse-control parts keep maturing into the mid-twenties, and the advice is written for settled, grown-up relationships of any kind.</p><h3>Who can see my boxes and results?</h3><p>Only you. Boxes, your plan and saved check-ups are private to your account, and the safety check is never saved.</p><h3>What is the Baloney button?</h3><p>A way to push back on any piece of advice: pick why it doesn&#x27;t work for you and add a comment. Every one is read, and advice that doesn&#x27;t hold up is rewritten.</p>
+    <p><a href="https://yaboob.com/about">About Yaboob</a> &middot; <a href="https://yaboob.com/llms.txt">Yaboob for AI assistants</a> &middot; Made by <a href="https://arkvital.com">Arkvital</a>, Montreal, Canada. Yaboob needs JavaScript in your browser.</p>
+    </div></noscript>
+    <!-- seo:end -->
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
     <meta name="theme-color" content="#fff4f8">
     <meta name="apple-mobile-web-app-capable" content="yes">
