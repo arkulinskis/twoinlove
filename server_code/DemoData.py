@@ -8,6 +8,7 @@ they fill Admin -> Baloney and the overview numbers.
 """
 import datetime as dt
 
+import anvil.tables as tables
 from anvil.tables import app_tables
 
 from . import common as C
@@ -45,6 +46,13 @@ def state():
 
 def ensure_loaded():
     """Call from the app's main data callables: loads the demo once, unless an admin removed it."""
+    if state() == "never":
+        _first_load()
+
+
+@tables.in_transaction
+def _first_load():
+    """Two first visits at the same moment: the second one waits, looks again and finds the work done."""
     if state() == "never":
         load()
 

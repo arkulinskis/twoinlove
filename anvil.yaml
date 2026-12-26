@@ -1,5 +1,266 @@
 allow_embedding: false
 db_schema:
+  apart_answers:
+    client: none
+    columns:
+    - admin_ui:
+        order: 0
+        width: 200
+      name: round
+      target: apart_rounds
+      type: link_single
+    - admin_ui:
+        order: 1
+        width: 200
+      name: author
+      target: users
+      type: link_single
+    - admin_ui:
+        order: 2
+        width: 200
+      name: text
+      type: string
+    - admin_ui:
+        order: 3
+        width: 200
+      name: created
+      type: datetime
+    - admin_ui:
+        order: 4
+        width: 200
+      name: taken_back
+      type: bool
+    indexes: []
+    server: full
+    title: Answers written apart
+  apart_rounds:
+    client: none
+    columns:
+    - admin_ui:
+        order: 0
+        width: 200
+      name: link
+      target: couple_links
+      type: link_single
+    - admin_ui:
+        order: 1
+        width: 200
+      name: question
+      type: string
+    - admin_ui:
+        order: 2
+        width: 200
+      name: ref
+      type: string
+    - admin_ui:
+        order: 3
+        width: 200
+      name: status
+      type: string
+    - admin_ui:
+        order: 4
+        width: 200
+      name: created
+      type: datetime
+    indexes: []
+    server: full
+    title: Questions answered apart
+  couple_links:
+    client: none
+    columns:
+    - admin_ui:
+        order: 0
+        width: 200
+      name: a
+      target: users
+      type: link_single
+    - admin_ui:
+        order: 1
+        width: 200
+      name: b
+      target: users
+      type: link_single
+    - admin_ui:
+        order: 2
+        width: 200
+      name: status
+      type: string
+    - admin_ui:
+        order: 3
+        width: 200
+      name: code_hash
+      type: string
+    - admin_ui:
+        order: 4
+        width: 200
+      name: created
+      type: datetime
+    - admin_ui:
+        order: 5
+        width: 200
+      name: expires
+      type: datetime
+    - admin_ui:
+        order: 6
+        width: 200
+      name: linked_at
+      type: datetime
+    - admin_ui:
+        order: 7
+        width: 200
+      name: ended_at
+      type: datetime
+    indexes: []
+    server: full
+    title: Links between two partners
+  couple_notes:
+    client: none
+    columns:
+    - admin_ui:
+        order: 0
+        width: 200
+      name: author
+      target: users
+      type: link_single
+    - admin_ui:
+        order: 1
+        width: 200
+      name: link
+      target: couple_links
+      type: link_single
+    - admin_ui:
+        order: 2
+        width: 200
+      name: kind
+      type: string
+    - admin_ui:
+        order: 3
+        width: 200
+      name: text
+      type: string
+    - admin_ui:
+        order: 4
+        width: 200
+      name: shared
+      type: bool
+    - admin_ui:
+        order: 5
+        width: 200
+      name: shared_at
+      type: datetime
+    - admin_ui:
+        order: 6
+        width: 200
+      name: created
+      type: datetime
+    indexes: []
+    server: full
+    title: Notes, good list and thank-yous
+  evening_plans:
+    client: none
+    columns:
+    - admin_ui:
+        order: 0
+        width: 200
+      name: owner
+      target: users
+      type: link_single
+    - admin_ui:
+        order: 1
+        width: 200
+      name: link
+      target: couple_links
+      type: link_single
+    - admin_ui:
+        order: 2
+        width: 200
+      name: days
+      type: simpleObject
+    - admin_ui:
+        order: 3
+        width: 200
+      name: time
+      type: string
+    - admin_ui:
+        order: 4
+        width: 200
+      name: had
+      type: simpleObject
+    - admin_ui:
+        order: 5
+        width: 200
+      name: updated
+      type: datetime
+    indexes: []
+    server: full
+    title: Ten-minute evenings
+  paid_packs:
+    client: none
+    columns:
+    - admin_ui:
+        order: 0
+        width: 200
+      name: key
+      type: string
+    - admin_ui:
+        order: 1
+        width: 200
+      name: data
+      type: simpleObject
+    - admin_ui:
+        order: 2
+        width: 200
+      name: updated
+      type: datetime
+    indexes: []
+    server: full
+    title: Paid texts (cards and evenings)
+  tool_reviews:
+    client: none
+    columns:
+    - admin_ui:
+        order: 0
+        width: 200
+      name: ref
+      type: string
+    - admin_ui:
+        order: 1
+        width: 200
+      name: name
+      type: string
+    - admin_ui:
+        order: 2
+        width: 200
+      name: title
+      type: string
+    - admin_ui:
+        order: 3
+        width: 200
+      name: licence
+      type: string
+    - admin_ui:
+        order: 4
+        width: 200
+      name: reviewed_on
+      type: string
+    - admin_ui:
+        order: 5
+        width: 200
+      name: what
+      type: string
+    - admin_ui:
+        order: 6
+        width: 200
+      name: published
+      type: bool
+    - admin_ui:
+        order: 7
+        width: 200
+      name: updated
+      type: datetime
+    indexes: []
+    server: full
+    title: Reviews by a professional
   app_settings:
     client: none
     columns:
@@ -649,6 +910,8 @@ metadata:
 name: Twoinlove
 native_deps:
   head_html: |
+    <link rel="stylesheet" href="_/theme/nd.css?v=5bbedab50d">
+    <script defer src="_/theme/nd-stage.js?v=e8e42a9000"></script>
     <script src="_/theme/legal-kit.js?v=60092d1e99"></script>
     <!-- seo:start (APP_MAKER/seo: edit seo/apps/twoinlove.json and run seo.py, not here) -->
     <link rel="canonical" href="https://twoinlove.yourupskill.com/">

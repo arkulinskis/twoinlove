@@ -14,6 +14,7 @@ import pathlib
 import shutil
 import sys
 import tempfile
+import time
 
 HERE = pathlib.Path(__file__).resolve().parent
 PROJECT = HERE.parents[1]
@@ -227,6 +228,224 @@ as_user(admin)
 bad(call("delete_my_account", "DELETE"), "the only admin can't delete themself")
 as_user(ana)
 
+# ---------------------------------------------------------------------------------- two linked accounts (Couple, Apart, Evening)
+dee, eli, fay = person("dee@example.com", "Dee"), person("eli.secret@example.com"), person("fay@example.com", "Fay")
+COUPLE_CALLS = [("couple_state", ()), ("couple_code", ()), ("couple_look", ("x",)), ("couple_accept", ("x",)), ("couple_confirm", (True,)),
+                ("couple_cancel", ()), ("couple_unlink", ()), ("notes_mine", ()), ("note_add", ("good", "x")), ("note_share", ("x", True)),
+                ("note_delete", ("x",)), ("couple_view", ()), ("good_list", ()), ("apart_list", ()), ("apart_start", ("What now?",)),
+                ("apart_answer", ("x", "y")), ("apart_withdraw", ("x",)), ("apart_skip", ("x",)), ("apart_old_delete", ("x",)),
+                ("evening_get", ()), ("evening_save", ([], "20:30")), ("evening_had", ("2026-12-26",)), ("evenings_long", ())]
+as_user(None)
+for fn, args in COUPLE_CALLS:
+    assert denied(fn, *args), "a guest can't call " + fn
+
+
+def link_up(x, y):
+    time.sleep(.03)  # Windows' clock moves in steps: keep "before" and "after" the link apart
+    as_user(x)
+    code = ok(call("couple_code"))["code"]
+    as_user(y)
+    ok(call("couple_accept", code))
+    as_user(x)
+    assert ok(call("couple_confirm", True))["state"]["linked"]
+    time.sleep(.03)
+
+
+as_user(dee)
+old = ok(call("note_add", "good", "Written before anyone linked"))["item"]
+assert not old["shared"] and not old["can_share"]
+bad(call("note_add", "good", "Share with nobody", True, True), "sharing needs a link")
+ok(call("evening_save", ["TH", "MO"], "20:30"))
+code = ok(call("couple_code"))["code"]
+assert not T.couple_links.search(code_hash=code), "the code itself is not stored"
+bad(call("couple_accept", code), "not your own code")
+as_user(eli)
+bad(call("couple_look", "AAAAA-BBBBB"))
+bad(call("couple_look", "dee@example.com"), "an email address is not a way in")
+assert call("couple_look", code.lower().replace("-", " "))["who"] == "Dee"
+assert T.couple_links.search(a=dee)[0]["status"] == "code", "looking changes nothing"
+ok(call("couple_accept", code))
+assert call("couple_state")["pending"] == "asked" and not call("couple_state")["linked"], "one yes is not a link"
+as_user(fay)
+bad(call("couple_accept", code), "a code works once")
+as_user(dee)
+st = call("couple_state")
+assert st["pending"] == "answer" and st["who"] == "Your partner" and "eli" not in json.dumps(st).lower(), "no name made from an email"
+time.sleep(.03)
+ok(call("couple_confirm", True))
+time.sleep(.03)
+as_user(eli)
+st = call("couple_state")
+assert st["linked"] and st["partner"] == "Dee"
+bad(call("couple_code"), "one link at a time")
+v = call("couple_view")
+assert v["from_partner"] == [] and v["from_me"] == [] and v["days"] == [], "nothing from before is shared"
+as_user(dee)
+bad(call("note_share", old["id"], True, True), "written before linking: never shared")
+bad(call("note_add", "note", "A private thought", True), "sharing needs a confirmation")
+priv = ok(call("note_add", "note", "My very private thought"))["item"]
+pub = ok(call("note_add", "good", "You made soup", True, True))["item"]
+assert pub["shared"] and not priv["shared"]
+assert [x["text"] for x in call("couple_view")["from_me"]] == ["You made soup"], "the page lists exactly what is shared"
+as_user(eli)
+assert [x["text"] for x in call("couple_view")["from_partner"]] == ["You made soup"]
+gl = call("good_list")
+assert [x["text"] for x in gl["items"]] == ["You made soup"] and not gl["items"][0]["mine"]
+everything = json.dumps([call("couple_view"), gl, call("notes_mine"), call("home_summary"), call("apart_list"), call("evening_get")])
+for secret in ("private thought", "Written before", "dee@", "last_seen", '"TH"', '"MO"'):
+    assert secret not in everything, "the partner got: " + secret
+bad(call("note_delete", pub["id"]), "only your own lines")
+bad(call("note_share", pub["id"], False))
+for who in (fay, None):
+    as_user(who)
+    if who is None:
+        assert denied("couple_view") and denied("good_list")
+    else:
+        assert call("couple_view")["from_partner"] == [] and call("good_list")["items"] == []
+        bad(call("note_delete", pub["id"])); bad(call("note_share", priv["id"], True, True))
+# evenings: only the days both picked are known
+as_user(eli)
+bad(call("evening_save", ["XX"], "20:30")); bad(call("evening_save", ["MO"], "25:00"))
+ev = ok(call("evening_save", ["MO", "FR"], "21:00"))
+assert ev["both"] == ["MO"] and "TH" not in json.dumps(ev)
+assert ok(call("evening_had", "2026-12-26"))["had"] == ["2026-12-26"]
+bad(call("evening_had", "yesterday"))
+as_user(dee)
+ev = call("evening_get")
+assert ev["both"] == ["MO"] and ev["days"] == ["MO", "TH"] and ev["had"] == [] and "FR" not in json.dumps(ev)
+# answer apart: nothing leaks before both are in
+bad(call("apart_start", "Why?"))
+rnd = ok(call("apart_start", "What do you miss from our first year?", "love-maps:3"))["round"]
+rid = rnd["id"]
+empty = json.dumps(call("apart_list"), sort_keys=True)
+as_user(eli)
+bad(call("apart_answer", rid, "Dancing in the kitchen"), "needs a confirmation")
+r1 = ok(call("apart_answer", rid, "Dancing in the kitchen", True))["round"]
+assert r1["state"] == "waiting" and "theirs" not in r1
+as_user(dee)
+assert json.dumps(call("apart_list"), sort_keys=True) == empty, "the same reply, byte for byte, whether the other answered or not"
+assert [x["text"] for x in call("couple_view")["from_partner"]] == [], "and nothing on the shared page"
+assert "kitchen" not in json.dumps([call("home_summary"), call("couple_view")])
+as_user(eli)
+assert not ok(call("apart_withdraw", rid))["opened"], "an answer can be taken away before opening"
+bad(call("apart_withdraw", rid))
+ok(call("apart_answer", rid, "Dancing in the kitchen, barefoot", True))
+as_user(fay)
+bad(call("apart_answer", rid, "I'm a stranger", True)); bad(call("apart_skip", rid)); bad(call("apart_withdraw", rid))
+assert call("apart_list")["rounds"] == []
+as_user(dee)
+r2 = ok(call("apart_answer", rid, "Your terrible car", True))["round"]
+assert r2["state"] == "open" and r2["theirs"] == "Dancing in the kitchen, barefoot"
+bad(call("apart_answer", rid, "Changed my mind", True), "open answers are fixed")
+bad(call("apart_skip", rid))
+as_user(eli)
+assert call("apart_list")["rounds"][0]["theirs"] == "Your terrible car"
+assert ok(call("apart_withdraw", rid))["opened"], "an open answer can be taken back too"
+as_user(dee)
+assert call("apart_list")["rounds"][0]["theirs"] is None and "kitchen" not in json.dumps(call("couple_view"))
+skip = ok(call("apart_start", "Shall we move to the coast?"))["round"]["id"]
+ok(call("apart_answer", skip, "Never, sorry", True))
+as_user(eli)
+assert ok(call("apart_skip", skip))["round"]["state"] == "skipped"
+assert "Never, sorry" not in json.dumps(call("apart_list")), "a question put away stays closed"
+bad(call("apart_answer", skip, "Too late", True))
+for i in range(3):
+    ok(call("apart_start", "One more question, number %d?" % i))
+bad(call("apart_start", "One question too many?"), "three at most")
+# one pays, both have it; the paid texts never leave without it
+PACK = {"cards": M["Extras"].SAMPLE + [{"set": "Then and now", "q": "PAIDTEXT question number %d, long enough?" % i} for i in range(36)],
+        "evenings": [{"name": "Evening %d" % i, "start": "PAIDTEXT start", "questions": ["One?", "Two?", "Three?"], "end": "End"} for i in range(8)]}
+assert denied("admin_pack_import", PACK) and denied("admin_pack")
+as_user(admin)
+bad(call("admin_pack_import", {"cards": []})); bad(call("admin_pack_import", dict(PACK, evenings=PACK["evenings"][:3])))
+assert ok(call("admin_pack_import", PACK))["ready"]
+for who in (None, dee, eli, fay):  # no Stripe key: nothing on sale, nothing given away
+    as_user(who)
+    bad(call("deck_cards"))
+    s = call("extras_status")
+    assert not s["on_sale"] and not s["deck"] and "PAIDTEXT" not in json.dumps(s) and len(s["sample"]) == 4
+as_user(dee)
+bad(call("evenings_long"))
+anvil.secrets.SECRETS["stripe_secret_key"] = "sk_test_x"
+assert call("extras_status")["on_sale"] and not call("extras_status")["deck"]
+bad(call("deck_cards")); bad(call("evenings_long"))
+T.lifetime_purchases.add_row(user=dee, email="dee@example.com", status="paid", amount=1900, created=now, updated=now)
+for who in (dee, eli):
+    as_user(who)
+    assert len(ok(call("deck_cards"))["cards"]) == 40 and len(ok(call("evenings_long"))["evenings"]) == 8
+as_user(fay)
+bad(call("deck_cards")); bad(call("evenings_long"))
+SID = "cs_test_guestbuyer1234567890"
+as_user(None)
+bad(call("deck_by_link", "nonsense"))
+row = T.item_purchases.add_row(user=None, email="g@example.com", product="deck", status="paid", session=SID, created=now, updated=now)
+for i in range(2):
+    assert len(ok(call("deck_by_link", SID))["cards"]) == 40, "the guest's link works again and again"
+bad(call("deck_cards"), "but only through the link")
+row["status"] = "refunded"
+bad(call("deck_by_link", SID), "a refund stops it")
+# ending the link: at once, by either, and everything goes home
+as_user(eli)
+mine_e = ok(call("note_add", "good", "Eli's own shared line", True, True))["item"]
+ok(call("couple_unlink"))
+bad(call("couple_unlink"))
+assert call("couple_view")["from_partner"] == [] and [x["text"] for x in call("good_list")["items"]] == ["Eli's own shared line"]
+al = call("apart_list")
+assert al["rounds"] == [] and [x["text"] for x in al["old"]] == ["Dancing in the kitchen, barefoot"] and "terrible car" not in json.dumps(al)
+bad(call("deck_cards"), "the unlock stays with the one who paid")
+as_user(dee)
+v = call("couple_view")
+assert not v["state"]["linked"] and v["from_partner"] == [] and v["from_me"] == []
+assert "Eli's own" not in json.dumps(call("good_list")) and {x["text"] for x in call("apart_list")["old"]} == {"Your terrible car", "Never, sorry"}
+assert len(ok(call("deck_cards"))["cards"]) == 40
+bad(call("apart_answer", rid, "After the end", True))
+link_up(dee, eli)  # the same two again: still nothing from before comes back
+as_user(eli)
+assert call("couple_view")["from_partner"] == [] and call("apart_list")["rounds"] == []
+bad(call("note_share", mine_e["id"], True, True), "from before this link")
+as_user(dee)
+ok(call("note_add", "thanks", "Thank you for driving", True, True))
+again = ok(call("apart_start", "What did you like about today?"))["round"]["id"]
+ok(call("apart_answer", again, "The walk", True))
+ok(call("delete_my_account", "DELETE"))
+assert not T.couple_notes.search(author=dee) and not T.apart_answers.search(author=dee) and not T.evening_plans.search(owner=dee)
+as_user(eli)
+assert not call("couple_state")["linked"] and "driving" not in json.dumps([call("couple_view"), call("good_list"), call("apart_list")])
+assert [x["text"] for x in call("apart_list")["old"]] == ["Dancing in the kitchen, barefoot"], "the other keeps their own words"
+as_user(fay)
+fc = ok(call("couple_code"))["code"]
+T.couple_links.search(a=fay)[0]["expires"] = now - dt.timedelta(minutes=1)
+as_user(eli)
+bad(call("couple_accept", fc), "an old code is dead")
+as_user(fay)
+fc = ok(call("couple_code"))["code"]
+as_user(eli)
+ok(call("couple_accept", fc))
+as_user(fay)
+assert not ok(call("couple_confirm", False))["state"]["linked"]
+as_user(eli)
+assert call("couple_state")["pending"] is None
+del anvil.secrets.SECRETS["stripe_secret_key"]
+
+# ---------------------------------------------------------------------------------- reviews by a professional: hidden until complete
+as_user(None)
+assert call("reviews_public") == {}
+as_user(ana)
+assert denied("admin_review_save", "tool/time-out", {}, True) and denied("admin_reviews")
+as_user(admin)
+full = {"name": "A. Tester", "title": "Psychologist", "licence": "TEST 1", "reviewed_on": "2026-12-01", "what": "All steps"}
+bad(call("admin_review_save", "tool/time-out", dict(full, licence=""), True), "every field is needed")
+bad(call("admin_review_save", "tool/time-out", dict(full, reviewed_on="2999-01-01"), True), "not in the future")
+ok(call("admin_review_save", "tool/time-out", full, False))
+assert call("reviews_public") == {}, "filled in but not switched on"
+ok(call("admin_review_save", "tool/time-out", full, True))
+as_user(None)
+assert list(call("reviews_public")) == ["tool/time-out"]
+as_user(admin)
+ok(call("admin_review_delete", "tool/time-out"))
+as_user(ana)
+
+
 # ---------------------------------------------------------------------------------- demo data
 assert M["DemoData"].state() == "loaded", "Home loads the demo on first visit"
 assert len(T.baloney.search(is_demo=True)) == len(M["DemoData"].DEMO_BALONEY)
@@ -261,7 +480,7 @@ assert "email" in r["tables"]["users"] and "title" in r["tables"]["boxes"] and r
 
 # ---------------------------------------------------------------------------------- every callable is covered by a permission check
 # A callable that changes data without require_user / a C.require_* check is a security hole. List the public ones here.
-PUBLIC = {"log_client_error", "get_me", "session_ping", "submit_feedback", "baloney_count", "baloney_send", "legal_state", "legal_accept", "lifetime_status", "lifetime_confirm", "subscription_status", "subscription_confirm", "items_status", "items_checkout", "items_confirm"}
+PUBLIC = {"log_client_error", "get_me", "session_ping", "submit_feedback", "baloney_count", "baloney_send", "legal_state", "legal_accept", "lifetime_status", "lifetime_confirm", "reviews_public", "extras_status", "deck_cards", "deck_by_link", "items_status", "items_checkout", "items_confirm"}
 for name, (f, need) in sorted(anvil.server.CALLABLES.items()):
     if name in PUBLIC:
         continue

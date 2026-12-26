@@ -13,7 +13,7 @@ import anvil.tables as tables
 from anvil.tables import app_tables
 
 from . import common as C
-from . import DemoData
+from . import Couple, DemoData, Evening
 
 ID = re.compile(r"^[a-z0-9][a-z0-9-]{1,40}$")
 MAX_PLAN = 12
@@ -204,14 +204,16 @@ def home_summary():
     return {"partner_name": me["partner_name"] or "",
             "boxes": {"sealed": len([b for b in boxes if b["sealed_at"] is not None]),
                       "packed": len([b for b in boxes if b["sealed_at"] is None])},
-            "plan": plan, "lessons": _progress(me), "checkups": latest, "week": week_key()}
+            "plan": plan, "lessons": _progress(me), "checkups": latest, "week": week_key(),
+            "couple": Couple.state_of(me), "evening": Evening.evening_dict(me),
+            "good": len(app_tables.couple_notes.search(author=me, kind="good"))}
 
 
 # ---------------------------------------------------------------- delete my account
 @anvil.server.callable(require_user=True)
 def delete_my_account(typed):
-    """Deletes the member's boxes, plan, progress and check-ups, keeps their Baloney comments without a name,
-    then deletes the account itself. The member types DELETE to confirm."""
+    """Deletes the member's boxes, plan, progress, check-ups, notes, answers, evenings and the link with a partner,
+    keeps their Baloney comments without a name, then deletes the account itself. The member types DELETE to confirm."""
     me = C.require_user()
     if (typed or "").strip().upper() != "DELETE":
         return C.fail("Type DELETE to confirm.")
@@ -220,6 +222,7 @@ def delete_my_account(typed):
     for table in (app_tables.boxes, app_tables.plan_items, app_tables.progress, app_tables.checkups):
         for r in table.search(owner=me):
             r.delete()
+    Couple.forget(me)
     for r in app_tables.baloney.search(user=me):
         r["user"] = None
     me.delete()

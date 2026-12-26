@@ -98,7 +98,7 @@ def _restore_fields(tries=0):
         _store("draft", remove=True)
         return
     fields = _fields()
-    if not window.UI_READY or len(fields) != int(data.count):
+    if not getattr(window, "UI_READY", False) or len(fields) != int(data.count):
         if tries < 40:  # the page may still be loading its data (up to ~12 s)
             window.setTimeout(lambda: _restore_fields(tries + 1), 300)
         else:
@@ -142,6 +142,8 @@ def _reloaded_recently():
 def _report(err):
     """Tell the server about an uncaught error (AppStatus.log_client_error -> error_log, shown in the admin status
     report). Never raises; at most REPORT_MAX per page load; skipped when offline (the call would fail anyway)."""
+    if window.document.documentElement.classList.contains("tl-quiet"):
+        return  # the private safety check is open: nothing about it leaves this device, not even an error
     if _s.get("reported", 0) >= REPORT_MAX or type(err).__name__ in ("AppOfflineError", "SessionExpiredError"):
         return
     _s["reported"] = _s.get("reported", 0) + 1

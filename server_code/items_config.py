@@ -10,6 +10,7 @@ Written by tools/payments_rollout.py; edit freely afterwards.
 """
 APP_NAME = "Twoinlove"
 PRODUCTS = {
-    "thanks5": {"name": "Say thanks", "price": 5, "kind": "support",
-                "description": "Helps keep this app free. Unlocks nothing."},
+    # The text of the cards is in the table paid_packs (Extras.py), never in this repo.
+    "deck": {"name": "40 printable talk cards", "price": 9, "guest": True, "capture": "automatic",
+             "description": "40 new questions to print, cut and fold, on A4 or Letter. No account needed."},
 }
