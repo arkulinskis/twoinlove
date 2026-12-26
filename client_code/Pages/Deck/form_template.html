@@ -1,0 +1,42 @@
+<anvil-form layout="Twoinlove.Layouts.Shell">
+  <anvil-block slot="content">
+    <div class="ui-wrap tw">
+      <div class="tw-head"><h1>Forty cards to print and fold</h1>
+        <anvil-component type="Label" name="lead" prop:role='["lead"]'></anvil-component></div>
+
+      <section class="tw-cols tw-deck-top">
+        <div class="tw-foldpic" aria-hidden="true">
+          <div class="tw-fp a"><span class="yb-heart"></span><b>Small things</b></div>
+          <div class="tw-fp b"><b>Then and now</b></div>
+          <div class="tw-fp c"><p>Which ordinary moment from this week would you keep, if you could keep only one?</p></div>
+        </div>
+        <div>
+          <div class="tw-print-row">
+            <span class="tw-cap" id="tw-paper">Your paper</span>
+            <div class="ui-seg" role="group" aria-labelledby="tw-paper"><anvil-component type="Button" name="a4" prop:text="A4" prop:role='["seg", "on"]'></anvil-component><anvil-component type="Button" name="letter" prop:text="US Letter" prop:role='["seg"]'></anvil-component></div>
+          </div>
+          <div class="ui-row tw-actions"><anvil-component type="Button" name="print_button" prop:text="Print the four free cards" prop:role='["btn", "btn-primary", "btn-lg", "ic-print"]'></anvil-component></div>
+          <p class="muted">In the print window: size 100% (not "fit to page"), printed on one side. Paper of 160 to 200 g folds well. Four cards per sheet: cut along the solid lines, fold along the dotted ones.</p>
+          <anvil-component type="Label" name="note" prop:role='["msg-error"]'></anvil-component>
+          <div anvil:name="keep_part" class="tw-keep"><p><b>Keep the address of this page.</b> It opens your cards again on any device, without an account. Anyone who has it can open them too.</p><anvil-component type="Button" name="keep_button" prop:text="Copy the address" prop:role='["btn", "ic-copy"]'></anvil-component></div>
+        </div>
+      </section>
+
+      <section class="tw-offer" anvil:name="offer_part">
+        <h2>Two ways to have them</h2>
+        <div class="tw-prices">
+          <div class="tw-price"><h3>Just the cards</h3><anvil-component type="Label" name="price_deck" prop:role='["stat-num"]'></anvil-component><p>40 new questions, A4 and Letter, print them as often as you like. No account needed.</p><anvil-component type="Button" name="deck_button" prop:text="Buy the cards" prop:role='["btn"]'></anvil-component></div>
+          <div class="tw-price best"><h3>Everything, for both of you</h3><anvil-component type="Label" name="price_all" prop:role='["stat-num"]'></anvil-component><p>The 40 cards, the same cards inside Answer apart, and eight longer evenings. One of you pays; the partner you link with has it too.</p><anvil-component type="Button" name="all_button" prop:text="Get it for both of us" prop:role='["btn", "btn-primary"]'></anvil-component></div>
+        </div>
+        <p class="small muted">One payment, no subscription. Your card statement will show the purchase, and a linked partner can see that the extras are open. If you two end the link, the extras stay with the one who paid, and nobody loses anything they wrote. Safety, privacy, unlinking and everything that is free today stay free.</p>
+      </section>
+      <p class="tw-none" anvil:name="soon_part">The full set of 40 isn't for sale yet. The four free cards print today.</p>
+
+      <section class="kt-sec">
+        <h2 anvil:dom-node="list_h">The four free cards</h2>
+        <anvil-component type="RepeatingPanel" name="panel" prop:item_template="Twoinlove.Items.DeckRow" prop:role='["tw-dks"]'></anvil-component>
+        <p class="small muted">These 40 are new. They aren't the 160 questions in the free <a href="#cards">talk cards</a>, which stay free.</p>
+      </section>
+    </div>
+  </anvil-block>
+</anvil-form>

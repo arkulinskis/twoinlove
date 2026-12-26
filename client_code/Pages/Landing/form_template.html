@@ -1,31 +1,49 @@
 <anvil-form layout="Twoinlove.Layouts.Shell">
   <anvil-block slot="content">
     <div class="page-landing">
-      <section class="lp-hero yb-lp-hero">
+      <section class="lp-hero tw-hero">
         <div class="ui-wrap">
-          <div class="yb-lp-copy">
+          <div class="tw-hero-copy">
             <h1>There's no undo for the past. <em>But there are boxes.</em></h1>
-            <p class="lp-lead">Twoinlove helps you name what's knotted between you and your partner, put old hurts away for good, and grow together with small habits that research backs. For any couple, 25 and over.</p>
-            <div class="yb-lp-search" role="search">
-              <anvil-component type="TextBox" name="q_box" prop:placeholder="What's going on? e.g. we keep fighting about money"></anvil-component>
-              <anvil-component type="Button" name="q_button" prop:text="Find our knot" prop:role='["btn", "btn-primary"]'></anvil-component>
-            </div>
+            <p class="lp-lead">Name what's knotted between you, put old hurts away, and loosen the rest in small steps. For any couple, 25 and over.</p>
             <div class="lp-cta" anvil:name="guest_cta">
               <a class="ui-btn primary lg" href="#auth/signup">Start, it's free <i class="ic ic-arrow"></i></a>
-              <a class="ui-btn lg" href="#check/checkup">Take the 6-minute check-up</a>
+              <a class="ui-btn lg" href="#pause">We're arguing right now</a>
             </div>
             <div class="lp-cta" anvil:name="member_cta">
               <a class="ui-btn primary lg" href="#home">Go to our place <i class="ic ic-arrow"></i></a>
             </div>
-            <anvil-component type="Label" name="counts" prop:role='["lp-counts"]'></anvil-component>
           </div>
-          <anvil-component type="Twoinlove.Components.BoxHero" name="hero"></anvil-component>
+          <div class="tw-play">
+            <anvil-component type="Twoinlove.Components.Cords" name="cords"></anvil-component>
+            <div class="tw-play-ui">
+              <div class="tw-picks" role="group" aria-label="What's knotted?">
+                <button type="button" data-knot="same-fight" anvil:on-dom:click="self.pick_click">The same fight again</button>
+                <button type="button" data-knot="never-listen" anvil:on-dom:click="self.pick_click">You don't hear me</button>
+                <button type="button" data-knot="old-wounds" anvil:on-dom:click="self.pick_click">An old hurt</button>
+                <button type="button" data-knot="roommates" anvil:on-dom:click="self.pick_click">Like roommates</button>
+              </div>
+              <p class="tw-step" anvil:dom-node="step" role="status"></p>
+              <div class="ui-row tw-pulls"><button type="button" class="ui-btn" anvil:on-dom:click="self.pull_left">Pull your end</button><button type="button" class="ui-btn" anvil:on-dom:click="self.pull_right">Pull the other end</button><a class="tw-more-link" anvil:name="knot_link">Everything about this knot</a></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="lp-section tw-find">
+        <div class="ui-wrap">
+          <h2>Or say it in your own words</h2>
+          <div class="yb-lp-search" role="search">
+            <anvil-component type="TextBox" name="q_box" prop:placeholder="What's going on? e.g. we keep fighting about money"></anvil-component>
+            <anvil-component type="Button" name="q_button" prop:text="Find our knot" prop:role='["btn", "btn-primary"]'></anvil-component>
+          </div>
+          <anvil-component type="Label" name="counts" prop:role='["lp-counts"]'></anvil-component>
         </div>
       </section>
 
       <section class="lp-section" id="how">
         <div class="ui-wrap">
-          <div class="lp-head"><h2>Three moves, in this order</h2><p>Most couples don't lack love. They're stuck in the same few knots, carrying the same old hurts, with no habits that move them forward.</p></div>
+          <div class="tw-lead2"><h2>Three moves, in this order</h2><p>Most couples don't lack love. They're stuck in the same few knots, carrying the same old hurts, with no habits that move them forward.</p></div>
           <div class="yb-moves">
             <div class="yb-move">
               <i class="ic ic-knot" aria-hidden="true"></i>
@@ -42,7 +60,7 @@
             <div class="yb-move">
               <i class="ic ic-sprout" aria-hidden="true"></i>
               <h3>Grow together</h3>
-              <p>Pick two or three small tools, a six-second kiss, a weekly check-in, a money date, and tick them each week. Your vine grows a leaf for every heart.</p>
+              <p>Pick two or three small tools, a six-second kiss, a weekly check-in, a money date, and tick them the weeks you do them. Your cords loosen and your vine grows.</p>
               <a href="#tools">See the tools</a>
             </div>
           </div>
@@ -50,41 +68,59 @@
       </section>
 
       <section class="lp-section">
+        <div class="ui-wrap tw-cols">
+          <div>
+            <h2>For the moment itself</h2>
+            <p class="muted">These three work right now, without an account.</p>
+            <anvil-component type="RepeatingPanel" name="now_panel" prop:item_template="Twoinlove.Items.DoRow" prop:role='["tw-dos"]'></anvil-component>
+          </div>
+          <div>
+            <h2>For two phones, if you both want to</h2>
+            <p class="muted">One person is enough for almost everything here. If you do link your accounts, this opens up.</p>
+            <anvil-component type="RepeatingPanel" name="two_panel" prop:item_template="Twoinlove.Items.DoRow" prop:role='["tw-dos"]'></anvil-component>
+          </div>
+        </div>
+      </section>
+
+      <section class="lp-section tw-private">
+        <div class="ui-wrap tw-cols">
+          <div>
+            <h2>Private first, even from your partner</h2>
+            <p class="lead-p">Your knots, check-ups, boxes and plan are yours alone. Linking needs a code and two yeses. Then you share line by line, and one page lists everything the other can read.</p>
+            <p>Neither of you can see when the other was here. Either of you can end the link at once.</p>
+          </div>
+          <div class="tw-notedemo" role="img" aria-label="Example: one note marked only me, one note shared">
+            <p><span>"I miss how we used to cook on Sundays."</span><b>Only me</b></p>
+            <p class="on"><span>"Thank you for fetching the car. I slept an hour longer."</span><b>Shared, can be taken back</b></p>
+          </div>
+        </div>
+      </section>
+
+      <section class="lp-section">
         <div class="ui-wrap">
-          <div class="lp-head"><h2>Everything in Twoinlove</h2></div>
+          <div class="tw-lead2"><h2>And a whole library behind it</h2></div>
           <div class="lp-feats">
-            <div class="lp-feature"><i class="ic ic-knot"></i><h3>A library of knots</h3><p>Talk, fights, trust, sex, money, chores, family, life changes, and the part you bring. Each with signs, causes, myths and what helps.</p></div>
-            <div class="lp-feature"><i class="ic ic-pulse"></i><h3>Seven check-ups</h3><p>The relationship check-up, the four horsemen, your attachment style, pursue or withdraw, how you feel loved, ready to box it, and a private red-flag check.</p></div>
-            <div class="lp-feature"><i class="ic ic-book"></i><h3>Short lessons</h3><p>Six courses on how love works, fighting fair, trust, desire and growing together. A few minutes of reading and three questions each.</p></div>
-            <div class="lp-feature"><i class="ic ic-cards"></i><h3>Talk cards</h3><p>Eight decks of questions for tonight: love maps, dreams, money, after a fight, closeness, the future, and some just for fun.</p></div>
-            <div class="lp-feature"><i class="ic ic-box"></i><h3>The Box Room</h3><p>Pack an old hurt, keep what it taught you, choose a lid rule, seal it. Open it only on purpose. Private to you.</p></div>
-            <div class="lp-feature"><i class="ic ic-sprout"></i><h3>A grow plan</h3><p>Tools you practise weekly, with a heart for each week you do it and a vine that grows with you.</p></div>
+            <div class="lp-feature"><i class="ic ic-knot"></i><h3>Knots with signs and sources</h3><p>Talk, fights, trust, sex, money, chores, family, life changes, and the part you bring. Each with causes, myths and what helps.</p></div>
+            <div class="lp-feature"><i class="ic ic-pulse"></i><h3>Check-ups</h3><p>How you argue, what makes you feel loved, where to look first. Our own checks for reflection, not tests that diagnose anyone.</p></div>
+            <div class="lp-feature"><i class="ic ic-book"></i><h3>Short lessons</h3><p>Six courses on how love works, fighting fair, trust, desire and growing together. A few minutes and three questions each.</p></div>
+            <div class="lp-feature"><i class="ic ic-cards"></i><h3>Talk cards</h3><p>Eight decks of questions for tonight, and <a href="#deck">four to print and fold</a>.</p></div>
+            <div class="lp-feature"><i class="ic ic-search"></i><h3>Finding a therapist</h3><p><a href="#therapist">Official registers, prices with their sources</a>, and what to ask on the phone.</p></div>
+            <div class="lp-feature"><i class="ic ic-flag"></i><h3>A Baloney button on every piece of advice</h3><p>Too simple? Doesn't fit your life? Press <b>Baloney?</b> and say why. Advice that doesn't hold up gets rewritten.</p></div>
           </div>
         </div>
       </section>
 
       <section class="lp-section">
         <div class="ui-wrap">
-          <div class="yb-bal-show">
-            <div class="yb-bal-demo" aria-hidden="true"><span class="yb-bal-chip">Baloney?</span><span class="small muted">3 people called baloney</span></div>
-            <div>
-              <h2>Every piece of advice has a Baloney button</h2>
-              <p>Relationship advice is easy to write and hard to live. If something here doesn't fit your life, is too simple, or assumes too much about the two of you, press <b>Baloney?</b> and tell us why. We read every one, and advice that doesn't hold up gets rewritten.</p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="lp-section">
-        <div class="ui-wrap">
-          <div class="lp-head"><h2>Questions</h2></div>
-          <div class="lp-faq">
+          <div class="tw-lead2"><h2>Questions</h2></div>
+          <div class="lp-faq tw-faq">
             <details><summary>Is this therapy?</summary><p>No. Twoinlove is self-help built on published research (Gottman, Sue Johnson, Esther Perel, Emily Nagoski and others), written plainly. It can't see your situation. Each knot says when a couples therapist would help more.</p></details>
-            <details><summary>Does my partner need to sign up too?</summary><p>No. One person changing how they show up changes the dance. Many tools work on your own; the cards and check-ins are better together, on one phone.</p></details>
-            <details><summary>Why 25 and over?</summary><p>The brain's planning and impulse-control parts keep maturing into the mid-twenties, and long-term couples bring different questions than new ones. The advice is written for grown-up, settled relationships: married or not, living together or not, any genders.</p></details>
-            <details><summary>Who can see my boxes and check-ups?</summary><p>Only you. Boxes, your grow plan and saved check-ups are private to your account. Guests' answers stay in their browser. The safety check is never saved anywhere.</p></details>
-            <details><summary>What if it's more than a knot?</summary><p>If you're afraid of your partner, or there's control, threats or force, that isn't something to fix with communication tools. The Safety page has help lines by country and a quick-exit button.</p></details>
-            <details><summary>Is it free?</summary><p>Yes. No ads, and nothing of yours is sold.</p></details>
+            <details><summary>Does my partner need to sign up too?</summary><p>No. One person changing how they show up changes the dance, and most of this works on one phone. Only the sealed answers and shared lines need two accounts, linked by both of you.</p></details>
+            <details><summary>Who can see my boxes and check-ups?</summary><p>Only you, also after you link. A linked partner can read only the single notes, good-list lines, thank-yous and opened answers you chose to share, and the evenings you both picked. The page <a href="#shared">What your partner can see</a> lists all of it.</p></details>
+            <details><summary>What happens if we end the link?</summary><p>It works at once and needs no reason. You each keep your own words. The other can't read yours any more, but may have read them before.</p></details>
+            <details><summary>What if it's more than a knot?</summary><p>If you're afraid of your partner, or there's control, threats or force, that isn't something to fix with communication tools. <a href="#safety">Safety and help</a> has a private list, help lines by country and a quick exit.</p></details>
+            <details><summary>Why 25 and over?</summary><p>Long-term couples bring different questions than new ones. The advice is written for grown-up, settled relationships: married or not, living together or not, any genders.</p></details>
+            <details><summary>Is it free?</summary><p>Yes: every knot, tool, check-up, lesson and card, the pause, drafts, linking and safety. No ads, no subscription. The only paid extras are 40 new cards to print and eight longer evenings, bought once.</p></details>
           </div>
         </div>
       </section>
@@ -93,7 +129,7 @@
         <div class="ui-wrap">
           <div class="lp-band">
             <div><h2>Start with one knot tonight</h2><p>Six minutes for the check-up, then one small thing to try this week.</p></div>
-            <a class="ui-btn lg" href="#auth/signup" anvil:name="band_link">Start, it's free</a>
+            <a class="ui-btn lg" href="#check/checkup" anvil:name="band_link">Take the check-up</a>
           </div>
         </div>
       </section>

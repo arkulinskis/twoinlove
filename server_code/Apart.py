@@ -43,7 +43,8 @@ def round_dict(rnd, link, me):
            "state": "skipped" if rnd["status"] == "skipped" else "waiting", "mine": mine["text"] if mine is not None else None}
     if _is_open(rnd, link):
         theirs = app_tables.apart_answers.get(round=rnd, author=Couple.partner_of(me, link))
-        out.update(state="open", theirs=None if theirs["taken_back"] else theirs["text"], mine_back=bool(mine["taken_back"]))
+        if theirs is not None and mine is not None:
+            out.update(state="open", theirs=None if theirs["taken_back"] else theirs["text"], mine_back=bool(mine["taken_back"]))
     return out
 
 

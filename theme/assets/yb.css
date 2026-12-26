@@ -186,46 +186,6 @@
   background: var(--c-surface); border: 1px solid var(--c-line); border-radius: 999px; box-shadow: var(--shadow); }
 .ui .yb-lp-search input { border: 0; background: transparent; box-shadow: none !important; padding-left: 14px; }
 .anvil-role-lp-counts { margin-top: 20px; color: var(--c-muted); font-size: .92rem; font-variant-numeric: tabular-nums; }
-.yb-hero-art { max-width: 480px; margin: 0 auto; }
-.yb-hero-svg { width: 100%; height: auto; display: block; overflow: visible; }
-.yb-hero-svg .body { fill: var(--c-brand); }
-.yb-hero-svg .lid rect { fill: var(--c-accent); }
-.yb-hero-svg .lid .ribbon, .yb-hero-svg .heart { fill: var(--c-blush); }
-.yb-hero-svg .note rect { fill: var(--c-surface); stroke: var(--c-line); stroke-width: 2; }
-.yb-hero-svg .note text { font: 600 15px var(--font-body); fill: var(--c-muted); }
-.yb-hero-svg .vine { fill: none; stroke: var(--c-good); stroke-width: 5; stroke-linecap: round; }
-.yb-hero-svg .vine.v2 { stroke: var(--c-accent); }
-.yb-hero-svg .leaf { fill: var(--c-good); opacity: .85; }
-.yb-hero-svg .bloom { fill: var(--c-heart); }
-/* finished picture by default; the notes are already in the box */
-.yb-hero-svg .note { opacity: 0; }
-.yb-hero-svg .n1 { transform: translate(150px, 300px); } .yb-hero-svg .n2 { transform: translate(210px, 300px); } .yb-hero-svg .n3 { transform: translate(270px, 300px); }
-.yb-hero-svg .lid { transform-origin: 98px 260px; transform-box: view-box; }
-/* the authored moment: notes fall in, the lid closes, vines grow, the heart blooms */
-@media (prefers-reduced-motion: no-preference) {
-  .yb-hero-svg .note { animation: yb-note 1.5s var(--ease-out) both; }
-  .yb-hero-svg .n1 { --x: 150px; --x0: 90px; --r: -12deg; animation-delay: 200ms; }
-  .yb-hero-svg .n2 { --x: 210px; --x0: 230px; --r: 9deg; animation-delay: 520ms; }
-  .yb-hero-svg .n3 { --x: 270px; --x0: 330px; --r: -6deg; animation-delay: 840ms; }
-  @keyframes yb-note {
-    0% { opacity: 0; transform: translate(var(--x0), 40px) rotate(var(--r)); }
-    18% { opacity: 1; }
-    70% { opacity: 1; transform: translate(var(--x), 230px) rotate(0deg); }
-    100% { opacity: 0; transform: translate(var(--x), 300px) rotate(0deg); }
-  }
-  .yb-hero-svg .lid { animation: yb-lid var(--dur-hero) var(--ease-expo) 2.2s both; }
-  @keyframes yb-lid { from { transform: rotate(-24deg) translate(-6px, -30px); } to { transform: none; } }
-  .yb-hero-svg .vine { stroke-dasharray: 100; animation: yb-grow 1.4s var(--ease-out) 2.8s both; }
-  @keyframes yb-grow { from { stroke-dashoffset: 100; } to { stroke-dashoffset: 0; } }
-  .yb-hero-svg .leaf, .yb-hero-svg .bloom { transform-box: fill-box; transform-origin: center; animation: yb-bloom var(--dur-hero) var(--ease-expo) 3.6s both; }
-  .yb-hero-svg .leaf.l2 { animation-delay: 3.8s; }
-  .yb-hero-svg .bloom { animation-delay: 4.1s; }
-  @keyframes yb-bloom { from { opacity: 0; transform: scale(.4); } }
-}
-@media (prefers-reduced-motion: reduce) {
-  .yb-hero-svg .vines { animation: kit-fade var(--dur-hero) ease both; }
-}
-@media (max-width: 860px) { .yb-lp-hero .ui-wrap { grid-template-columns: 1fr; } .yb-hero-art { max-width: 360px; } }
 
 /* landing: the three moves (a row of three different moves, not identical cards) */
 .yb-moves { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0; border-top: 1px solid var(--c-line); }

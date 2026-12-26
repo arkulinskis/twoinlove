@@ -1,0 +1,80 @@
+<anvil-form layout="Twoinlove.Layouts.Shell">
+  <anvil-block slot="content">
+    <div class="ui-wrap tw">
+      <div class="tw-head"><h1>What your partner can see</h1>
+        <anvil-component type="Label" name="lead" prop:role='["lead"]'></anvil-component></div>
+
+      <section anvil:name="link_part" class="tw-linkpart">
+        <div class="tw-cols">
+          <div>
+            <h2>Before you link</h2>
+            <ul class="tw-plainlist">
+              <li><b>Nothing you have now is shared.</b> Knots, check-ups, boxes, your grow plan, lessons, Baloney comments and everything you wrote before linking stay yours alone, also after linking.</li>
+              <li><b>You share line by line.</b> Every note says who can read it, starts as "Only me", and asks once more before it is shared.</li>
+              <li><b>No spying.</b> Neither of you can see when the other visits, what they open or how long.</li>
+              <li><b>Either of you can end it at once,</b> without a reason. Each keeps their own words. The other can't read yours any more, but may have read or copied them before.</li>
+              <li><b>Link only if you both want to.</b> If you feel pushed to link, or would worry about what happens if you don't, please don't: <a href="#safety">Safety and help</a>.</li>
+            </ul>
+          </div>
+          <div class="tw-linkbox">
+            <div anvil:name="none_part">
+              <h2>Start the link</h2>
+              <p>Give your code to your partner yourself: read it out, or write it down. We don't send it.</p>
+              <anvil-component type="Button" name="make_button" prop:text="Make a code" prop:role='["btn", "btn-primary", "ic-link"]'></anvil-component>
+              <h2 class="tw-or">You have a code</h2>
+              <label class="ui-field"><span>Code from your partner</span><anvil-component type="TextBox" name="code_box" prop:placeholder="XXXXX-XXXXX"></anvil-component></label>
+              <anvil-component type="Button" name="use_button" prop:text="Look at this code" prop:role='["btn"]'></anvil-component>
+            </div>
+            <div anvil:name="code_part">
+              <h2>Your code</h2>
+              <p class="tw-code" anvil:dom-node="code"></p>
+              <p anvil:dom-node="code_note" class="muted"></p>
+              <div class="ui-row tw-actions"><anvil-component type="Button" name="copy_button" prop:text="Copy the code" prop:role='["btn", "ic-copy"]'></anvil-component><anvil-component type="Button" name="check_button" prop:text="Look for an answer" prop:role='["btn", "ic-refresh"]'></anvil-component><anvil-component type="Button" name="cancel_button" prop:text="Throw it away" prop:role='["btn", "btn-ghost"]'></anvil-component></div>
+            </div>
+            <div anvil:name="answer_part">
+              <h2>Almost there</h2>
+              <anvil-component type="Label" name="answer_text" prop:role='["para"]'></anvil-component>
+              <div class="ui-row tw-actions"><anvil-component type="Button" name="check2_button" prop:text="Look again" prop:role='["btn", "ic-refresh"]'></anvil-component><anvil-component type="Button" name="cancel2_button" prop:text="Changed my mind" prop:role='["btn", "btn-ghost"]'></anvil-component></div>
+            </div>
+            <div anvil:name="asked_part">
+              <h2>Someone used your code</h2>
+              <anvil-component type="Label" name="asked_text" prop:role='["para"]'></anvil-component>
+              <div class="ui-row tw-actions"><anvil-component type="Button" name="yes_button" prop:text="Yes, link us" prop:role='["btn", "btn-primary"]'></anvil-component><anvil-component type="Button" name="no_button" prop:text="No" prop:role='["btn"]'></anvil-component></div>
+            </div>
+            <anvil-component type="Label" name="link_error" prop:role='["msg-error"]'></anvil-component>
+          </div>
+        </div>
+      </section>
+
+      <div anvil:name="seen_part">
+        <section class="tw-seen-now">
+          <h2 anvil:dom-node="seen_h">Everything they can read right now</h2>
+          <div role="list"><anvil-component type="RepeatingPanel" name="seen_panel" prop:item_template="Twoinlove.Items.SeenRow" prop:role='["tw-seens"]'></anvil-component></div>
+          <p class="tw-none" anvil:name="seen_none">Nothing. You haven't shared anything.</p>
+          <anvil-component type="Label" name="days_line" prop:role='["para"]'></anvil-component>
+          <p class="muted">They also see the name you use here (<anvil-component type="Label" name="my_name"></anvil-component>) and that you two are linked. That is the whole list. They never see your knots, check-ups, boxes, plan, private notes, your partner name for them, visits, or anything on the Safety pages.</p>
+        </section>
+        <section>
+          <h2 anvil:dom-node="theirs_h">Shared with you</h2>
+          <div role="list"><anvil-component type="RepeatingPanel" name="theirs_panel" prop:item_template="Twoinlove.Items.SeenRow" prop:role='["tw-seens"]'></anvil-component></div>
+          <p class="tw-none" anvil:name="theirs_none">Nothing yet. That's fine.</p>
+        </section>
+      </div>
+
+      <section class="tw-write tw-notewrite">
+        <h2>Write a note</h2>
+        <label class="ui-field"><span>Anything you want to keep, or say</span><anvil-component type="TextArea" name="note_box" prop:placeholder="What I'd like you to know" prop:height="110"></anvil-component></label>
+        <anvil-component type="Twoinlove.Components.ShareChoice" name="who"></anvil-component>
+        <div class="ui-row tw-actions"><anvil-component type="Button" name="note_button" prop:text="Save the note" prop:role='["btn", "btn-primary"]'></anvil-component><anvil-component type="Button" name="show_button" prop:text="Show my private notes" prop:role='["btn", "btn-ghost"]'></anvil-component></div>
+        <div anvil:name="notes_part"><anvil-component type="RepeatingPanel" name="notes_panel" prop:item_template="Twoinlove.Items.NoteRow" prop:role='["tw-notes"]'></anvil-component><p class="tw-none" anvil:name="notes_none">No notes yet.</p></div>
+      </section>
+
+      <section anvil:name="end_part" class="tw-end">
+        <h2>End the link</h2>
+        <p>It works at once and needs no reason. You both keep what you wrote. Nothing you shared can be read by the other from then on. Questions that weren't open yet stay closed for good. We send no message, but the other person will see that the link is gone the next time they look.</p>
+        <p class="muted">If you're worried about how they will react, talk to a <a href="#safety">help line</a> first.</p>
+        <anvil-component type="Button" name="end_button" prop:text="End the link now" prop:role='["btn", "btn-danger"]'></anvil-component>
+      </section>
+    </div>
+  </anvil-block>
+</anvil-form>

@@ -27,7 +27,16 @@ PAGES = {
     "cards": (None, "Talk cards"),
     "boxes": (None, "The Box Room"),
     "plan": ("user", "Grow plan"),
-    "safety": (None, "Safety and help"),
+    "safety": (None, ""),  # no page name in the tab or the history, on purpose
+    "shared": ("user", "What your partner can see"),
+    "link": ("user", "What your partner can see"),
+    "apart": ("user", "Answer apart"),
+    "good": ("user", "Our good list"),
+    "evening": (None, "Ten minutes"),
+    "pause": (None, "Pause"),
+    "draft": (None, "Repair drafts"),
+    "therapist": (None, "Finding a therapist"),
+    "deck": (None, "Printable cards"),
     "profile": ("user", "Your profile"),
     "admin": ("admin", "Admin"),
 }
@@ -36,7 +45,9 @@ NAV = [("home", "Home", "home"), ("knots", "Untangle", "knot"), ("learn", "Learn
 NAV_GUEST = [("knots", "Untangle", "knot"), ("checks", "Check-up", "pulse"), ("learn", "Learn", "book"),
              ("tools", "Grow", "sprout")]
 # pages that light up a menu entry when open
-NAV_PARENT = {"knot": "knots", "lesson": "learn", "check": "checks", "tool": "tools", "plan": "home", "cards": "learn"}
+NAV_PARENT = {"knot": "knots", "lesson": "learn", "check": "checks", "tool": "tools", "plan": "home", "cards": "learn",
+              "pause": "tools", "draft": "tools", "evening": "tools", "good": "home", "apart": "home", "shared": "home", "link": "home",
+              "deck": "tools", "therapist": "tools"}
 APP_NAME = "Twoinlove"
 _r: dict = {"after": "", "listening": False}
 
@@ -88,6 +99,30 @@ def _form(name):
     if name == "safety":
         from .Pages.Safety import Safety
         return Safety
+    if name in ("shared", "link"):
+        from .Pages.Shared import Shared
+        return Shared
+    if name == "apart":
+        from .Pages.Apart import Apart
+        return Apart
+    if name == "good":
+        from .Pages.Good import Good
+        return Good
+    if name == "evening":
+        from .Pages.Evening import Evening
+        return Evening
+    if name == "pause":
+        from .Pages.Pause import Pause
+        return Pause
+    if name == "draft":
+        from .Pages.Draft import Draft
+        return Draft
+    if name == "therapist":
+        from .Pages.Therapist import Therapist
+        return Therapist
+    if name == "deck":
+        from .Pages.Deck import Deck
+        return Deck
     if name == "profile":
         from .Pages.Profile import Profile
         return Profile
@@ -110,9 +145,42 @@ def home_page():
     return "home" if state.me() else "landing"
 
 
+QUIET = {"#safety": "safety", "#check/safety": "safe-check"}  # links to these don't touch the address, title or history
+
+
+def _tab(title):
+    window.document.title = (title + " · " if title else "") + APP_NAME
+
+
+def quiet(what):
+    """Open Safety or the private safety check over the current address: no history entry, a neutral title, and for the
+    check nothing at all is sent to the server. Leaving works like from any page (every link, or router.show())."""
+    window.UI_READY = False
+    if what == "safe-check":
+        from .Pages.SafeCheck import SafeCheck
+        page = SafeCheck()
+    else:
+        page = _form("safety")()
+    _tab("")
+    _open(page, "safety")
+
+
+def _open(page, name):
+    anvil.open_form(page)
+    shell = getattr(page, "layout", None)
+    if shell is not None and hasattr(shell, "refresh"):
+        shell.refresh(name)  # Anvil reuses the layout between pages: tell it who is signed in and which page is open
+    window.scrollTo(0, 0)
+    window.UI_READY = True  # tests and screenshots wait for this
+
+
 def show():
     """Open the page for the current address."""
     name, args = parse(window.location.hash)
+    if name == "check" and args[:1] == ["safety"]:  # typed or bookmarked: take the name out of the address first
+        replace("checks")
+        quiet("safe-check")
+        return
     if name not in PAGES:
         name, args = home_page(), []
     who = PAGES[name][0]
@@ -124,18 +192,12 @@ def show():
     elif who == "admin" and not state.is_admin():
         state.toast("That page is for admins only.", "error")
         name, args = "home", []
-    title = PAGES[name][1]
-    window.document.title = title + " · " + APP_NAME
+    _tab(PAGES[name][1])
     window.UI_READY = False
     page = _form(name)(args=args)
     if getattr(page, "page_title", None):
-        window.document.title = str(getattr(page, "page_title")) + " · " + APP_NAME
-    anvil.open_form(page)
-    shell = getattr(page, "layout", None)
-    if shell is not None and hasattr(shell, "refresh"):
-        shell.refresh(name)  # Anvil reuses the layout between pages: tell it who is signed in and which page is open
-    window.scrollTo(0, 0)
-    window.UI_READY = True  # tests and screenshots wait for this
+        _tab(str(getattr(page, "page_title")))
+    _open(page, name)
 
 
 def go(name, *args):
@@ -179,7 +241,10 @@ def _on_click(event):
     if a.getAttribute("target"):
         return
     event.preventDefault()
-    h = a.getAttribute("href")
+    h = str(a.getAttribute("href"))
+    if h in QUIET:
+        quiet(QUIET[h])
+        return
     if window.location.hash == h:
         show()
     else:

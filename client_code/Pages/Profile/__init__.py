@@ -63,8 +63,9 @@ class Profile(ProfileTemplate):
         t = TextBox(placeholder="DELETE")
         state.set_control_attr(t, "aria-label", "Type DELETE to confirm")
         body = ColumnPanel()
-        body.add_component(Label(text="Your boxes, grow plan, lesson progress, saved check-ups and the account itself "
-                                      "are deleted for good. Baloney comments you sent stay, without your name. "
+        body.add_component(Label(text="Your boxes, grow plan, lesson progress, saved check-ups, notes, good list, sealed answers, "
+                                      "evenings, the link with your partner and the account itself are deleted for good. Your partner can't "
+                                      "read anything of yours after that, but keeps their own words. Baloney comments you sent stay, without your name. "
                                       "Type DELETE to confirm."))
         body.add_component(t)
         if not alert(body, title="Delete your account?", buttons=[("Keep my account", False), ("Delete everything", True)],

@@ -1,0 +1,42 @@
+<anvil-form layout="Twoinlove.Layouts.Shell">
+  <anvil-block slot="content">
+    <div class="ui-wrap tw">
+      <div class="tw-head"><h1>Ten minutes for the two of you</h1>
+        <p class="lead-p">On the days you choose. A missed evening costs nothing: we don't count it, mention it or send a reminder.</p></div>
+
+      <div class="tw-cols">
+        <section>
+          <h2>Tonight, if you like</h2>
+          <div role="list"><anvil-component type="RepeatingPanel" name="parts_panel" prop:item_template="Twoinlove.Items.PartRow" prop:role='["tw-parts"]'></anvil-component></div>
+          <div class="ui-row tw-actions"><anvil-component type="Button" name="other_button" prop:text="Another question" prop:role='["btn", "ic-dice"]'></anvil-component></div>
+          <div class="tw-widgetline"><anvil-component type="Twoinlove.Components.Timer" name="timer" prop:minutes="10"></anvil-component></div>
+        </section>
+        <section>
+          <h2>Your days</h2>
+          <div class="tw-days" role="group" aria-label="Days" anvil:dom-node="days"><button type="button" data-day="MO" aria-pressed="false" anvil:on-dom:click="self.day_click">Mon</button><button type="button" data-day="TU" aria-pressed="false" anvil:on-dom:click="self.day_click">Tue</button><button type="button" data-day="WE" aria-pressed="false" anvil:on-dom:click="self.day_click">Wed</button><button type="button" data-day="TH" aria-pressed="false" anvil:on-dom:click="self.day_click">Thu</button><button type="button" data-day="FR" aria-pressed="false" anvil:on-dom:click="self.day_click">Fri</button><button type="button" data-day="SA" aria-pressed="false" anvil:on-dom:click="self.day_click">Sat</button><button type="button" data-day="SU" aria-pressed="false" anvil:on-dom:click="self.day_click">Sun</button></div>
+          <label class="ui-field tw-time"><span>Around</span><input type="time" value="20:30" anvil:dom-node="time" aria-label="Around what time"></label>
+          <anvil-component type="Label" name="both_line" prop:role='["para"]'></anvil-component>
+          <div class="ui-row tw-actions"><anvil-component type="Button" name="save_button" prop:text="Save my days" prop:role='["btn", "btn-primary"]'></anvil-component><anvil-component type="Button" name="ics_button" prop:text="Add to my calendar" prop:role='["btn", "ic-calendar"]'></anvil-component></div>
+          <p class="small muted">The file adds a weekly "Ten minutes" to your own calendar, nothing more. To stop, delete it there.</p>
+          <div anvil:name="member_part" class="tw-had">
+            <h2>Afterwards</h2>
+            <label class="ui-field"><span>One thank-you <em>(what they did, and what it did for you)</em></span><anvil-component type="TextArea" name="thanks_box" prop:placeholder="Thank you for taking the call with the school. I could finally breathe." prop:height="76"></anvil-component></label>
+            <anvil-component type="Twoinlove.Components.ShareChoice" name="who"></anvil-component>
+            <div class="ui-row tw-actions"><anvil-component type="Button" name="thanks_button" prop:text="Keep this thank-you" prop:role='["btn", "ic-heart"]'></anvil-component><anvil-component type="Button" name="had_button" prop:text="We had our evening today" prop:role='["btn", "ic-check"]'></anvil-component></div>
+            <anvil-component type="Label" name="had_line" prop:role='["fine-print"]'></anvil-component>
+          </div>
+        </section>
+      </div>
+
+      <section class="kt-sec tw-long" anvil:name="long_part">
+        <h2>Eight longer evenings</h2>
+        <div anvil:name="long_open">
+          <label class="ui-field tw-country"><span>Choose an evening</span><anvil-component type="DropDown" name="long_pick"></anvil-component></label>
+          <div role="list"><anvil-component type="RepeatingPanel" name="long_panel" prop:item_template="Twoinlove.Items.PartRow" prop:role='["tw-parts"]'></anvil-component></div>
+        </div>
+        <div anvil:name="long_offer"><p>Planned from start to end, about 40 minutes each: how to begin, three questions, how to finish. Part of the extras for both of you.</p>
+        <p><a class="ui-btn" href="#deck">See the extras</a></p></div>
+      </section>
+    </div>
+  </anvil-block>
+</anvil-form>

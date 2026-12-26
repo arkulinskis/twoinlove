@@ -1,0 +1,53 @@
+<anvil-form layout="Twoinlove.Layouts.Shell">
+  <anvil-block slot="content">
+    <div class="ui-wrap tw">
+      <div class="ui-narrow sf tw-safe">
+        <div class="sf-exit">
+          <anvil-component type="Button" name="exit_button" prop:text="Quick exit" prop:role='["btn", "btn-danger", "btn-solid", "ic-exit"]'></anvil-component>
+          <button type="button" class="tw-plainlink" anvil:on-dom:click="self.back_click">Back to the page you were on</button>
+        </div>
+        <h1>Is this safe for you?</h1>
+        <div anvil:name="ask_part">
+          <anvil-component type="Label" name="intro" prop:role='["lead"]'></anvil-component>
+          <div class="sf-now" role="note"><i class="ic ic-phone" aria-hidden="true"></i><div><b>In danger right now?</b> Call your local emergency number: 911 in North America, 112 in Europe, 999 in the UK, 000 in Australia.</div></div>
+          <details class="tw-more"><summary>If someone may look at your phone or computer</summary>
+            <ul>
+              <li>This page didn't change the address or the title of the tab, and it added nothing to your browser history. Your taps are not saved and not sent.</li>
+              <li>It can't hide that this website was open. Your history may show Twoinlove itself, and pages you opened before.</li>
+              <li>It can't hide anything from an app that watches your screen, from someone who manages your phone, or from the network you're on.</li>
+              <li>Quick exit leaves at once. It doesn't clear your history.</li>
+              <li>Safer: a phone or computer your partner never uses, at work, at a library or with someone you trust.</li>
+            </ul>
+            <p class="small muted">Read more at <a href="https://www.techsafety.org/exit-from-this-website-quickly" target="_blank" rel="noopener noreferrer">techsafety.org</a>, the Safety Net project of the US National Network to End Domestic Violence.</p>
+          </details>
+          <anvil-component type="RepeatingPanel" name="q_panel" prop:item_template="Twoinlove.Items.SafeQ" prop:role='["tw-sqs"]'></anvil-component>
+          <div class="tw-actions"><anvil-component type="Button" name="done_button" prop:text="See what this means" prop:role='["btn", "btn-primary", "btn-lg"]'></anvil-component></div>
+        </div>
+        <div anvil:name="result_part" class="tw-safe-result">
+          <anvil-component type="Label" name="headline" prop:role='["sec-title"]'></anvil-component>
+          <anvil-component type="Label" name="summary" prop:role='["para"]'></anvil-component>
+          <div class="ck-danger" anvil:name="neck_box" role="note"><i class="ic ic-shield" aria-hidden="true"></i><div><b>Pressure on the neck needs a doctor, even without a mark.</b> Injuries can be inside and can show up later. Go to an emergency department, soonest if breathing, swallowing or your voice has changed, or if you passed out. (<a href="https://www.nyc.gov/assets/endgbv/downloads/pdf/understanding_strangulation_choking.pdf" target="_blank" rel="noopener noreferrer">New York City guidance</a>)</div></div>
+          <section class="kt-sec">
+            <h2>People who do this every day</h2>
+            <label class="ui-field tw-country"><span>Where are you?</span><anvil-component type="DropDown" name="country"></anvil-component></label>
+            <anvil-component type="Label" name="emergency" prop:role='["para"]'></anvil-component>
+            <anvil-component type="RepeatingPanel" name="lines_panel" prop:item_template="Twoinlove.Items.HelpLine" prop:role='["help-grid"]'></anvil-component>
+            <p class="small muted"><anvil-component type="Label" name="checked"></anvil-component></p>
+          </section>
+          <section class="kt-sec">
+            <h2>What you could say</h2>
+            <p class="tw-say">"I'm not sure if what happens at home is abuse. Can I tell you about it?"</p>
+            <p class="tw-say">"I can only talk for five minutes. What should I know first?"</p>
+            <p class="muted">You don't have to give your name, be certain, or have a plan to leave.</p>
+          </section>
+          <section class="kt-sec">
+            <h2>What we leave out on purpose</h2>
+            <p>No score, because no list can say how safe someone is. No exercises for the two of you, no advice to talk it through, and no couples therapy: the US National Domestic Violence Hotline doesn't encourage anyone in an abusive relationship to seek counselling with their partner. (<a href="https://www.thehotline.org/resources/should-i-go-to-couples-therapy-with-my-abusive-partner/" target="_blank" rel="noopener noreferrer">their reasons</a>)</p>
+          </section>
+          <div class="tw-actions"><anvil-component type="Button" name="again_button" prop:text="Back to the list" prop:role='["btn", "ic-back"]'></anvil-component><anvil-component type="Button" name="clear_button" prop:text="Clear my taps" prop:role='["btn", "btn-ghost", "ic-x"]'></anvil-component></div>
+        </div>
+        <p class="small muted tw-src">The signs follow the warning signs published by the <a href="https://www.thehotline.org/identify-abuse/domestic-abuse-warning-signs/" target="_blank" rel="noopener noreferrer">US National Domestic Violence Hotline</a> and the <a href="https://www.nhs.uk/live-well/getting-help-for-domestic-violence/" target="_blank" rel="noopener noreferrer">NHS in England</a>. The list is our own wording, not a test and not a diagnosis.</p>
+      </div>
+    </div>
+  </anvil-block>
+</anvil-form>

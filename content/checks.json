@@ -1025,10 +1025,10 @@
   },
   {
     "id": "safety",
-    "name": "Is it a knot or a red flag?",
-    "line": "Fourteen yes or no questions to help tell an ordinary couple knot from something that isn't safe.",
+    "name": "Is this safe for you?",
+    "line": "A private list of warning signs, with help lines. Nothing you tap is saved or sent.",
     "time": "3 minutes",
-    "intro": "Everything you answer stays in your browser and nothing is sent anywhere. It's our own check, not a validated test or a diagnosis. Ordinary knots are things to work on together. Red flags, like fear, threats or control, are not your fault and not something to fix together; if any apply, please read the Safety page.",
+    "intro": "Tap what fits, skip what you like. It gives no score, and it can't tell you that you're safe. Your taps stay on this screen and are gone when you leave it.",
     "kind": "flags",
     "scale": [
       "No",
@@ -1036,59 +1036,51 @@
     ],
     "items": [
       {
-        "q": "We have the same argument about chores or money again and again.",
-        "flag": false
-      },
-      {
-        "q": "We sometimes raise our voices, but I'm never afraid of my partner.",
-        "flag": false
-      },
-      {
-        "q": "We've drifted apart and feel more like roommates.",
-        "flag": false
-      },
-      {
-        "q": "My partner sometimes goes quiet for a while after a fight.",
-        "flag": false
-      },
-      {
-        "q": "I feel afraid of my partner or of how they'll react.",
-        "flag": true
-      },
-      {
-        "q": "My partner has threatened to hurt me, themselves, my children or my pets.",
-        "flag": true
-      },
-      {
-        "q": "My partner has hit, pushed, grabbed, choked or restrained me.",
-        "flag": true
-      },
-      {
-        "q": "My partner has pressured or forced me into sexual acts I didn't want.",
-        "flag": true
-      },
-      {
-        "q": "My partner checks my phone, messages or location without my agreement.",
-        "flag": true
-      },
-      {
-        "q": "My partner controls our money or stops me from accessing it.",
-        "flag": true
-      },
-      {
-        "q": "My partner tries to cut me off from friends or family.",
-        "flag": true
-      },
-      {
         "q": "I change what I say or do to avoid my partner's anger.",
         "flag": true
       },
       {
-        "q": "My partner calls me names, humiliates me or puts me down in front of others.",
+        "q": "I feel afraid of my partner, or of how they'll react.",
         "flag": true
       },
       {
-        "q": "My partner has destroyed my things or punched walls during arguments.",
+        "q": "My partner puts me down, insults me or shames me, alone or in front of others.",
+        "flag": true
+      },
+      {
+        "q": "My partner keeps me from friends, family, work or school, or makes seeing them so hard that I stopped.",
+        "flag": true
+      },
+      {
+        "q": "My partner checks my phone, messages or location without my free agreement.",
+        "flag": true
+      },
+      {
+        "q": "My partner controls our money, or keeps me from having enough for what I need.",
+        "flag": true
+      },
+      {
+        "q": "My partner breaks my things, hits walls, or scares me with looks, objects or a weapon.",
+        "flag": true
+      },
+      {
+        "q": "My partner has threatened to hurt me, themselves, the children, a pet or someone else.",
+        "flag": true
+      },
+      {
+        "q": "My partner has pushed, slapped, hit, grabbed or held me down.",
+        "flag": true
+      },
+      {
+        "q": "My partner has put their hands or something else on my neck.",
+        "flag": true
+      },
+      {
+        "q": "My partner has pressured or forced me into sex or sexual acts I didn't want.",
+        "flag": true
+      },
+      {
+        "q": "I'm afraid of what would happen if I said no, or if I left.",
         "flag": true
       }
     ],

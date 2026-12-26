@@ -4,6 +4,16 @@ import anvil.server
 from ._anvil_designer import ToolTemplate
 from ... import router, state, yb
 
+LIVE = {  # tools that have a page of their own to do them on
+    "time-out": ("pause", "Do it now: pause this argument", "A time to come back, words to say, slow breathing. Only on this device."),
+    "repair-attempts": ("draft", "Find your words", "Look at a hurt sentence and put your own words in a calmer order."),
+    "soft-startup": ("draft", "Try it on a real sentence", "Look at a hurt sentence and put your own words in a calmer order."),
+    "i-statements": ("draft", "Try it on a real sentence", "Look at a hurt sentence and put your own words in a calmer order."),
+    "five-part-apology": ("draft", "Try it on a real sentence", "It points at a \"sorry, but\" before your partner does."),
+    "appreciation": ("good", "Keep it on your good list", "Small good things, written down for a hard week."),
+    "weekly-check-in": ("evening", "Pick your evenings", "Ten minutes in four parts, on the days you choose."),
+    "thirty-six": ("apart", "Answer apart, open together", "Both answer first, then both answers open."),
+}
 WHO = {"together": "Together", "solo": "On your own", "either": "Alone or together"}
 
 
@@ -52,6 +62,11 @@ class Tool(ToolTemplate):
         self.source.text = "Sources: " + t["source"]
         self.plan_link.visible = False
         self.in_plan = False
+        live = LIVE.get(t["id"])
+        self.live_link.visible = bool(live)
+        if live:
+            state.set_attr(self.live_link, "href", router.href(live[0]))
+            self.dom_nodes["live_name"].textContent, self.dom_nodes["live_text"].textContent = live[1], live[2]
 
     def _script(self):
         lines = self.t.get("script") or []
@@ -62,6 +77,12 @@ class Tool(ToolTemplate):
 
     @handle("", "show")
     def form_show(self, **event_args):
+        done = state.call_quiet("reviews_public")
+        v = done.get("tool/" + self.t["id"]) if isinstance(done, dict) else None
+        if v:  # only complete reviews that an admin switched on (Reviews.py)
+            self.reviewed.text = "Reviewed by %s, %s (%s), on %s. What was reviewed: %s" % (
+                v["name"], v["title"], v["licence"], v["reviewed_on"], v["what"])
+            self.reviewed.visible = True
         if state.me():
             r = state.call_quiet("plan_list")
             if isinstance(r, dict):

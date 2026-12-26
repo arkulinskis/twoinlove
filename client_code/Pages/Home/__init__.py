@@ -6,8 +6,8 @@ from ... import router, state, yb
 
 
 class Home(HomeTemplate):
-    """#home ("Our place"): the partner's name, today's question, next lesson, the Box Room, the grow plan (vine)
-    and the last check-up, from one server call (home_summary)."""
+    """#home ("Our place"): the cords (grow plan ticks loosen them and add leaves, packed boxes stand beside them), the
+    partner's name, today's question, and two lists of plain rows, from one server call (home_summary)."""
 
     def __init__(self, args=(), **properties):
         super().__init__(**properties)
@@ -29,45 +29,53 @@ class Home(HomeTemplate):
             state.set_attr(self.today_link, "href", router.href("cards", t["deck"]))
             self.today_baloney.ref = "%s:%d" % (t["deck"], t["n"])
             self.today_baloney.title = "%s deck, card %d" % (t["deck_name"], t["n"] + 1)
-        # lessons
-        total = len(yb.all_lessons())
-        done = len([k for k in d["lessons"]])
-        nxt = yb.next_lesson()
-        self.learn_line.text = ("%d of %d lessons done. Next: %s" % (done, total, nxt["name"])) if nxt else \
-            "All %d lessons done. Lovely work. Revisit any time." % total
+        # the cords
+        plan, b = d["plan"], d["boxes"]
+        ticks = sum(len([w for w in p["weeks"] if w["on"]]) for p in plan)
+        packed = b["sealed"] + b["packed"]
+        self.cords.begin(min(1.0, ticks / 8.0), ticks, packed)
+        if ticks:
+            self.cord_line.text = "Every tick in your grow plan loosens the cords a little and adds a leaf: %s so far.%s" % (
+                state.plural(ticks, "tick"), " Beside them: %s you packed." % state.plural(packed, "box", "boxes") if packed else "")
+        else:
+            self.cord_line.text = "These cords are yours. Pick a small tool, tick it the week you do it, and they loosen a little each time."
+        # for two
+        c, e = d["couple"], d["evening"]
+        who = c["partner"] or d["partner_name"] or "your partner"
+        if c["linked"]:
+            link = "Linked with %s. See the full list of what they can read." % c["partner"]
+        elif c["pending"] == "asked":
+            link = "%s used your code. Say yes or no." % c["who"]
+        elif c["pending"]:
+            link = "You started a link. Nothing is shared yet."
+        else:
+            link = "Nothing. You can link two accounts and share single lines, if you both want to."
+        names = {"MO": "Mon", "TU": "Tue", "WE": "Wed", "TH": "Thu", "FR": "Fri", "SA": "Sat", "SU": "Sun"}
+        days = e["both"] or e["days"]
+        self.two_panel.items = [
+            {"href": "#evening", "icon": "clock", "name": "Ten-minute evening", "line": "%s, around %s." % (", ".join(names[x] for x in days), e["time"]) if days else "Four small parts, on days you choose."},
+            {"href": "#apart", "icon": "mail", "name": "Answer apart, open together", "line": "One question, two sealed answers."},
+            {"href": "#good", "icon": "heart", "name": "Our good list", "line": "%s from you, for a hard week." % state.plural(d["good"], "line") if d["good"] else "Write down one good thing about you two."},
+            {"href": "#draft", "icon": "edit", "name": "Repair drafts", "line": "Say the hard thing to %s in calmer words, your own." % who},
+            {"href": "#shared", "icon": "lock", "name": "What your partner can see", "line": link}]
+        # for one
+        total, done, nxt = len(yb.all_lessons()), len(d["lessons"]), yb.next_lesson()
+        check = d["checkups"].get("checkup")
+        this = len([p for p in plan if p["this_week"]])
+        self.me_panel.items = [
+            {"href": "#plan", "icon": "sprout", "name": "Grow plan", "line": "%d of %s done this week." % (this, state.plural(len(plan), "thing")) if plan else "Pick a tool or two to practise each week."},
+            {"href": "#boxes", "icon": "box", "name": "The Box Room", "line": "%s sealed, %s still packed." % (state.plural(b["sealed"], "box", "boxes"), state.plural(b["packed"], "box", "boxes")) if packed else "Is there one old thing that keeps coming back?"},
+            {"href": "#checks", "icon": "pulse", "name": "Check-ups", "line": "Last one on %s." % state.short_date(check["when"]) if check else "Six minutes: which parts need care first."},
+            {"href": router.href("lesson", nxt["id"]) if nxt else "#learn", "icon": "book", "name": "Keep learning", "line": ("%d of %d lessons done. Next: %s" % (done, total, nxt["name"])) if nxt else "All %d lessons done." % total}]
         self.learn_fill.style["width"] = "%d%%" % (100 * done // max(1, total))
         state.set_attr(self.learn_track, "aria-label", "%d of %d lessons done" % (done, total))
-        state.set_attr(self.learn_link, "href", router.href("lesson", nxt["id"]) if nxt else "#learn")
-        # boxes
-        b = d["boxes"]
-        if b["sealed"] or b["packed"]:
-            self.box_line.text = "%s sealed, %s still packed." % (state.plural(b["sealed"], "box", "boxes"),
-                                                                    state.plural(b["packed"], "box", "boxes"))
-        else:
-            self.box_line.text = "Nothing boxed yet. Is there one old thing that keeps coming back?"
-        # plan
-        plan = d["plan"]
-        ticks = sum(len([w for w in p["weeks"] if w["on"]]) for p in plan)
-        self.vine.level = min(11, ticks)
-        if plan:
-            this = len([p for p in plan if p["this_week"]])
-            self.plan_line.text = "%d of %s done this week." % (this, state.plural(len(plan), "thing"))
-        else:
-            self.plan_line.text = "Pick a tool or two to practise each week. Every tick grows the vine."
-        # check-ups
-        c = d["checkups"].get("checkup")
-        if c:
-            check = yb.check("checkup") or {}
-            dims = check.get("dims") or {}
-            bars = sorted([{"name": dims.get(k, {}).get("name", k), "value": v} for k, v in c["scores"].items()],
-                          key=lambda x: x["value"])[:3]
+        self.check_part.visible = bool(check)
+        if check:
+            dims = (yb.check("checkup") or {}).get("dims") or {}
+            bars = sorted([{"name": dims.get(k, {}).get("name", k), "value": v} for k, v in check["scores"].items()], key=lambda x: x["value"])[:3]
             for x in bars:
                 x["tone"] = "low" if x["value"] < 50 else "mid" if x["value"] < 75 else "high"
             self.check_panel.items = bars
-            self.check_line.text = "Your relationship check-up on %s. Where to look first:" % state.short_date(c["when"])
-        else:
-            self.check_panel.visible = False
-            self.check_line.text = "Six minutes, 30 statements: see which parts of your relationship need care first."
 
     @handle("partner_button", "click")
     def partner_button_click(self, **event_args):

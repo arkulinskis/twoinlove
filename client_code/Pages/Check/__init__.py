@@ -24,13 +24,13 @@ def tone(v):
 
 class Check(CheckTemplate):
     """#check/<id>: the statements, then the results: bars per part (higher = healthier, except the descriptive
-    checks), a quadrant for attachment, flags for the safety check (never saved). Members' results are saved and
+    checks), a quadrant for attachment. The safety check is another page (SafeCheck). Members' results are saved and
     compared with last time."""
 
     def __init__(self, args=(), **properties):
         super().__init__(**properties)
         c = yb.check(list(args)[0] if args else "")
-        if not c:
+        if not c or c["id"] == "safety":  # that one has its own page: SafeCheck, opened by router.quiet()
             router.replace("checks")
             c = yb.check("checkup")
         self.c = c
@@ -74,27 +74,10 @@ class Check(CheckTemplate):
         c = self.c
         self.questions_part.visible = False
         self.results_part.visible = True
-        self.danger_box.visible = False
         self.note.text = c.get("note") or ""
         self.note.visible = bool(c.get("note"))
         knots, tools, scores, result = [], [], {}, ""
-        if c["kind"] == "flags":
-            flagged = [it for it, a in zip(c["items"], self.items) if it.get("flag") and a["v"] == 1]
-            other = [it for it, a in zip(c["items"], self.items) if not it.get("flag") and a["v"] == 1]
-            self.danger_box.visible = bool(flagged)
-            if flagged:
-                self.headline.text = "Please put your safety first"
-                self.summary.text = "You answered yes to %s that point to danger or control. That's not your fault, and it isn't a communication problem." % state.plural(len(flagged), "statement")
-                knots = ["abuse", "controlling"]
-            else:
-                self.headline.text = "No red flags in your answers"
-                self.summary.text = ("Nothing you said points to danger. %s" % (
-                    "The yes answers you gave are hard, but they're knots you can work on together." if other else
-                    "If that ever changes, the Safety page is always one tap away in the footer."))
-                knots = ["controlling", "jealousy"] if other else []
-            self.bars_panel.items = []
-            tools = ["self-soothe"]
-        elif c["kind"] == "quadrant":
+        if c["kind"] == "quadrant":
             scores = self._dims()
             anx, avo = scores.get("anxiety", 0), scores.get("avoidance", 0)
             result = "secure" if anx < 50 and avo < 50 else "anxious" if avo < 50 else "avoidant" if anx < 50 else "fearful"
@@ -137,9 +120,6 @@ class Check(CheckTemplate):
 
     def _save(self, scores, result):
         self.last_time.text = ""
-        if self.c["id"] == "safety":
-            self.saved.text = "This check is never saved or sent anywhere: it stayed in your browser."
-            return
         if not state.me():
             self.saved.text = "Sign up to keep your results and see how they change over time."
             return

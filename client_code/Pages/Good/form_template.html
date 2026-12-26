@@ -1,0 +1,34 @@
+<anvil-form layout="Twoinlove.Layouts.Shell">
+  <anvil-block slot="content">
+    <div class="ui-wrap tw">
+      <div class="tw-head">
+        <h1>Our good list</h1>
+        <p class="lead-p">Small, true things about the two of you, written down on ordinary days so they're there on a hard one.</p>
+      </div>
+      <div class="tw-cols">
+        <section class="tw-write">
+          <label class="ui-field"><span>Something good</span><anvil-component type="TextArea" name="text_box" prop:placeholder="The way you wait up when I'm on the late train" prop:height="84"></anvil-component></label>
+          <div class="tw-hints" role="group" aria-label="Ideas to start from">
+            <button type="button" anvil:on-dom:click="self.hint_click">You made me laugh when...</button>
+            <button type="button" anvil:on-dom:click="self.hint_click">We got through...</button>
+            <button type="button" anvil:on-dom:click="self.hint_click">I never told you I noticed...</button>
+          </div>
+          <anvil-component type="Twoinlove.Components.ShareChoice" name="who"></anvil-component>
+          <anvil-component type="Button" name="add_button" prop:text="Add to the list" prop:role='["btn", "btn-primary", "ic-plus"]'></anvil-component>
+          <p class="small muted" anvil:name="alone_note">Only you can see your list. If you <a href="#shared">link with your partner</a>, you can share single lines, and they can add their own.</p>
+        </section>
+        <section anvil:name="hard_part" class="tw-hard">
+          <h2>For a hard week</h2>
+          <div class="tw-one" aria-live="polite"><anvil-component type="Label" name="one_text" prop:role='["tw-one-text"]'></anvil-component><anvil-component type="Label" name="one_by" prop:role='["fine-print"]'></anvil-component></div>
+          <anvil-component type="Button" name="another_button" prop:text="Another one" prop:role='["btn", "ic-refresh"]'></anvil-component>
+        </section>
+      </div>
+      <section class="tw-list">
+        <anvil-component type="Label" name="count_line" prop:role='["fine-print"]'></anvil-component>
+        <anvil-component type="RepeatingPanel" name="panel" prop:item_template="Twoinlove.Items.NoteRow" prop:role='["tw-notes"]'></anvil-component>
+        <div class="tw-empty" anvil:name="empty"><h2>Nothing here yet</h2><p class="muted">One line is enough to start. A soup, a joke, a lift to the airport.</p></div>
+      </section>
+      <p class="small muted tw-src">Where the idea comes from: in a study of 316 African American couples in rural Georgia followed for about 15 months, feeling appreciated by a partner softened the effect of arguments and money worries on the relationship. Saying thanks did not protect the person who said it by itself, so a line the other one gets to read may matter more than one you keep. Barton and colleagues, Journal of Social and Personal Relationships (<a href="https://www.eurekalert.org/news-releases/971254" target="_blank" rel="noopener noreferrer">University of Illinois summary</a>).</p>
+    </div>
+  </anvil-block>
+</anvil-form>

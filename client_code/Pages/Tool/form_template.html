@@ -19,6 +19,8 @@
         <a anvil:name="deck_link" class="tl-widget tl-deck"><i class="ic ic-cards"></i><span><b>Open the cards</b><anvil-component type="Label" name="deck_text" prop:role='["card-line"]'></anvil-component></span><i class="ic ic-arrow"></i></a>
         <a anvil:name="box_link" href="#boxes" class="tl-widget tl-deck"><i class="ic ic-box"></i><span><b>Go to the Box Room</b><span class="small muted">Pack it, seal it, choose a lid rule.</span></span><i class="ic ic-arrow"></i></a>
 
+        <a anvil:name="live_link" class="tl-widget tl-deck"><i class="ic ic-arrow"></i><span><b anvil:dom-node="live_name"></b><span class="small muted" anvil:dom-node="live_text"></span></span></a>
+
         <section class="kt-sec">
           <h2>How to do it</h2>
           <div role="list"><anvil-component type="RepeatingPanel" name="steps_panel" prop:item_template="Twoinlove.Items.Step" prop:role='["step-list"]'></anvil-component></div>
@@ -47,6 +49,7 @@
           <anvil-component type="RepeatingPanel" name="lessons_panel" prop:item_template="Twoinlove.Items.Card" prop:role='["card-grid", "two"]'></anvil-component>
         </section>
         <anvil-component type="Label" name="source" prop:role='["source"]'></anvil-component>
+        <anvil-component type="Label" name="reviewed" prop:role='["source"]' prop:visible="false"></anvil-component>
       </div>
     </div>
   </anvil-block>

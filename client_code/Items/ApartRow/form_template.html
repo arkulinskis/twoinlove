@@ -1,0 +1,17 @@
+<div class="tw-ap-host">
+  <article class="tw-ap" anvil:name="box">
+    <div class="tw-ap-top">
+      <span class="tw-env me" anvil:name="env_me" aria-hidden="true"></span><span class="tw-env you" anvil:name="env_you" aria-hidden="true"></span>
+      <div><anvil-component type="Label" name="question" prop:role='["tw-ap-q"]'></anvil-component><anvil-component type="Label" name="status" prop:role='["fine-print"]'></anvil-component></div>
+    </div>
+    <div anvil:name="write_part">
+      <anvil-component type="TextArea" name="text_box" prop:placeholder="Your answer" prop:height="110"></anvil-component>
+      <div class="ui-row tw-actions"><anvil-component type="Button" name="send_button" prop:text="Close the envelope" prop:role='["btn", "btn-primary", "ic-mail"]'></anvil-component><anvil-component type="Button" name="withdraw_button" prop:text="Take it out" prop:role='["btn"]'></anvil-component><anvil-component type="Button" name="skip_button" prop:text="Put this question away" prop:role='["btn", "btn-ghost"]'></anvil-component></div>
+    </div>
+    <div anvil:name="open_part" class="tw-ap-open">
+      <div class="tw-ap-ans me"><anvil-component type="Label" name="me_name" prop:role='["tw-ap-who"]'></anvil-component><anvil-component type="Label" name="mine" prop:role='["para"]'></anvil-component></div>
+      <div class="tw-ap-ans you"><anvil-component type="Label" name="you_name" prop:role='["tw-ap-who"]'></anvil-component><anvil-component type="Label" name="theirs" prop:role='["para"]'></anvil-component></div>
+      <div class="ui-row"><anvil-component type="Button" name="back_button" prop:text="Take my answer back" prop:role='["btn", "btn-sm", "btn-ghost"]'></anvil-component></div>
+    </div>
+  </article>
+</div>

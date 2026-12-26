@@ -7,6 +7,11 @@
           <p class="muted">Small, tested things to try this week: some together, some on your own. Add the ones you like to your grow plan.</p>
         </div>
       </div>
+      <section class="tw-now" anvil:name="now_part">
+        <h2>Do it now</h2>
+        <anvil-component type="RepeatingPanel" name="now_panel" prop:item_template="Twoinlove.Items.DoRow" prop:role='["tw-dos"]'></anvil-component>
+      </section>
+      <h2 anvil:name="all_head">Every tool, with its steps and sources</h2>
       <nav class="yb-chips" aria-label="Kinds of tools">
         <anvil-component type="RepeatingPanel" name="chips_panel" prop:item_template="Twoinlove.Items.Chip" prop:role='["contents"]'></anvil-component>
       </nav>

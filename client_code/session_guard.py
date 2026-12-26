@@ -142,7 +142,7 @@ def _reloaded_recently():
 def _report(err):
     """Tell the server about an uncaught error (AppStatus.log_client_error -> error_log, shown in the admin status
     report). Never raises; at most REPORT_MAX per page load; skipped when offline (the call would fail anyway)."""
-    if window.document.documentElement.classList.contains("tl-quiet"):
+    if window.document.querySelector("html.tl-quiet") is not None:
         return  # the private safety check is open: nothing about it leaves this device, not even an error
     if _s.get("reported", 0) >= REPORT_MAX or type(err).__name__ in ("AppOfflineError", "SessionExpiredError"):
         return

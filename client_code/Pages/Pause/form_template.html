@@ -1,0 +1,45 @@
+<anvil-form layout="Twoinlove.Layouts.Shell">
+  <anvil-block slot="content">
+    <div class="ui-wrap tw">
+      <div class="ui-narrow tw-pause">
+        <div class="tw-head"><h1>Pause this argument</h1>
+          <p class="lead-p">A break both of you know about, with a time to come back. It stays on this device: the app tells nobody.</p></div>
+
+        <div anvil:name="set_part">
+          <h2>How long?</h2>
+          <div class="tw-choices" role="group" aria-label="How long"><anvil-component type="Button" name="m20" prop:text="20 minutes" prop:role='["tw-choice", "on"]'></anvil-component><anvil-component type="Button" name="m45" prop:text="45 minutes" prop:role='["tw-choice"]'></anvil-component><anvil-component type="Button" name="m90" prop:text="An hour and a half" prop:role='["tw-choice"]'></anvil-component></div>
+          <label class="ui-field tw-time"><span>Or until <em>(a time today or tomorrow)</em></span><input type="time" anvil:dom-node="until" aria-label="Until what time"></label>
+          <h2>Say it before you go</h2>
+          <div class="tw-saybox"><p anvil:dom-node="say" class="tw-say"></p>
+            <div class="ui-row"><anvil-component type="Button" name="copy_button" prop:text="Copy" prop:role='["btn", "btn-sm", "ic-copy"]'></anvil-component><button type="button" class="tw-plainlink" anvil:on-dom:click="self.other_words">Other words</button></div></div>
+          <p class="muted">The time is a proposal. Your partner may need longer, and so may you: then say so, and name a new time.</p>
+          <div class="tw-actions"><anvil-component type="Button" name="start_button" prop:text="Start the pause" prop:role='["btn", "btn-primary", "btn-lg"]'></anvil-component></div>
+        </div>
+
+        <div anvil:name="on_part" class="tw-pause-on">
+          <p class="tw-until">You proposed to come back at</p>
+          <p class="tw-until-time" anvil:dom-node="clock"></p>
+          <p anvil:dom-node="left" class="muted" role="status"></p>
+          <anvil-component type="Twoinlove.Components.Breath" name="breath"></anvil-component>
+          <ul class="tw-plainlist">
+            <li>Walk, shower, music, dishes. Anything that lets your body slow down.</li>
+            <li>When you catch yourself preparing the next sentence, go back to what your hands are doing.</li>
+            <li>No texting about it, to them or to a friend.</li>
+          </ul>
+          <div class="ui-row tw-actions"><anvil-component type="Button" name="ready_button" prop:text="I'm ready to talk" prop:role='["btn", "btn-primary"]'></anvil-component><anvil-component type="Button" name="more_button" prop:text="20 minutes more" prop:role='["btn"]'></anvil-component><anvil-component type="Button" name="ics_button" prop:text="Calendar reminder" prop:role='["btn", "ic-calendar"]'></anvil-component><anvil-component type="Button" name="stop_button" prop:text="Stop the clock" prop:role='["btn", "btn-ghost"]'></anvil-component></div>
+        </div>
+
+        <div anvil:name="back_part">
+          <h2>Coming back</h2>
+          <p>One of you starts with one of these. Then each says back one thing they heard, before anyone answers it.</p>
+          <anvil-component type="RepeatingPanel" name="words_panel" prop:item_template="Twoinlove.Items.Para" prop:role='["script-list"]'></anvil-component>
+          <p class="muted">Still too hot? "I'm not ready yet. Can we try at nine?" is a good answer too.</p>
+          <div class="ui-row tw-actions"><a class="ui-btn primary" href="#draft">Find my own words</a><anvil-component type="Button" name="new_button" prop:text="Start over" prop:role='["btn"]'></anvil-component></div>
+        </div>
+
+        <div class="tw-aside"><i class="ic ic-shield" aria-hidden="true"></i><p>A break works when both of you are free to take one. If you're afraid of what happens when you ask for it, or a break is used to punish you, this isn't the right tool: <a href="#safety">Safety and help</a>.</p></div>
+        <p class="small muted tw-src">Why at least 20 minutes: when a fight floods the body, it takes about that long to settle, and it helps to agree on the break beforehand. <a href="#tool/time-out">The 20-minute time-out</a>, with its sources.</p>
+      </div>
+    </div>
+  </anvil-block>
+</anvil-form>

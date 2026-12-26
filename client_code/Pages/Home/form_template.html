@@ -1,22 +1,22 @@
 <anvil-form layout="Twoinlove.Layouts.Shell">
   <anvil-block slot="content">
-    <div class="ui-wrap hm">
-      <div class="hm-head">
+    <div class="ui-wrap tw">
+      <div class="hm">
+      <div class="tw-hero-home">
         <div>
           <anvil-component type="Label" name="hello" prop:role='["page-title"]'></anvil-component>
           <p class="muted hm-motto">No undo for the past. Boxes for what's done, and new ways to grow together.</p>
+          <div class="hm-partner" anvil:name="partner_card">
+            <div>
+              <h2 class="hm-h">What do you call your partner?</h2>
+              <p class="muted small">Scripts and cards use the name, so they sound like you. Only you see it.</p>
+            </div>
+            <div class="ui-row hm-partner-row"><anvil-component type="TextBox" name="partner_box" prop:placeholder="A name or a pet name"></anvil-component><anvil-component type="Button" name="partner_button" prop:text="Save" prop:role='["btn", "btn-primary"]'></anvil-component></div>
+          </div>
+          <anvil-component type="Label" name="cord_line" prop:role='["para"]'></anvil-component>
+          <p class="tw-actions ui-row"><a class="ui-btn primary" href="#plan">Tick this week's tools</a><a class="ui-btn" href="#pause"><i class="ic ic-pause" aria-hidden="true"></i>Pause an argument</a></p>
         </div>
-      </div>
-
-      <div class="ui-card hm-partner" anvil:name="partner_card">
-        <div>
-          <h2 class="hm-h">What do you call your partner?</h2>
-          <p class="muted small">Scripts and cards use the name, so they sound like you. Only you see it.</p>
-        </div>
-        <div class="ui-row hm-partner-row">
-          <anvil-component type="TextBox" name="partner_box" prop:placeholder="A name or a pet name"></anvil-component>
-          <anvil-component type="Button" name="partner_button" prop:text="Save" prop:role='["btn", "btn-primary"]'></anvil-component>
-        </div>
+        <anvil-component type="Twoinlove.Components.Cords" name="cords"></anvil-component>
       </div>
 
       <section class="hm-today">
@@ -30,41 +30,15 @@
         </div>
       </section>
 
-      <div class="hm-grid">
-        <section class="ui-card hm-panel">
-          <div class="hm-panel-head"><i class="ic ic-book"></i><h2 class="hm-h">Keep learning</h2></div>
-          <anvil-component type="Label" name="learn_line" prop:role='["card-line"]'></anvil-component>
+      <div class="tw-cols tw-home-cols">
+        <section><h2>For the two of you</h2><anvil-component type="RepeatingPanel" name="two_panel" prop:item_template="Twoinlove.Items.DoRow" prop:role='["tw-dos"]'></anvil-component></section>
+        <section><h2>For you</h2><anvil-component type="RepeatingPanel" name="me_panel" prop:item_template="Twoinlove.Items.DoRow" prop:role='["tw-dos"]'></anvil-component>
           <div class="yb-progress" anvil:name="learn_track" role="img"><span anvil:name="learn_fill"></span></div>
-          <a class="ui-btn primary" anvil:name="learn_link">Next lesson <i class="ic ic-arrow"></i></a>
-        </section>
-        <section class="ui-card hm-panel">
-          <div class="hm-panel-head"><i class="ic ic-box"></i><h2 class="hm-h">The Box Room</h2></div>
-          <anvil-component type="Label" name="box_line" prop:role='["card-line"]'></anvil-component>
-          <a class="ui-btn" href="#boxes">Open the Box Room <i class="ic ic-arrow"></i></a>
-        </section>
-        <section class="ui-card hm-panel">
-          <div class="hm-panel-head"><i class="ic ic-sprout"></i><h2 class="hm-h">Growing together</h2></div>
-          <anvil-component type="Label" name="plan_line" prop:role='["card-line"]'></anvil-component>
-          <anvil-component type="Twoinlove.Components.Vine" name="vine" prop:level="0"></anvil-component>
-          <a class="ui-btn" href="#plan">Your grow plan <i class="ic ic-arrow"></i></a>
-        </section>
-        <section class="ui-card hm-panel">
-          <div class="hm-panel-head"><i class="ic ic-pulse"></i><h2 class="hm-h">Check-ups</h2></div>
-          <anvil-component type="Label" name="check_line" prop:role='["card-line"]'></anvil-component>
-          <anvil-component type="RepeatingPanel" name="check_panel" prop:item_template="Twoinlove.Items.Bar" prop:role='["bars"]'></anvil-component>
-          <a class="ui-btn" href="#checks">Take a check-up <i class="ic ic-arrow"></i></a>
+          <div anvil:name="check_part" class="tw-home-bars"><h3>Your last check-up: where to look first</h3><anvil-component type="RepeatingPanel" name="check_panel" prop:item_template="Twoinlove.Items.Bar" prop:role='["bars"]'></anvil-component></div>
         </section>
       </div>
-
-      <section class="hm-more">
-        <h2 class="hm-h">Where to next</h2>
-        <div class="hm-links">
-          <a href="#knots" class="hm-link"><i class="ic ic-knot"></i><span><b>Untangle a knot</b><small>Name the problem, see what helps</small></span></a>
-          <a href="#cards" class="hm-link"><i class="ic ic-cards"></i><span><b>Talk cards</b><small>Questions for tonight</small></span></a>
-          <a href="#tools" class="hm-link"><i class="ic ic-sprout"></i><span><b>Ways to grow</b><small>Tools you can try this week</small></span></a>
-          <a href="#safety" class="hm-link"><i class="ic ic-shield"></i><span><b>Safety and help</b><small>When it's more than a knot</small></span></a>
-        </div>
-      </section>
+      <p class="tw-home-foot"><a href="#knots">Untangle a knot</a><a href="#cards">Talk cards</a><a href="#tools">All tools</a><a href="#therapist">Finding a therapist</a><a href="#safety">Safety and help</a></p>
+      </div>
     </div>
   </anvil-block>
 </anvil-form>

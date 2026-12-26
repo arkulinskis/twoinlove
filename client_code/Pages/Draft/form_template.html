@@ -1,0 +1,44 @@
+<anvil-form layout="Twoinlove.Layouts.Shell">
+  <anvil-block slot="content">
+    <div class="ui-wrap tw">
+      <div class="tw-head"><h1>Repair drafts</h1>
+        <p class="lead-p">Write it the way it sounds in your head. The app points at the phrases that usually start round two, and helps you put your own words in a calmer order.</p>
+        <p class="small muted">Fixed rules in your browser, no AI. Nothing you write here is sent or saved unless you press Save.</p></div>
+
+      <section class="tw-draft-in">
+        <label class="ui-field"><span>What you'd say right now</span><anvil-component type="TextArea" name="raw" prop:placeholder="You never listen to me and I'm sick of it" prop:height="130"></anvil-component></label>
+        <div class="ui-row tw-actions"><anvil-component type="Button" name="look_button" prop:text="Look at my words" prop:role='["btn", "btn-primary", "btn-lg"]'></anvil-component><button type="button" class="tw-plainlink" anvil:on-dom:click="self.example_click">Show me an example</button></div>
+      </section>
+
+      <div anvil:name="danger_part" class="ck-danger tw-danger" role="alert"><i class="ic ic-shield" aria-hidden="true"></i><div>
+        <b>This may need more than a better sentence.</b>
+        <p>You wrote about fear, force, threats or someone watching or stopping you. We won't turn that into a polite request. If you're the one who is afraid or hurt, it isn't your fault, and there are people who can help. If you're the one who hurt someone, words come second: ask a doctor or a help line about services for people who want to stop.</p>
+        <p><a class="ui-btn" href="#safety">Safety and help lines</a></p>
+        <p class="small">Did a word mean something else here? Change it above and look again.</p></div></div>
+
+      <div anvil:name="work_part" class="tw-cols tw-draft">
+        <section>
+          <h2 anvil:name="notes_head">What may be hard to hear</h2>
+          <anvil-component type="Label" name="calm_line" prop:role='["para"]'></anvil-component>
+          <anvil-component type="RepeatingPanel" name="notes_panel" prop:item_template="Twoinlove.Items.DraftNote" prop:role='["tw-dns"]'></anvil-component>
+        </section>
+        <section class="tw-draft-build">
+          <h2>In your own words</h2>
+          <label class="ui-field"><span>One moment <em>(what a camera would have seen)</em></span><anvil-component type="TextBox" name="moment" prop:placeholder="you looked at your phone while I told you about work"></anvil-component></label>
+          <label class="ui-field"><span>What you felt <em>(a feeling, not "that you...")</em></span><anvil-component type="TextBox" name="feel" prop:placeholder="lonely"></anvil-component></label>
+          <label class="ui-field"><span>Your own part <em>(leave it empty if there isn't one)</em></span><anvil-component type="TextBox" name="part" prop:placeholder="I'm sorry I raised my voice"></anvil-component></label>
+          <label class="ui-field"><span>One thing you'd like <em>(they can say yes to it this week)</em></span><anvil-component type="TextBox" name="ask" prop:placeholder="ten minutes tonight without phones"></anvil-component></label>
+        </section>
+      </div>
+
+      <section anvil:name="final_part" class="tw-final">
+        <h2>Your draft</h2>
+        <p class="tw-say" anvil:dom-node="final" aria-live="polite"></p>
+        <anvil-component type="Label" name="final_note" prop:role='["fine-print"]'></anvil-component>
+        <div class="ui-row tw-actions"><anvil-component type="Button" name="copy_button" prop:text="Copy" prop:role='["btn", "btn-primary", "ic-copy"]'></anvil-component><anvil-component type="Button" name="save_button" prop:text="Save as a private note" prop:role='["btn", "ic-lock"]'></anvil-component></div>
+        <p class="muted">Read it aloud once. Does it sound like you? Say it in person if you can, and give the other one time to answer.</p>
+      </section>
+      <p class="small muted tw-src">The order (one moment, your feeling, one wish) is the "softened start-up" from Gottman's work and the I-statement taught in many couples courses: <a href="#tool/soft-startup">Soft start-up</a>, <a href="#tool/i-statements">I-statements</a>, <a href="#tool/five-part-apology">The five-part apology</a>, each with its sources. No sentence can promise how someone will answer.</p>
+    </div>
+  </anvil-block>
+</anvil-form>
