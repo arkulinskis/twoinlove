@@ -15,7 +15,7 @@
       // loose: a tail to the bottom of the heart, then up the far lobe to the dip in the middle
       if (u < tail) {
         k = u / tail;
-        lx = side * mix(3.75, 0.0, k); ly = -1.5 + 0.34 * Math.sin(k * Math.PI) * (1 - k * 0.3) - 0.12 * k; lz = side * 0.12 * Math.sin(k * Math.PI);
+        lx = side * mix(3.1, 0.0, k); ly = -1.5 + 0.34 * Math.sin(k * Math.PI) * (1 - k * 0.3) - 0.12 * k; lz = side * 0.12 * Math.sin(k * Math.PI);
       } else {
         t = Math.PI * (1 - (u - tail) / (1 - tail));
         lx = -side * 1.62 * Math.pow(Math.sin(t), 3) * 1.12;
@@ -28,7 +28,7 @@
       ty = 0.86 * Math.sin(a * 10.3 + (side < 0 ? 1.9 : 0.2)) * (0.8 + 0.2 * Math.cos(a * 7)) - 0.05;
       tz = 0.52 * Math.cos(a * 17.2 + (side < 0 ? 0 : 1.6));
       k = Math.min(1, u / 0.24);
-      tx = mix(side * mix(3.75, 0.95, k), tx, w); ty = mix(-0.75 + 0.62 * k + 0.16 * Math.sin(k * 5 + side), ty, w); tz = mix(0, tz, w);
+      tx = mix(side * mix(3.1, 0.95, k), tx, w); ty = mix(-0.75 + 0.62 * k + 0.16 * Math.sin(k * 5 + side), ty, w); tz = mix(0, tz, w);
       k = smooth(s * 1.18 - 0.18 * (1 - u));   // the free ends let go last
       out.push(new T.Vector3(mix(tx, lx, k) + side * pull * 0.55 * Math.pow(1 - u, 4), mix(ty, ly, k), mix(tz, lz, k) + 0.3 * Math.sin(k * Math.PI) * side * Math.sin(u * 7)));
     }
@@ -115,7 +115,7 @@
       var leaves = [];
       for (i = 0; i < Math.min(16, o.leaves || 0); i++) { var lf = new T.Mesh(leafGeo, m.leaf); lf.castShadow = true; leaves.push(lf); g.add(lf); }
       var floorY = -2.02;
-      var spots = [[-2.35, 0.5, 0.3], [2.45, 0.35, -0.35], [-1.35, 1.0, -0.2], [1.5, 1.05, 0.25], [-3.2, 1.1, 0.1]];
+      var spots = [[-2.2, 0.5, 0.3], [2.25, 0.35, -0.35], [-1.35, 1.0, -0.2], [1.5, 1.05, 0.25], [-2.9, 1.2, 0.1]];
       for (i = 0; i < Math.min(5, o.boxes || 0); i++) { var gb = giftBox(T, m, i); gb.position.set(spots[i][0], floorY, spots[i][1]); gb.rotation.y = spots[i][2]; ctx.scene.add(gb); }
       var floor = new T.Mesh(new T.PlaneGeometry(30, 14), new T.ShadowMaterial({ opacity: 0.2 })); floor.rotation.x = -Math.PI / 2; floor.position.y = floorY; floor.receiveShadow = true;
       ctx.scene.add(floor); ctx.scene.add(g);
@@ -133,7 +133,7 @@
       parts = { ctx: ctx };
       return {
         resize: function (w, hh) {   // the whole width of the cords always fits
-          var half = Math.tan(ctx.camera.fov * Math.PI / 360), d = Math.max(4.5 / (half * w / hh), 2.75 / half);
+          var half = Math.tan(ctx.camera.fov * Math.PI / 360), d = Math.max(3.75 / (half * w / hh), 2.5 / half);
           ctx.camera.position.set(0, 0.075 * d - 0.15, d); ctx.camera.lookAt(0, -0.22, 0);
         },
         frame: function (t, dt) {

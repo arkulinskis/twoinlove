@@ -32,7 +32,7 @@ class Shared(SharedTemplate):
         self.link_part.visible = not linked
         self.seen_part.visible = self.end_part.visible = linked
         self.none_part.visible = not linked and pending is None
-        self.code_part.visible, self.answer_part.visible, self.asked_part.visible = pending == "code", pending == "answer", pending == "asked"
+        self.code_part.visible, self.answer_part.visible, self.asked_part.visible = pending == "code", pending == "asked", pending == "answer"  # server: "asked" = I said yes, "answer" = I have to
         self.dom_nodes["code"].textContent = self.code or "Made earlier"
         self.dom_nodes["code_note"].textContent = ("Works once, for 24 hours. Your partner opens Twoinlove in their own account, goes to this page and types it in. Then you both say yes."
                                                    if self.code else "We show a code only once. If you lost it, throw this one away and make a new one.")
@@ -105,7 +105,7 @@ class Shared(SharedTemplate):
     @handle("check2_button", "click")
     def check2_button_click(self, **event_args):
         self._load()
-        if self.d["state"]["pending"] == "answer":
+        if self.d["state"]["pending"] == "asked":
             state.toast("No answer yet.")
 
     def _cancel(self):

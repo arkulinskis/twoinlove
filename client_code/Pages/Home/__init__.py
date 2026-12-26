@@ -44,7 +44,7 @@ class Home(HomeTemplate):
         who = c["partner"] or d["partner_name"] or "your partner"
         if c["linked"]:
             link = "Linked with %s. See the full list of what they can read." % c["partner"]
-        elif c["pending"] == "asked":
+        elif c["pending"] == "answer":
             link = "%s used your code. Say yes or no." % c["who"]
         elif c["pending"]:
             link = "You started a link. Nothing is shared yet."

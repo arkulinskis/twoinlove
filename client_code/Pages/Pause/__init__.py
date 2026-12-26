@@ -96,7 +96,7 @@ class Pause(PauseTemplate):
     def _draw(self):
         left = (self.until - window.Date.now()) / 1000
         self.dom_nodes["clock"].textContent = window.TW.pause.clock(self.until)
-        m = int(left // 60) + 1
+        m = int(-(-left // 60))
         text = ("About %s to go." % state.plural(m, "minute") if m < 90 else "About %s to go." % state.plural(int(round(m / 60.0)), "hour")) if left > 0 else \
             "It's time. Not ready? Take longer and say so."
         if str(self.dom_nodes["left"].textContent) != text:

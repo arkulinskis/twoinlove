@@ -245,3 +245,39 @@
 .tw-print.review article { border-top: .25mm solid #777; padding: 5mm 0; } .tw-print.review :is(h3, .tw-ticks) { break-after: avoid; } .tw-print.review li { break-inside: avoid; }
 .tw-print .tw-ticks { display: flex; flex-wrap: wrap; gap: 2mm 6mm; } .tw-print .tw-ticks span::before { content: ""; display: inline-block; width: 3.4mm; height: 3.4mm; border: .3mm solid #333; margin-right: 1.5mm; vertical-align: -.5mm; }
 .tw-print .tw-note { height: 14mm; border-bottom: .25mm solid #bbb; display: block; padding: 0; } .tw-print .tw-src { border: 0; font-size: 9pt; color: #444; margin: 0 !important; padding: 0; }
+
+/* ---- small corrections after looking at every page */
+.ui .tw-actions { margin-top: 16px; }
+.tw-do .ic:not(.go) { width: 24px; height: 24px; color: var(--c-brand); }
+.lp-feats .lp-feature { align-content: start; }
+.sf.tw-safe h1::after { display: none; }
+.tw-safe .anvil-role-lead { margin-bottom: 14px; }
+.tw-sq-btns .anvil-role-cq-opt > button { min-width: 68px; padding-inline: 14px; }
+.tw-more summary { list-style: none; justify-content: space-between; }
+.tw-more summary::after { content: "+"; color: var(--c-brand); font-size: 1.4rem; line-height: 1; }
+.tw-more[open] summary::after { content: "\2212"; }
+.tw-foldpic { min-height: 350px; margin-bottom: 12px; }
+.tw-fp.a { left: 0; top: 2%; } .tw-fp.b { right: 0; top: 16%; } .tw-fp.c { left: 20%; top: 50%; bottom: auto; }
+.tw-fp.a { place-content: start center; padding-top: 34px; } .tw-fp.b { place-content: start end; padding: 34px 26px; }
+@media (max-width: 860px) {
+  .lp-hero.tw-hero .lp-cta { gap: 8px; }
+  .lp-hero.tw-hero .lp-cta .ui-btn { min-height: 48px; padding: 11px 15px; font-size: .95rem; flex: 1 1 auto; }
+  .tw-hero .tw-cords { margin-block: -26px -34px; }
+}
+@media (max-width: 620px) {
+  .tw-table, .tw-table tbody, .tw-table tr, .tw-table td { display: block; min-width: 0; }
+  .tw-table thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .tw-table tr { padding: 14px 0; border-top: 1px solid var(--c-line); }
+  .tw-table td { padding: 1px 0; border: 0; }
+  .tw-table td:first-child { font-weight: 600; } .tw-table td:nth-child(2) { font-size: 1.15rem; color: var(--c-brand); }
+}
+.ui [role=heading][tabindex="-1"]:focus-visible { outline: none; }
+.tw-safe-result .anvil-role-sec-title { margin-bottom: 10px; }
+.tw-safe-result .ck-danger { margin-top: 14px; }
+.yb-help { align-content: start; }
+/* the private safety list uses fonts that are on every device: a web font fetched here would show that it was opened */
+.tw:has(> .tw-safe) { --font-body: system-ui, -apple-system, "Segoe UI", sans-serif; --font-display: Georgia, "Times New Roman", serif; font-family: var(--font-body); }
+/* the buttons of confirm() */
+.anvil-modal-footer button { font: 600 .95rem/1.2 var(--font-body); min-height: 44px; padding: 11px 18px; margin: 4px 0 0 8px; border-radius: 999px; border: 1px solid var(--c-line); background: var(--c-surface); color: var(--c-ink); cursor: pointer; }
+.anvil-modal-footer button:hover { border-color: var(--c-ink); background: var(--c-surface-2); }
+.anvil-modal-content:focus, .anvil-modal-content:focus-visible, .anvil-modal:focus-visible, .anvil-modal-dialog:focus, .anvil-modal-dialog:focus-visible { outline: none; }

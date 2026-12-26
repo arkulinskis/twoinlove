@@ -15,7 +15,7 @@
   // Words about violence, threats or fear. The answer to these is never a nicer sentence.
   var WHO = '(?:you|he|she|they|him|her|them|my (?:partner|husband|wife|boyfriend|girlfriend))';
   var DANGER = [
-    /\b(?:you|he|she|they|i)(?:'ve|'d| have| had| has| just| even| nearly| almost)* (?:hit|punch(?:ed)?|slap(?:ped)?|kick(?:ed)?|chok(?:e|ed)|strangl(?:e|ed)|beat|shov(?:e|ed)|push(?:ed)?|burn(?:ed|t)?|bit|grabb(?:ed)) (?:me|you|him|her|them|my (?:arm|neck|throat|face|hair|wrists?)|the (?:kids?|children|dog|cat))\b(?! away| aside)/i,
+    /\b(?:you|he|she|they|i)(?:'ve|'d| have| had| has| just| even| nearly| almost)* (?:hit|punch(?:ed)?|slap(?:ped)?|kick(?:ed)?|chok(?:e|ed)|strangl(?:e|ed)|beat|shov(?:e|ed)|push(?:ed)?|burn(?:ed|t)?|bit|grabb(?:ed)) (?:me|you|him|her|them|(?:my|your|his|her|their) (?:arm|neck|throat|face|hair|wrists?)|the (?:kids?|children|dog|cat))\b(?! away| aside)/i,
     /\b(?:physically hurt|hurts?) (?:me|you|him|her|them)? ?(?:physically|on purpose with)\b|\bphysically (?:hurt|attack|harm)/i,
     /\b(?:hits|punches|slaps|kicks|chokes|strangles|beats|shoves|pushes|grabs) me\b(?! away| aside)/i,
     /\b(?:afraid|scared|frightened|terrified) (?:of (?:you|him|her|them)\b(?! (?:leaving|dying|going|getting|not|walking|losing|falling))|for (?:my life|my safety|the (?:kids|children)))/i,
@@ -28,6 +28,7 @@
     /\b(?:locked|locks|lock) me (?:in|out|up)\b/i,
     new RegExp('\\b' + WHO + " (?:won't|wont|will not|doesn't|does not|don't|do not|didn't|never) (?:let|lets|allow|allows) me (?:out|leave|go|see|have (?:any )?money|work|talk to|call|use my)\\b", 'i'),
     new RegExp('\\b' + WHO + ' (?:track|tracks|tracked|follow|follows|followed|stalk|stalks|stalked) me\\b', 'i'),
+    new RegExp('\\b' + WHO + ' (?:check|checks|checked|go through|goes through|went through) my (?:phone|messages|location)\\b', 'i'),
     /\b(?:hurt|harm|kill) (?:myself|yourself)\b|\bsuicid/i,
     /\bor (?:else|you'll regret|you will regret|you'll be sorry)\b/i
   ];
@@ -99,7 +100,7 @@
     text = String(text || '');
     var a = document.createElement('textarea');
     a.value = text; a.setAttribute('readonly', ''); a.style.cssText = 'position:fixed;left:-99px;top:0;width:1px;height:1px;opacity:0';
-    var host = document.querySelector('.modal.in .modal-body') || document.body, old = document.activeElement;
+    var host = document.querySelector('.anvil-modal-content') || document.body, old = document.activeElement;
     host.appendChild(a); a.select();
     var ok = false;
     try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
