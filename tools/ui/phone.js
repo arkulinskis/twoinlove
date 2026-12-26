@@ -25,7 +25,7 @@
     log.push((w > vw + 1 ? 'WIDE ' : 'ok   ') + hash + ' (' + w + ')');
   }
   try {
-    for (const h of ['#landing', '#auth', '#auth/signup', '#knots', '#knot/never-listen', '#tools', '#tool/time-out', '#learn', '#lesson/bids', '#checks', '#check/checkup', '#cards', '#boxes', '#safety']) await check(h);  // add the app's public pages
+    for (const h of ['#landing', '#auth', '#auth/signup', '#knots', '#knot/never-listen', '#tools', '#tool/time-out', '#learn', '#lesson/bids', '#checks', '#check/checkup', '#cards', '#boxes', '#safety', '#pause', '#draft', '#deck', '#therapist']) await check(h);  // add the app's public pages
     // sign up so the member pages can be checked too
     location.hash = '#auth/signup';
     await until(() => window.UI_READY && $$('.au-card input').length >= 3, 'sign-up form');
@@ -34,7 +34,7 @@
     const tick = $('.au-card input[type=checkbox]'); if (tick && !tick.checked) tick.click();
     $$('.anvil-role-btn-block button').find((b) => /Create account/.test(b.textContent)).click();
     await until(() => location.hash === '#home' && window.UI_READY, 'signed in', 30000);
-    for (const h of ['#home', '#plan', '#boxes', '#profile']) await check(h);  // add every member page
+    for (const h of ['#home', '#plan', '#boxes', '#shared', '#good', '#apart', '#evening', '#profile']) await check(h);  // add every member page
     log.push(bad.length ? 'PROBLEMS: ' + bad.join(' | ') : 'PASSED');
     return { ok: !bad.length, log: log };
   } catch (e) {

@@ -35,7 +35,7 @@
 
   try {
     // ---- landing (visitors): the hero and the "what's going on?" lookup
-    await page('#landing', () => $('.lp-hero') && $('.yb-hero-svg'), 'landing');
+    await page('#landing', () => $('.lp-hero') && $('.tw-cords'), 'landing');
     ok($('.lp-hero a[href="#auth/signup"]'), 'landing: hero with a sign-up link');
     ok($('.ui-header .ui-btn.primary'), 'landing: Get started in the header');
     ok(/knots/.test($('.anvil-role-lp-counts').textContent), 'landing: the content counts line');

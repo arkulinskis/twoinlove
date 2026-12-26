@@ -15,7 +15,7 @@ description: Context, workflow and recipes for Twoinlove (folder twoinlove), the
   (github.com/anvil-works/anvil-agent-references; see APP_MAKER/ANVIL_NOTES.md, "Native Anvil Forms").
 - **README.md** lists every feature. Keep it up to date.
 
-**What the user wants:** "pink and purple with hearts and love everywhere", in the style of their learning apps and Brain Mechanic. Direction used: **Love Letters**: blush page #fff4f8, white surfaces, raspberry brand #b0146b, plum accent #6b2fa0, heart pink #e83e8c (dark: #1a0b1e / #ff7ab8 / #c9a2ff); Playfair Display headings + Figtree body; 20 px radius; hearts as bullets, card corners, section marks, the box latch and the vine (a CSS mask, `--heart` in yb.css); no gradients. All advice is for adults 25+ and inclusive of every couple: never assume genders. No em/en dashes in content. The one authored moment: the landing hero (notes drop into a box, the lid closes, vines grow, a heart blooms). Claude assumes
+**What the user wants:** "pink and purple with hearts and love everywhere", in the style of their learning apps and Brain Mechanic. Direction used: **Love Letters**: blush page #fff4f8, white surfaces, raspberry brand #b0146b, plum accent #6b2fa0, heart pink #e83e8c (dark: #1a0b1e / #ff7ab8 / #c9a2ff); Playfair Display headings + Figtree body; 20 px radius; hearts as bullets, card corners, section marks, the box latch and the vine (a CSS mask, `--heart` in yb.css); no gradients. All advice is for adults 25+ and inclusive of every couple: never assume genders. No em/en dashes in content. The one authored moment: two cords with a knot you ease from both ends (3D, landing and Home). Claude assumes
 details and builds; Claude deploys. Mobile-first: every page must fit 390 px. Light and dark.
 
 ## Workflow for any change
@@ -47,13 +47,13 @@ client_code/
   legal.py                 Privacy & Terms (installed from APP_MAKER/legal-kit; don't edit here)
   Layouts/Shell            header + account menu + footer + phone tab bar; slot "content"; refresh(page)
   Pages/                   Landing, Auth, Home, Knots, Knot, Tools, Tool, Learn, Lesson, Checks, Check, Cards, Boxes,
-                           Plan, Safety, Profile (+ delete account), Admin (overview, baloney, feedback, users, demo)
-  Components/              Baloney (the button + count), Timer (ring countdown, YB.timer), Breath, Vine, BoxHero
+                           Plan, Safety, SafeCheck, Pause, Draft, Good, Apart, Evening, Shared, Deck, Therapist, Profile (+ delete account), Admin (overview, baloney, feedback, users, reviews, pack, demo)
+  Components/              Baloney (the button + count), Timer (ring countdown, YB.timer), Breath, Vine, Cords (3D), ShareChoice
   Items/                   Card, Chip, Li, Step, Para, QuizQ, CheckQ, Bar, LessonRow, CourseBlock, BoxCard, PlanRow,
                            BaloneyRow, HelpLine, NavLink, FeedbackRow, UserRow
   Dialogs/                 BaloneyDialog, BoxDialog (pack/edit), BoxOpen; payments-kit dialogs (unused, app is free)
 server_code/               common.py (C.*), Accounts, Admin, Baloney, BoxRoom, Growth (partner name, plan, progress,
-                           check-ups, home_summary, delete_my_account), DemoData, Feedback, SchemaCheck
+                           check-ups, home_summary, delete_my_account), Couple, Apart, Evening, Extras, Reviews, DemoData, Feedback, SchemaCheck
 theme/assets/              app.css (tokens + the role layer), yb.css (all Twoinlove pages/parts), yb-data.js (built
                            content), yb-kit.js (YB.json bridge, YB.timer, YB.quickExit), icons.css, app-kit.js, theme.css
                            (loading spinner), icon.svg + PNGs (tools/make_icons.py)
@@ -136,7 +136,29 @@ tools/                     check.py, assets.py, build_icons.py, make_icons.py, u
   `router.NAV` / `NAV_GUEST`; the menu adds Grow plan + Safety.
 - **Tests:** `seed.js` fills a member with a long partner name, 3 plan items (one ticked) and 3 boxes (example, a
   very long label with an unbroken word, a sealed one). Sealing/opening a box asks a confirm first.
-- **Not used:** the template's payments kits (items.js/plans.js UI tests are dropped from ui_test.py). Twoinlove is free.
+- **Payments:** one-time only (see "For two"); the monthly-plan code is removed.
+
+## For two: linking, sharing, extras (New Dawn, 2026-12-26)
+
+- **One rule decides who reads what:** `Couple.visible_from(author, link)`. #shared, #good and #apart all go through it.
+  Never add a second way to read a partner's data, and never send last-seen, visits, counts or "waiting" hints.
+- `couple_links` status: code -> asked -> linked -> ended. In `couple_state()["pending"]`: "code" = I made one,
+  "asked" = I said yes and wait, "answer" = the other said yes and I must answer. Names come from `Couple.public_name`,
+  never from an email address. A note written before the link can't be shared (write it again).
+- Ending a link unshares everything; each keeps their own words. `delete_my_account` removes shared rows and the link.
+- **Quiet pages:** `router.quiet("safety" | "safe-check")` opens them without touching address, history or title;
+  `html.tl-quiet` stops the error reporter; system fonts so nothing is fetched. Never add a server call, a Baloney
+  button, storage or a link to couple tools there. `client_code/helplines.py` holds the lines and the CHECKED date:
+  open every official page again before changing that date.
+- **Extras:** `Extras.py`. Lifetime ($19, both; `lifetime_config.py`) and item `deck` ($9, guests too;
+  `items_config.py`). The 40 cards and eight evenings are only in `Documents/CLAUDE/twoinlove-private/`
+  (make_pack.py -> twoinlove-pack.json) and the `paid_packs` table. NEVER in this public repo; only the four samples.
+- **Reviews:** `Reviews.py`; no professional has reviewed anything until an admin fills in every field.
+- **Look:** new classes start with `tw-` (tw.css, loaded last). 3D = `Components/Cords` + `tw-nd.js` on the ND kit;
+  not on Safety pages. Prints: `TW.printDeck`, `TW.printReview`.
+- **Tests:** test_server.py (partner, former partner, stranger, guest), `node tools/testing/test_tw.js`,
+  `node tools/live/two.mjs <url> <outdir> [pack.json]` (raw server traffic is searched for texts that must not be there).
+  In the App Server a confirm() is `.anvil-modal-content`.
 
 ## Recipes
 

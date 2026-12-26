@@ -40,7 +40,7 @@ class Shared(SharedTemplate):
         self.answer_text.text = "You said yes to %s. They see that on this page and have to agree too. Until then nothing is linked." % who
         self.asked_text.text = "%s typed in your code and said yes. If that is who you gave it to, you can link now. If not, say no: nothing was shown to them except your name." % who
         self.who.setup(linked, self.partner)
-        self.my_name.text = d["my_name"]
+        self.dom_nodes["my_name"].textContent = d["my_name"]
         mine, theirs = [dict(i, mine=True) for i in d["from_me"]], [dict(i, mine=False) for i in d["from_partner"]]
         self.seen_panel.items, self.theirs_panel.items = mine, theirs
         self.seen_none.visible, self.theirs_none.visible = not mine, not theirs

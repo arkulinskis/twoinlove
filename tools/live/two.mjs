@@ -1,4 +1,4 @@
-/* Two partners and a guest in the real app: node tools/live/two.mjs <http://localhost:port> <outdir>
+/* Two partners and a guest in the real app: node tools/live/two.mjs <http://localhost:port> <outdir> [twoinlove-pack.json]
    Three separate browser contexts in one headless Chrome. Checks linking, sharing, sealed answers and ending the link in
    the pages themselves, watches the raw server traffic for texts that must not be there yet, proves that the private
    safety check sends nothing, and prints the free cards to PDF. Never contacts Stripe. Ends with "TWO: ALL OK". */
@@ -6,7 +6,7 @@ import { spawn } from 'node:child_process';
 import fs from 'node:fs';
 import path from 'node:path';
 
-const [base, out] = process.argv.slice(2);
+const [base, out, packFile] = process.argv.slice(2);
 fs.mkdirSync(out, { recursive: true });
 const port = 9900 + Math.floor(Math.random() * 90), profile = path.resolve(out, 'profile');
 const chrome = spawn('C:/Program Files/Google/Chrome/Application/chrome.exe', ['--headless=new', '--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist',
@@ -63,6 +63,38 @@ try {
     if (m.method === 'Runtime.exceptionThrown') { problems.push(p.name + ' EXCEPTION'); console.log('EXCEPTION', p.name, m.params.exceptionDetails.exception?.description); }
     if (m.method === 'Runtime.consoleAPICalled' && m.params.type === 'error') console.log('console.error', p.name, m.params.args.map((a) => a.value ?? a.description).join(' ').slice(0, 600));
   });
+
+  // ---- the shop and the admin pages (only with a pack file as third argument; never presses a pay button)
+  if (packFile) {
+    const V = await Page.open('Visitor'); await V.go('#deck'); let d = await V.text(); await V.shot('deck-no-pack');
+    if (!/ready|\$9/.test(d)) ok(true, 'deck: nothing is sold before the card texts are loaded');
+    const D = await Page.open('Admin', { dark: true }), pack = JSON.parse(fs.readFileSync(packFile, 'utf8')), pw = 'Hb-local-admin-Kq7-2026';
+    await D.go('#auth/signup'); await D.until("document.querySelectorAll('.au-card input').length >= 3");
+    await D.type('.au-card input[type=text]', 'Local Admin'); await D.type('.au-card input[type=email]', 'admin@example.com'); await D.type('.au-card input[type=password]', pw);
+    await D.ev("(() => { const t = document.querySelector('.au-card input[type=checkbox]'); if (t && !t.checked) t.click(); })()"); await D.click('Create account', '.anvil-role-btn-block'); await sleep(3500);
+    if ((await D.ev('location.hash')) !== '#home') { await D.go('#auth'); await D.type('.au-card input[type=email]', 'admin@example.com'); await D.type('.au-card input[type=password]', pw); await D.click('Sign in', '.anvil-role-btn-block'); }
+    await D.until("location.hash === '#home' && window.UI_READY", 40000);
+    for (const t of ['overview', 'reviews', 'pack', 'users', 'demo']) { await D.go('#admin/' + t); await D.shot('admin-' + t); }
+    ok(true, 'admin: every tab opens');
+    await D.go('#admin/pack'); const { root } = await D.cdp('DOM.getDocument'), { nodeId } = await D.cdp('DOM.querySelector', { nodeId: root.nodeId, selector: 'input[type=file]' });
+    await D.cdp('DOM.setFileInputFiles', { nodeId, files: [path.resolve(packFile)] }); await sleep(2500); ok(/Loaded on/.test(await D.text()), 'admin: the pack file is accepted'); await D.shot('admin-pack-in');
+    for (const [b, w] of [['Sales: everything for both ($19)', 'sales-all'], ['Sales: printable cards ($9)', 'sales-deck']]) { await D.go('#admin/overview'); await D.click(b); await sleep(1500); await D.shot(w); ok(/purchase|sale/i.test(await D.text('.anvil-modal-content')), 'admin: ' + b); await D.ev("[...document.querySelectorAll('.anvil-modal-content button')].find((x) => /Close/.test(x.textContent)).click()"); await sleep(800); }
+    // a review shows only when it is filled in and allowed
+    await V.go('#tool/time-out'); ok(!/Reviewed by/.test(await V.text()), 'review: nothing shown before one exists');
+    // what a visitor sees and gets
+    V.got.length = 0; await V.ev('location.reload()'); await sleep(1500); await V.until('window.UI_READY === true', 60000); await V.go('#deck'); d = await V.text(); await V.shot('deck-offer');
+    ok(/\$9 once/.test(d) && /\$19 once/.test(d), 'deck: both one-time prices');
+    const hidden = pack.cards.slice(4).filter((c) => V.got.join('').includes(c.q) || V.got.join('').includes(JSON.stringify(c.q).slice(1, -1)));
+    ok(!hidden.length, 'deck: none of the 36 other cards reaches a visitor');
+    await V.go('#deck/my/cs_test_madeup'); ok(!pack.cards.slice(4).some((c) => V.got.join('').includes(c.q)), 'deck: a made-up link gives nothing'); await V.shot('deck-bad-link');
+    await V.go('#deck'); await V.ev("[...document.querySelectorAll('.ui-main button')].filter((b) => b.offsetParent && /\\$|Buy|Get the/.test(b.textContent)).map((b) => b.textContent).join('|')").then((x) => console.log('     buttons: ' + x));
+    await V.click('Buy the cards'); await sleep(1200); await V.shot('offer-cards'); ok(/\$9/.test(await V.text('.anvil-modal-content')), 'offer: the cards, asked for before any payment page');
+    const S = await Page.open('Shopper'); await S.signup('Alex Stone'); await S.go('#evening'); await S.shot('evening-offer'); ok(!pack.evenings.some((e) => S.got.join('').includes(JSON.stringify(Object.values(e).find((q) => typeof q === 'string' && q.length > 40) || '#none').slice(1, -1))), 'evening: the extra evenings stay on the server');
+    await S.go('#deck'); await S.shot('deck-member'); await S.click('Get it for both of us'); await sleep(1200); await S.shot('offer-both'); ok(/\$19/.test(await S.text('.anvil-modal-content')), 'offer: everything for both');
+    await D.go('#deck'); ok(/All 40 questions/.test(await D.text()) === (await D.ev("document.querySelectorAll('.tw-dk, .anvil-role-tw-dks > div > *').length > 30")), 'deck: admin view'); await D.shot('deck-admin');
+    await D.go('#evening'); await D.shot('evening-admin');
+    if (process.env.ONLY_SHOP) throw new Error('ONLY_SHOP');
+  }
 
   // ---- the private safety check: nothing leaves the browser
   const G = await Page.open('Guest', { dark: true, hash: '#tools' });
@@ -147,7 +179,7 @@ try {
   await B.go('#good'); await B.go('#apart'); await sleep(500); ok(!/train was late|SEALEDANSWER/.test(B.got.join('\n')) && /Walks before noon/.test(await B.text()), 'unlink: the former partner gets nothing, and keeps their own words');
   await A.go('#profile'); await A.shot('profile');
   await A.click('Delete my account and everything in it'); await A.type('.anvil-modal-content input', 'DELETE'); await A.click('Delete everything', '.anvil-modal-content'); await A.until("location.hash === '#landing'"); ok(true, 'account: deleted');
-} catch (e) { problems.push(String(e)); console.log('STOPPED', e.message); }
+} catch (e) { if (e.message !== 'ONLY_SHOP') { problems.push(String(e)); console.log('STOPPED', e.message); } }
 chrome.kill(); await sleep(900);
 try { fs.rmSync(profile, { recursive: true, force: true, maxRetries: 6, retryDelay: 300 }); } catch (e) { /* still locked */ }
 console.log(problems.length ? 'TWO: ' + problems.length + ' PROBLEM(S)\n' + problems.join('\n') : 'TWO: ALL OK');

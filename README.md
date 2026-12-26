@@ -21,7 +21,7 @@ Search box with plain words ("we keep fighting about money"), area chips.
 
 **Check-ups (#checks, #check/<id>)**: 7 self-checks scored in the browser: the relationship check-up (30 items, 9
 topics), the four horsemen, attachment style (anxious / avoidant), pursue or withdraw, how you feel loved, ready to
-box it, and a safety check (red flags: never saved, links straight to Safety). Bars per topic, matching knots and
+box it, and "Is this safe for you?" (12 warning signs, no score: never saved, sent or put in the address; it leads to help lines). Bars per topic, matching knots and
 tools. Members' results are saved and compared with "last time".
 
 **Learn (#learn, #lesson/<id>)**: 6 courses x 4 lessons (how love works, fighting fair, the past goes in boxes,
@@ -44,6 +44,22 @@ that grows a leaf for every tick (up to 11).
 
 **Home (#home)**: hello + motto, the partner's-name prompt, today's small thing (a card of the day), next lesson with
 a progress bar, boxes, this week's plan with the vine, latest check-ups, links.
+
+**For the two of you (since New Dawn, December 2026)**: two accounts can be linked with a one-time code that both sides
+accept (#shared). Everything stays private unless a line is shared one by one, with a confirmation. #shared lists
+everything the partner can read right now; "Take back" and "End the link now" work at once.
+- **Answer apart, open together (#apart)**: one question, two sealed answers. The server gives nothing away, not even
+  that an answer is in, until both are there.
+- **Our good list (#good)**, **Ten-minute evening (#evening)** (days you choose, calendar file, no reminders).
+- **Pause (#pause)**: a break with a proposed time to come back; it stays on the device. **Repair drafts (#draft)**:
+  fixed rules in the browser, no AI, nothing sent. Both work signed out.
+- **Printable cards (#deck)**: four free cards, 40 for buyers, A4 and US Letter. **Finding a therapist (#therapist)**:
+  questions, costs and official registers, with sources and dates.
+- **Admin**: Reviews (who reviewed which tool, shown only when complete; printable review pack), Paid texts (import).
+
+**Price**: everything above is free except the extras: the 40 cards alone $9 (no account needed), or $19 once for both
+partners (cards, the same cards in Answer apart, eight longer evenings). No subscription. Nothing is sold until the App
+Secret `stripe_secret_key` is set and the private text file is imported in Admin -> Paid texts.
 
 **The Baloney button** (every knot, tool, lesson, card, check-up, the Box Room ritual, today's card): pick why
 (doesn't fit us, too simple, wrong, assumes too much, could make things worse, something else) and add a comment.
@@ -99,6 +115,8 @@ python tools/build_content.py            # after editing content/*.json -> theme
 python tools/check.py                    # Anvil's validator, JS syntax, asset hashes, server tests -> ALL CHECKS PASSED
 python -I tools/ui_test.py               # the real app in the Anvil App Server (Docker) driven by headless Chrome
 python -I tools/ui_test.py --shots DIR   # + screenshots of every page (desktop/phone, light/dark, guest/member)
+node tools/testing/test_tw.js             # the drafting rules, calendar file and card sheets
+node tools/live/two.mjs http://localhost:PORT OUTDIR [pack.json]   # a guest and two partners in the running app
 git push origin master                   # deploy
 ```
 
@@ -107,13 +125,13 @@ git push origin master                   # deploy
 ```
 client_code/    startup.py, router.py, state.py, auth.py, legal.py, yb.py (content + progress helpers)
                 Layouts/Shell; Pages/ Landing Home Knots Knot Tools Tool Learn Lesson Checks Check Cards Boxes Plan
-                Safety Profile Auth Admin; Components/ Baloney Timer Breath Vine BoxHero; Items/ Card Chip Li Step
+                Safety SafeCheck Pause Draft Good Apart Evening Shared Deck Therapist Profile Auth Admin; Components/ Baloney Timer Breath Vine Cords ShareChoice; Items/ Card Chip Li Step
                 Para QuizQ CheckQ Bar LessonRow CourseBlock BoxCard PlanRow BaloneyRow HelpLine ...;
                 Dialogs/ BaloneyDialog BoxDialog BoxOpen
-server_code/    common.py, Accounts, Admin, Baloney, BoxRoom, Growth, DemoData, Feedback, SchemaCheck, legal_server
+server_code/    common.py, Accounts, Admin, Baloney, BoxRoom, Growth, Couple, Apart, Evening, Extras, Reviews, DemoData, Feedback, SchemaCheck, legal_server
 content/        knots.json tools.json decks.json courses.json checks.json BRIEF.md
 theme/assets/   app.css (tokens + kit), yb.css (Twoinlove's pages), yb-data.js (built content), yb-kit.js (content
-                bridge, timer, quick exit), app-kit.js, icons.css (generated), theme.css (spinner), icon.svg + PNGs
+                bridge, timer, quick exit), tw.css + tw-kit.js + tw-nd.js (couple pages, prints, the 3D cords), app-kit.js, icons.css (generated), theme.css (spinner), icon.svg + PNGs
 tools/          build_content.py, forms_parts.py + forms_pages.py (generators used once to scaffold the forms),
                 check.py, assets.py, ui_test.py + ui/, testing/
 ```

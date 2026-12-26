@@ -221,7 +221,7 @@
 /* ---- paper: black on white, also from dark mode */
 .tw-print { display: none; }
 @media print {
-  html.tw-printing, html.tw-printing body { background: #fff !important; color: #1a1a1a; height: auto !important; overflow: visible !important; margin: 0; }
+  html.tw-printing, html.tw-printing body { color-scheme: light !important; background: #fff !important; color: #1a1a1a; height: auto !important; overflow: visible !important; margin: 0; }
   html.tw-printing body > *:not(.tw-print) { display: none !important; }
   html.tw-printing .tw-print { display: block; color: #1a1a1a; background: #fff; print-color-adjust: exact; -webkit-print-color-adjust: exact; font: 10.5pt/1.45 Georgia, serif; }
   html:not(.tw-printing) :is(.ui-header, .ui-footer, .ui-tabbar, .sf-exit, .tw-actions, .tw-plainlink) { display: none !important; }
@@ -281,3 +281,4 @@
 .anvil-modal-footer button { font: 600 .95rem/1.2 var(--font-body); min-height: 44px; padding: 11px 18px; margin: 4px 0 0 8px; border-radius: 999px; border: 1px solid var(--c-line); background: var(--c-surface); color: var(--c-ink); cursor: pointer; }
 .anvil-modal-footer button:hover { border-color: var(--c-ink); background: var(--c-surface-2); }
 .anvil-modal-content:focus, .anvil-modal-content:focus-visible, .anvil-modal:focus-visible, .anvil-modal-dialog:focus, .anvil-modal-dialog:focus-visible { outline: none; }
+.anvil-role-seg.anvil-role-on > button { color: var(--c-surface); }
