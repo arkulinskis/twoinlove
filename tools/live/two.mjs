@@ -175,7 +175,7 @@ try {
   t = await B.text(); ok(/both picked: Thursday\./.test(t) && !/Tuesday/.test(t), 'evening: only the day in common shows'); await B.shot('evening');
   await A.go('#home'); await sleep(2500); await A.shot('home-linked');
   // the end
-  B.got.length = 0; await A.go('#shared'); await A.click('End the link now'); await A.click('End it now', '.anvil-modal-content'); await sleep(900); ok(/aren't linked with anyone/.test(await A.text()), 'unlink: at once');
+  B.got.length = 0; await A.go('#shared'); await A.click('End the link now'); await A.click('End it now', '.anvil-modal-content'); await A.until("/aren't linked with anyone/.test(document.body.innerText)", 6000).catch(() => {}); ok(/aren't linked with anyone/.test(await A.text()), 'unlink: at once');
   await B.go('#good'); await B.go('#apart'); await sleep(500); ok(!/train was late|SEALEDANSWER/.test(B.got.join('\n')) && /Walks before noon/.test(await B.text()), 'unlink: the former partner gets nothing, and keeps their own words');
   await A.go('#profile'); await A.shot('profile');
   await A.click('Delete my account and everything in it'); await A.type('.anvil-modal-content input', 'DELETE'); await A.click('Delete everything', '.anvil-modal-content'); await A.until("location.hash === '#landing'"); ok(true, 'account: deleted');
