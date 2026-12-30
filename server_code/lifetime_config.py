@@ -8,7 +8,8 @@ PRICE = 19
 FREE = ["Every knot, tool, check-up, course and talk card",
         "Answer apart, the good list, repair drafts, the pause and ten-minute evenings",
         "Safety, privacy, unlinking and deleting: always"]
-PAID = ["40 new printable cards, A4 and Letter",
+PAID = ["114 recordings: the course read aloud, 4 hours",
+        "40 new printable cards, A4 and Letter",
         "The same 40 cards inside Answer apart",
         "Eight longer evenings, planned from start to end",
         "For both of you: one pays, and the partner you link with has it too"]

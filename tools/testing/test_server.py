@@ -480,7 +480,7 @@ assert "email" in r["tables"]["users"] and "title" in r["tables"]["boxes"] and r
 
 # ---------------------------------------------------------------------------------- every callable is covered by a permission check
 # A callable that changes data without require_user / a C.require_* check is a security hole. List the public ones here.
-PUBLIC = {"log_client_error", "get_me", "session_ping", "submit_feedback", "baloney_count", "baloney_send", "legal_state", "legal_accept", "lifetime_status", "lifetime_confirm", "reviews_public", "extras_status", "deck_cards", "deck_by_link", "items_status", "items_checkout", "items_confirm"}
+PUBLIC = {"log_client_error", "get_me", "session_ping", "submit_feedback", "baloney_count", "baloney_send", "legal_state", "legal_accept", "lifetime_status", "lifetime_confirm", "reviews_public", "extras_status", "deck_cards", "deck_by_link", "items_status", "items_checkout", "items_confirm", "recordings_page", "recordings_all", "recording_link"}
 for name, (f, need) in sorted(anvil.server.CALLABLES.items()):
     if name in PUBLIC:
         continue
