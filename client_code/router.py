@@ -37,6 +37,7 @@ PAGES = {
     "draft": (None, "Repair drafts"),
     "therapist": (None, "Finding a therapist"),
     "deck": (None, "Printable cards"),
+    "principles": (None, "First principles"),
     "audio": (None, "Listen to the course"),
     "profile": ("user", "Your profile"),
     "admin": ("admin", "Admin"),
@@ -124,6 +125,9 @@ def _form(name):
     if name == "deck":
         from .Pages.Deck import Deck
         return Deck
+    if name == "principles":
+        from .Pages.Principles import Principles
+        return Principles
     if name == "audio":
         from .Pages.Audio import Audio
         return Audio
