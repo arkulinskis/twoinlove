@@ -32,7 +32,7 @@ class Shell(ShellTemplate):
         self.guest_actions.visible = not me and page != "auth"
         self.tabbar.visible = True
         self.menu.visible = False
-        state.set_attr(self.brand, "href", "#home" if me else "#landing")
+        state.set_attr(self.brand, "href", "#landing")  # signed in too: the icon always opens the landing page
         lit = router.NAV_PARENT.get(page, page)
         links = [{"page": p, "label": label, "icon": icon, "on": p == lit}
                  for p, label, icon in (router.NAV if me else router.NAV_GUEST)]
